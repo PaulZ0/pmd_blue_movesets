@@ -36,7 +36,7 @@
 <dialog id="auth-dialog">
   <form id="auth-form">
     <h2>Unlock editing</h2>
-    <p>Enter your repository-scoped GitHub fine-grained personal access token. It stays in this tab’s memory and is sent only to GitHub’s API.</p>
+    <p>Enter your repository-scoped GitHub fine-grained personal access token. It is saved in this browser’s localStorage, restored on reload, and sent only to GitHub’s API. Lock editing removes the saved token. Use only on a trusted browser.</p>
     <label for="token">GitHub access token</label>
     <input id="token" type="password" autocomplete="off" spellcheck="false" required>
     <p id="auth-error" role="alert"></p>
