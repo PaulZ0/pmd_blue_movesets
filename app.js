@@ -277,13 +277,15 @@ function download() {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 function openPokemon(name) {
-  openNames = [name, ...openNames.filter(n => n !== name)];
+  if (!openNames.includes(name)) openNames.push(name);
   saveView();
   $('search').value = '';
   hideSearch();
   render();
-  $('search').focus();
+  $('search').focus({ preventScroll: true });
   hideSearch();
+  const card = [...$('workspaces').children].find(node => node.dataset.pokemon === name);
+  card?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
 }
 function hideSearch() {
   $('results').hidden = true;
