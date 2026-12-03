@@ -346,11 +346,53 @@ function render() {
   $('filter').hidden = !filterMove;
   $('filter-label').textContent = filterMove ? `${filterMove} · ${data.filter(p => moveMatches(p, filterMove).some(Boolean)).length} Pokémon` : '';
 }
+const spriteBase = 'https://play.pokemonshowdown.com/sprites/';
+function pokemonSpriteId(name) {
+  const unown = /^Unown \[(\d+)\]$/.exec(name);
+  if (unown) {
+    const id = Number(unown[1]);
+    if (id === 201) return 'unown';
+    if (id >= 202 && id <= 226) return 'unown-' + String.fromCharCode(97 + id - 201);
+    if (id === 415) return 'unown-exclamation';
+    if (id === 416) return 'unown-question';
+  }
+  const forms = {
+    'Castform [376]': 'castform',
+    'Castform [377]': 'castform-snowy',
+    'Castform [378]': 'castform-sunny',
+    'Castform [379]': 'castform-rainy',
+    'Deoxys [414]': 'deoxys',
+    'Deoxys [417]': 'deoxys-attack',
+    'Deoxys [418]': 'deoxys-defense',
+    'Deoxys [419]': 'deoxys-speed',
+  };
+  return forms[name] || name.toLowerCase().replace(/♀/g, 'f').replace(/♂/g, 'm').replace(/[^a-z0-9]/g, '');
+}
+function pokemonSprite(name) {
+  const id = pokemonSpriteId(name);
+  const sprite = el('img', 'pokemon-sprite');
+  sprite.alt = '';
+  sprite.title = 'Animated sprite from Pokémon Showdown';
+  sprite.width = 60;
+  sprite.height = 60;
+  sprite.decoding = 'async';
+  sprite.referrerPolicy = 'no-referrer';
+  const sources = [spriteBase + 'gen5ani/' + id + '.gif', spriteBase + 'ani/' + id + '.gif', spriteBase + 'gen5/' + id + '.png'];
+  let attempt = 0;
+  sprite.addEventListener('error', () => {
+    if (++attempt < sources.length) sprite.src = sources[attempt];
+    else sprite.hidden = true;
+  });
+  sprite.src = sources[0];
+  return sprite;
+}
 function workspace(p) {
   const card = el('article', 'workspace');
   card.dataset.pokemon = p.name;
   const head = el('div', 'workspace-header');
-  head.append(el('h2', '', p.name), button('×', `Close ${p.name}`, () => {
+  const identity = el('div', 'pokemon-identity');
+  identity.append(pokemonSprite(p.name), el('h2', '', p.name));
+  head.append(identity, button('×', `Close ${p.name}`, () => {
     openNames = openNames.filter(n => n !== p.name); saveView(); card.remove(); $('empty').hidden = openNames.length > 0;
   }, 'icon-btn'));
   const lists = el('div', 'lists');
