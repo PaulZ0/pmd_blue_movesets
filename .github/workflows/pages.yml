@@ -10,6 +10,7 @@ on:
       - model.js
       - config.js
       - moves.json
+      - 'sprites/**'
       - .github/workflows/pages.yml
 permissions:
   contents: read
@@ -32,6 +33,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html style.css app.js model.js config.js moves.json pokemon_moves.txt _site/
+          if [ -d sprites ]; then cp -R sprites _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
