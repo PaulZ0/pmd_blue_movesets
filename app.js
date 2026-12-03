@@ -346,44 +346,21 @@ function render() {
   $('filter').hidden = !filterMove;
   $('filter-label').textContent = filterMove ? `${filterMove} · ${data.filter(p => moveMatches(p, filterMove).some(Boolean)).length} Pokémon` : '';
 }
-const spriteBase = 'https://play.pokemonshowdown.com/sprites/';
-function pokemonSpriteId(name) {
-  const unown = /^Unown \[(\d+)\]$/.exec(name);
-  if (unown) {
-    const id = Number(unown[1]);
-    if (id === 201) return 'unown';
-    if (id >= 202 && id <= 226) return 'unown-' + String.fromCharCode(97 + id - 201);
-    if (id === 415) return 'unown-exclamation';
-    if (id === 416) return 'unown-question';
-  }
-  const forms = {
-    'Castform [376]': 'castform',
-    'Castform [377]': 'castform-snowy',
-    'Castform [378]': 'castform-sunny',
-    'Castform [379]': 'castform-rainy',
-    'Deoxys [414]': 'deoxys',
-    'Deoxys [417]': 'deoxys-attack',
-    'Deoxys [418]': 'deoxys-defense',
-    'Deoxys [419]': 'deoxys-speed',
-  };
-  return forms[name] || name.toLowerCase().replace(/♀/g, 'f').replace(/♂/g, 'm').replace(/[^a-z0-9]/g, '');
-}
+let spriteFiles = {};
 function pokemonSprite(name) {
-  const id = pokemonSpriteId(name);
+  const filename = spriteFiles[name];
   const sprite = el('img', 'pokemon-sprite');
   sprite.alt = '';
-  sprite.title = 'Animated sprite from Pokémon Showdown';
+  sprite.title = 'Pokémon Mystery Dungeon animated sprite';
   sprite.width = 60;
   sprite.height = 60;
   sprite.decoding = 'async';
-  sprite.referrerPolicy = 'no-referrer';
-  const sources = [spriteBase + 'gen5ani/' + id + '.gif', spriteBase + 'ani/' + id + '.gif', spriteBase + 'gen5/' + id + '.png'];
-  let attempt = 0;
-  sprite.addEventListener('error', () => {
-    if (++attempt < sources.length) sprite.src = sources[attempt];
-    else sprite.hidden = true;
-  });
-  sprite.src = sources[0];
+  sprite.addEventListener('error', () => { sprite.hidden = true; });
+  if (typeof filename === 'string' && /^[a-z0-9_]+\.gif$/i.test(filename)) {
+    sprite.src = 'sprites/' + encodeURIComponent(filename);
+  } else {
+    sprite.hidden = true;
+  }
   return sprite;
 }
 function workspace(p) {
@@ -591,6 +568,12 @@ async function initialize() {
   try {
     const [catalogResponse, snapshotResponse] = await Promise.all([fetch('moves.json'), fetch('pokemon_moves.txt')]);
     if (!catalogResponse.ok || !snapshotResponse.ok) throw new Error('Could not load the bundled data files.');
+    try {
+      const spriteResponse = await fetch('sprites/index.json');
+      if (spriteResponse.ok) spriteFiles = await spriteResponse.json();
+    } catch {
+      // The editor remains functional if the optional local sprite pack is absent.
+    }
     const moveCatalog = await catalogResponse.json();
     names = catalog(moveCatalog);
     moveTypes = new Map();
