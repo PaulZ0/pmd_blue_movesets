@@ -160,3 +160,29 @@ main {
     margin: 0;
     padding: 0;
 }
+
+/* The move catalog contains names up to 12 characters (e.g. Flamethrower).
+   Give both inputs room for those names at 15px with horizontal padding. */
+.workspaces {
+    grid-template-columns: repeat(3, minmax(0, 530px));
+}
+
+.lists {
+    grid-template-columns: minmax(0, calc(50% + 18px)) minmax(0, 1fr);
+}
+
+.entry input.move[list] {
+    padding-inline: 10px;
+}
+
+@media (max-width: 1660px) {
+    .workspaces {
+        grid-template-columns: repeat(2, minmax(0, 530px));
+    }
+}
+
+@media (max-width: 1120px) {
+    .workspaces {
+        grid-template-columns: minmax(0, 530px);
+    }
+}
