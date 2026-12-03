@@ -139,6 +139,7 @@ async function publish(manual = false) {
     saveDraft();
     status(dirty ? 'Published snapshot · newer local changes pending' : 'Published to GitHub.');
   } catch (error) {
+    if (error.status === 401) storage.remove('auth-token');
     // A write may have succeeded despite a lost response. Verify without overwriting remote edits.
     try {
       const latest = await remote(token);
@@ -184,17 +185,23 @@ async function refresh(manual = false) {
     }
     if (manual || changed) status(editing ? 'All changes published.' : 'Viewing latest published data.');
   } catch (e) {
+    if (editing && e.status === 401) storage.remove('auth-token');
     status(`Live refresh unavailable; showing last loaded data. ${e.message}`, true);
   } finally { refreshing = false; updateControls(); }
 }
 async function unlock(auth) {
   // Restrict this personal-repository editor to the repository owner's GitHub login.
   const identity = await api('/user', auth);
-  if (identity.login?.toLowerCase() !== project.owner.toLowerCase()) throw new Error('The token must belong to the repository owner.');
+  if (identity.login?.toLowerCase() !== project.owner.toLowerCase()) {
+    const error = new Error('The token must belong to the repository owner.');
+    error.invalidToken = true;
+    throw error;
+  }
   const latest = await remote(auth);
   acceptRemote(latest);
   owner = identity.login;
   token = auth;
+  const tokenSaved = storage.write('auth-token', auth);
   editing = true;
   conflict = false;
   failed = false;
@@ -219,6 +226,7 @@ async function unlock(auth) {
       touched();
     }
   } else { dirty = false; status('Editing enabled · changes auto-publish to GitHub.'); }
+  if (!tokenSaved) $('status').textContent += ' Token could not be saved in browser storage.';
   render();
   renderSearch();
   updateControls();
@@ -228,6 +236,7 @@ function lock() {
   saveDraft();
   if (dirty && !draftSaved && !confirm('Browser storage failed. Locking will lose your unpublished draft. Continue?')) return;
   clearTimeout(timer);
+  storage.remove('auth-token');
   token = owner = null;
   editing = dirty = conflict = failed = false;
   data = clone(published);
@@ -250,7 +259,10 @@ async function discard() {
     draftSaved = true;
     status('Reloaded latest published data.');
     render(); renderSearch();
-  } catch (e) { status(`Reload failed; draft retained. ${e.message}`, true); }
+  } catch (e) {
+    if (e.status === 401) storage.remove('auth-token');
+    status(`Reload failed; draft retained. ${e.message}`, true);
+  }
   finally { refreshing = false; updateControls(); }
 }
 function download() {
@@ -526,7 +538,31 @@ async function initialize() {
     data = clone(published);
     for (const name of [...names.values()].sort((a,b) => a.localeCompare(b))) { const option = el('option'); option.value = name; $('move-options').append(option); }
     ready = true; $('search').disabled = false; render(); updateControls();
-    if (project) { status('Checking latest GitHub data…'); await refresh(true); setInterval(() => { if (!document.hidden) refresh(); }, config.pollMs); }
+    if (project) {
+      const savedToken = storage.read('auth-token', null);
+      if (typeof savedToken === 'string' && savedToken.trim()) {
+        refreshing = true;
+        updateControls();
+        status('Restoring editing access…');
+        try {
+          await unlock(savedToken);
+        } catch (e) {
+          if (e.status === 401 || e.invalidToken) storage.remove('auth-token');
+          status(`Could not restore editing access. ${e.message}. Unlock editing to try again.`, true);
+        } finally {
+          refreshing = false;
+          updateControls();
+        }
+        if (!editing) {
+          await refresh(false);
+          status('Editing access could not be restored. Unlock editing to try again.', true);
+        }
+      } else {
+        status('Checking latest GitHub data…');
+        await refresh(true);
+      }
+      setInterval(() => { if (!document.hidden) refresh(); }, config.pollMs);
+    }
     else status('Read-only local preview. Deploy to GitHub Pages or configure owner/repo in config.js for editing.');
   } catch (e) { status(`Unable to load editor: ${e.message}`, true); }
 }
