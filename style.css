@@ -257,3 +257,76 @@ main {
         justify-self: end;
     }
 }
+
+/* Larger identity header and whole-row scrolling, capped at ten moves. */
+.workspace {
+    --row-height: 40px;
+    --row-step: 42px;
+    --list-overhead: 118px;
+}
+
+.workspace-header {
+    height: 68px;
+    padding: 3px 12px;
+}
+
+.pokemon-identity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.pokemon-sprite {
+    width: 60px;
+    height: 60px;
+    flex: 0 0 60px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.workspace-header h2 {
+    font-size: 18px;
+}
+
+.list-heading {
+    height: 28px;
+}
+
+.entries {
+    flex: 0 0 auto;
+    gap: 2px;
+    padding: 1px;
+    max-height: calc(10 * var(--row-step));
+    max-height: min(calc(10 * var(--row-step)),
+        round(down, max(0px, calc(100cqh - var(--list-overhead))), var(--row-step)));
+    scroll-snap-type: y proximity;
+    scroll-padding-block: 1px;
+}
+
+.entry {
+    height: var(--row-height);
+    min-height: var(--row-height);
+    max-height: var(--row-height);
+    scroll-snap-align: start;
+}
+
+@container pokemon-card (max-width: 480px) {
+    .entry:not(.readonly) {
+        --row-height: 64px;
+        --row-step: 66px;
+    }
+    .entries:has(.entry:not(.readonly)) {
+        --row-height: 64px;
+        --row-step: 66px;
+    }
+}
+
+@media (max-height: 360px) {
+    .workspace {
+        max-height: none;
+    }
+    .entries {
+        max-height: calc(3 * var(--row-step));
+    }
+}
