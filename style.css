@@ -186,3 +186,33 @@ main {
         grid-template-columns: minmax(0, 530px);
     }
 }
+
+/* Move-type accents, using the Blue Rescue Team type IDs. */
+.entry .move[data-type="0"]  { --move-type-color: #718096; } /* Typeless */
+.entry .move[data-type="1"]  { --move-type-color: #a8a878; } /* Normal */
+.entry .move[data-type="2"]  { --move-type-color: #f08030; } /* Fire */
+.entry .move[data-type="3"]  { --move-type-color: #6890f0; } /* Water */
+.entry .move[data-type="4"]  { --move-type-color: #78c850; } /* Grass */
+.entry .move[data-type="5"]  { --move-type-color: #f8d030; } /* Electric */
+.entry .move[data-type="6"]  { --move-type-color: #98d8d8; } /* Ice */
+.entry .move[data-type="7"]  { --move-type-color: #c03028; } /* Fighting */
+.entry .move[data-type="8"]  { --move-type-color: #a040a0; } /* Poison */
+.entry .move[data-type="9"]  { --move-type-color: #e0c068; } /* Ground */
+.entry .move[data-type="10"] { --move-type-color: #a890f0; } /* Flying */
+.entry .move[data-type="11"] { --move-type-color: #f85888; } /* Psychic */
+.entry .move[data-type="12"] { --move-type-color: #a8b820; } /* Bug */
+.entry .move[data-type="13"] { --move-type-color: #b8a038; } /* Rock */
+.entry .move[data-type="14"] { --move-type-color: #705898; } /* Ghost */
+.entry .move[data-type="15"] { --move-type-color: #7038f8; } /* Dragon */
+.entry .move[data-type="16"] { --move-type-color: #705848; } /* Dark */
+.entry .move[data-type="17"] { --move-type-color: #b8b8d0; } /* Steel */
+
+.entry .move[data-type] {
+    box-shadow: inset 4px 0 var(--move-type-color), inset -4px 0 var(--move-type-color);
+}
+
+.entry.readonly .move {
+    border-radius: 4px;
+    padding: 3px 10px;
+    background: #101720;
+}
