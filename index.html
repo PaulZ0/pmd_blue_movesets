@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PMD Move Editor</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><h1>PMD Move Editor</h1><span id="count">Loading movesets…</span></div>
+  <div class="actions">
+    <span id="mode" class="mode">Read only</span>
+    <button id="refresh" type="button">Refresh</button>
+    <button id="export" type="button" disabled>Export File</button>
+    <button id="publish" type="button" hidden>Publish now</button>
+    <button id="unlock" type="button" class="primary" disabled>Unlock editing</button>
+  </div>
+</header>
+<main>
+  <div class="toolbar">
+    <div class="search-wrap">
+      <label for="search">Find Pokémon or moves</label>
+      <input id="search" type="search" placeholder="e.g. Charmander or Psywave" autocomplete="off" aria-controls="results" aria-expanded="false" disabled>
+      <div id="results" class="results" role="listbox" hidden></div>
+    </div>
+    <div class="status-wrap"><div id="status" role="status" aria-live="polite">Loading…</div><button id="discard" type="button" hidden>Discard local draft / reload</button></div>
+  </div>
+  <div id="filter" class="filter" hidden><span id="filter-label"></span><button id="clear-filter" type="button">Clear move filter</button></div>
+  <section id="workspaces" class="workspaces" aria-label="Pokémon workspaces"></section>
+  <div id="empty" class="empty"><h2>Open a Pokémon</h2><p>Search for a Pokémon or select a move to find Pokémon that learn it.</p><p>Open multiple Pokémon to compare their learnsets.</p></div>
+</main>
+<dialog id="auth-dialog">
+  <form id="auth-form">
+    <h2>Unlock editing</h2>
+    <p>Enter your repository-scoped GitHub fine-grained personal access token. It stays in this tab’s memory and is sent only to GitHub’s API.</p>
+    <label for="token">GitHub access token</label>
+    <input id="token" type="password" autocomplete="off" spellcheck="false" required>
+    <p id="auth-error" role="alert"></p>
+    <div class="dialog-actions"><button id="cancel-auth" type="button">Cancel</button><button id="submit-auth" type="submit" class="primary">Unlock</button></div>
+  </form>
+</dialog>
+<datalist id="move-options"></datalist>
+</body>
+</html>

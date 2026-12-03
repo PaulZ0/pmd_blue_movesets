@@ -1,0 +1,16563 @@
+Bulbasaur
+    Moves
+1 Tackle
+1 Growth
+2 Sweet Scent
+4 Growl
+7 Leech Seed
+10 Vine Whip
+12 Poisonpowder
+15 Sleep Powder
+20 Razor Leaf
+29 Synthesis
+42 Solarbeam
+    TMs
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growl
+Growth
+Hidden Power
+Leech Seed
+Poisonpowder
+Sunny Day
+Razor Leaf
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Sweet Scent
+Synthesis
+Tackle
+Vine Whip
+
+Ivysaur
+    Moves
+1 Tackle
+1 Growl
+1 Leech Seed
+1 Growth
+6 Leech Seed
+10 Vine Whip
+12 Poisonpowder
+15 Sleep Powder
+22 Razor Leaf
+31 Synthesis
+38 Sludge Bomb
+48 Solarbeam
+    TMs
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growl
+Growth
+Hidden Power
+Leech Seed
+Poisonpowder
+Sunny Day
+Razor Leaf
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Sweet Scent
+Synthesis
+Tackle
+Vine Whip
+
+Venusaur
+    Moves
+1 Tackle
+1 Vine Whip
+1 Growth
+1 Leech Seed
+4 Growl
+7 Leech Seed
+10 Vine Whip
+14 Sleep Powder
+19 Razor Leaf
+26 Body Slam
+33 Synthesis
+40 Solarbeam
+47 Sludge Bomb
+59 Earthquake
+70 Frenzy Plant
+    TMs
+Attract
+Bullet Seed
+Double Team
+Earthquake
+Facade
+Frenzy Plant
+Frustration
+Giga Drain
+Growl
+Growth
+Hidden Power
+Body Slam
+Hyper Beam
+Leech Seed
+Poisonpowder
+Razor Leaf
+Rest
+Return
+Roar
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Sweet Scent
+Synthesis
+Tackle
+Vine Whip
+
+Charmander
+    Moves
+1 Growl
+1 Scratch
+7 Ember
+10 Rage
+13 Metal Claw
+17 Slash
+20 Smokescreen
+25 Scary Face
+31 Flamethrower
+43 Dragon Rage
+49 Fire Spin
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Dig
+Double Team
+Dragon Claw
+Dragon Rage
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Metal Claw
+Overheat
+Rage
+Rest
+Return
+Scary Face
+Scratch
+Secret Power
+Slash
+Smokescreen
+
+Charmeleon
+    Moves
+1 Growl
+1 Scratch
+1 Ember
+7 Ember
+10 Rage
+13 Metal Claw
+17 Slash
+20 Smokescreen
+27 Scary Face
+34 Flamethrower
+48 Dragon Rage
+55 Fire Spin
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Dig
+Double Team
+Dragon Claw
+Dragon Rage
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Metal Claw
+Overheat
+Rage
+Rest
+Return
+Scary Face
+Scratch
+Secret Power
+Slash
+Smokescreen
+
+Charizard
+    Moves
+1 Smokescreen
+1 Growl
+1 Heat Wave
+1 Scratch
+2 Ember
+4 Metal Claw
+7 Ember
+13 Fire Punch
+17 Dragon Claw
+20 Rage
+20 Smokescreen
+27 Scary Face
+34 Flamethrower
+36 Wing Attack
+44 Slash
+54 Dragon Rage
+64 Fire Spin
+99 Blast Burn
+    TMs
+Aerial Ace
+Attract
+Blast Burn
+Brick Break
+Dig
+Double Team
+Dragon Claw
+Dragon Rage
+Earthquake
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Fly
+Focus Punch
+Frustration
+Growl
+Heat Wave
+Hidden Power
+Hyper Beam
+Iron Tail
+Metal Claw
+Overheat
+Rage
+Rest
+Return
+Roar
+Scary Face
+Scratch
+Secret Power
+Slash
+Smokescreen
+Steel Wing
+Wing Attack
+Fire Punch
+
+Squirtle
+    Moves
+1 Tackle
+4 Tail Whip
+7 Bubble
+10 Withdraw
+13 Water Gun
+18 Bite
+28 Hydro Pump
+    TMs
+Attract
+Bite
+Brick Break
+Bubble
+Dig
+Dive
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Pump
+Iron Tail
+Rapid Spin
+Rest
+Return
+Secret Power
+Skull Bash
+Surf
+Tackle
+Tail Whip
+Water Gun
+Water Pulse
+Waterfall
+Withdraw
+
+Wartortle
+    Moves
+1 Tackle
+1 Tail Whip
+1 Bubble
+4 Tail Whip
+7 Bubble
+10 Withdraw
+13 Water Gun
+16 Bite
+26 Hydro Pump
+    TMs
+Attract
+Bite
+Brick Break
+Bubble
+Dig
+Dive
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Pump
+Iron Tail
+Rapid Spin
+Rest
+Return
+Secret Power
+Skull Bash
+Surf
+Tackle
+Tail Whip
+Water Gun
+Water Pulse
+Waterfall
+Withdraw
+
+Blastoise
+    Moves
+1 Bubble
+1 Withdraw
+1 Tail Whip
+1 Tackle
+4 Tail Whip
+7 Bubble
+13 Water Gun
+17 Bite
+22 Hydro Pump
+    TMs
+Attract
+Bite
+Brick Break
+Bubble
+Dig
+Dive
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Cannon
+Hydro Pump
+Hyper Beam
+Iron Tail
+Rapid Spin
+Rest
+Return
+Roar
+Secret Power
+Skull Bash
+Surf
+Tackle
+Tail Whip
+Water Gun
+Water Pulse
+Waterfall
+Withdraw
+
+Caterpie
+    Moves
+1 Tackle
+2 String Shot
+3 Bug Bite
+    TMs
+Bug Bite
+String Shot
+Tackle
+
+Metapod
+    Moves
+1 Harden
+7 Harden
+    TMs
+Harden
+
+Butterfree
+    Moves
+1 Confusion
+1 Gust
+1 Absorb
+1 Bug Bite
+5 Gust
+10 Confusion
+13 Poisonpowder
+14 Stun Spore
+15 Sleep Powder
+18 Supersonic
+23 Whirlwind
+29 Psybeam
+40 Safeguard
+47 Silver Wind
+    TMs
+Absorb
+Aerial Ace
+Attract
+Bug Bite
+Confusion
+Double Team
+Facade
+Frustration
+Giga Drain
+Gust
+Hidden Power
+Hyper Beam
+Mega Drain
+Poisonpowder
+Psybeam
+Rest
+Return
+Safeguard
+Secret Power
+Silver Wind
+Skill Swap
+Sleep Powder
+Stun Spore
+Supersonic
+Thief
+Whirlwind
+
+Weedle
+    Moves
+1 Poison Sting
+2 String Shot
+4 Bug Bite
+    TMs
+Bug Bite
+Poison Sting
+String Shot
+
+Kakuna
+    Moves
+1 Harden
+7 Harden
+    TMs
+Harden
+
+Beedrill
+    Moves
+1 Fury Attack
+1 Bug Bite
+1 Twineedle
+4 Leech Life
+10 Fury Attack
+15 Bug Bite
+20 Pin Missile
+25 Agility
+33 Aerial Ace
+45 Megahorn
+    TMs
+Aerial Ace
+Agility
+Attract
+Brick Break
+Bug Bite
+Double Team
+Endeavor
+Facade
+Focus Energy
+Frustration
+Fury Attack
+Giga Drain
+Hidden Power
+Hyper Beam
+Pin Missile
+Pursuit
+Rage
+Rest
+Return
+Secret Power
+Sludge Bomb
+Thief
+Twineedle
+Leech Life
+Megahorn
+
+Pidgey
+    Moves
+1 Tackle
+3 Sand-Attack
+8 Gust
+12 Quick Attack
+16 Whirlwind
+22 Wing Attack
+29 Featherdance
+37 Agility
+47 Mirror Move
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Facade
+Featherdance
+Fly
+Frustration
+Gust
+Hidden Power
+Mirror Move
+Quick Attack
+Rest
+Return
+Sand-Attack
+Secret Power
+Steel Wing
+Tackle
+Thief
+Whirlwind
+Wing Attack
+
+Pidgeotto
+    Moves
+1 Gust
+1 Sand-Attack
+1 Tackle
+4 Sand-Attack
+8 Gust
+13 Quick Attack
+17 Whirlwind
+24 Wing Attack
+29 Featherdance
+35 Agility
+40 Aerial Ace
+47 Mirror Move
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Facade
+Featherdance
+Fly
+Frustration
+Gust
+Hidden Power
+Mirror Move
+Quick Attack
+Rest
+Return
+Sand-Attack
+Secret Power
+Steel Wing
+Tackle
+Thief
+Whirlwind
+Wing Attack
+
+Pidgeot
+    Moves
+1 Gust
+1 Aerial Ace
+1 Tackle
+1 Quick Attack
+5 Featherdance
+9 Gust
+13 Quick Attack
+18 Whirlwind
+26 Wing Attack
+34 Featherdance
+43 Agility
+55 Mirror Move
+70 Sky Attack
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Facade
+Featherdance
+Fly
+Frustration
+Gust
+Hidden Power
+Hyper Beam
+Mirror Move
+Quick Attack
+Rest
+Return
+Sand-Attack
+Secret Power
+Sky Attack
+Steel Wing
+Tackle
+Thief
+Whirlwind
+Wing Attack
+
+Rattata
+    Moves
+1 Tail Whip
+1 Tackle
+7 Quick Attack
+9 Focus Energy
+13 Bite
+17 Hyper Fang
+26 Super Fang
+40 Endeavor
+    TMs
+Attract
+Dig
+Double Team
+Endeavor
+Facade
+Focus Energy
+Frustration
+Hidden Power
+Hyper Fang
+Iron Tail
+Pursuit
+Quick Attack
+Rest
+Return
+Secret Power
+Super Fang
+Tackle
+Tail Whip
+Taunt
+Thief
+Bite
+
+Raticate
+    Moves
+1 Tail Whip
+1 Tackle
+1 Hyper Fang
+1 Bite
+3 Quick Attack
+7 Bite
+13 Hyper Fang
+17 Scary Face
+25 Super Fang
+36 Crunch
+43 Endeavor
+    TMs
+Attract
+Dig
+Double Team
+Endeavor
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Hyper Fang
+Iron Tail
+Pursuit
+Quick Attack
+Rest
+Return
+Roar
+Scary Face
+Secret Power
+Super Fang
+Tackle
+Tail Whip
+Taunt
+Thief
+Bite
+Crunch
+
+Spearow
+    Moves
+1 Peck
+1 Growl
+1 Leer
+9 Fury Attack
+16 Aerial Ace
+24 Agility
+31 Fly
+43 Drill Peck
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Drill Peck
+Facade
+Fly
+Frustration
+Fury Attack
+Growl
+Hidden Power
+Leer
+Mirror Move
+Peck
+Pursuit
+Rest
+Return
+Secret Power
+Steel Wing
+Thief
+
+Fearow
+    Moves
+1 Peck
+1 Growl
+1 Leer
+1 Fury Attack
+7 Aerial Ace
+13 Fury Attack
+21 Agility
+26 Wing Attack
+33 Fly
+41 Drill Peck
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Drill Peck
+Facade
+Fly
+Frustration
+Fury Attack
+Growl
+Hidden Power
+Hyper Beam
+Leer
+Mirror Move
+Peck
+Pursuit
+Rest
+Return
+Secret Power
+Steel Wing
+Thief
+Wing Attack
+
+Ekans
+    Moves
+1 Poison Sting
+1 Leer
+1 Wrap
+7 Poison Sting
+13 Bite
+18 Glare
+24 Screech
+29 Acid
+37 Poison Fang
+46 Stockpile
+    TMs
+Acid
+Attract
+Bite
+Dig
+Double Team
+Earthquake
+Facade
+Frustration
+Giga Drain
+Glare
+Haze
+Hidden Power
+Iron Tail
+Leer
+Poison Sting
+Rest
+Return
+Screech
+Secret Power
+Sludge Bomb
+Spit Up
+Stockpile
+Swallow
+Thief
+Torment
+Wrap
+Poison Fang
+
+Arbok
+    Moves
+1 Bite
+1 Poison Sting
+1 Leer
+1 Poison Fang
+7 Poison Sting
+13 Glare
+16 Acid
+22 Screech
+28 Crunch
+36 Stockpile
+49 Sludge Bomb
+    TMs
+Acid
+Attract
+Bite
+Dig
+Double Team
+Earthquake
+Facade
+Frustration
+Giga Drain
+Glare
+Haze
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Poison Sting
+Rest
+Return
+Screech
+Secret Power
+Sludge Bomb
+Spit Up
+Stockpile
+Swallow
+Thief
+Torment
+Wrap
+Crunch
+Poison Fang
+
+Pikachu
+    Moves
+1 Thundershock
+1 Growl
+5 Tail Whip
+8 Thunder Wave
+11 Quick Attack
+15 Double Team
+20 Agility
+26 Thunderbolt
+32 Iron Tail
+38 Spark
+47 Thunder
+60 Volt Tackle
+    TMs
+Agility
+Attract
+Brick Break
+Dig
+Double Team
+Facade
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Quick Attack
+Rest
+Return
+Secret Power
+Shock Wave
+Spark
+Tail Whip
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+Volt Tackle
+
+Raichu
+    Moves
+1 Iron Tail
+1 Thunderbolt
+1 Thundershock
+1 Quick Attack
+10 Spark
+17 Thunderbolt
+25 Weather Ball
+33 Shock Wave
+41 Thunder
+50 Volt Tackle
+    TMs
+Attract
+Brick Break
+Dig
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Quick Attack
+Rest
+Return
+Secret Power
+Shock Wave
+Spark
+Tail Whip
+Thief
+Thunder
+Thunderbolt
+Thundershock
+Volt Tackle
+Weather Ball
+
+Sandshrew
+    Moves
+1 Scratch
+1 Sand Attack
+3 Defense Curl
+9 Poison Sting
+14 Swift
+18 Dig
+24 Slash
+29 Fury Swipes
+33 Sand Tomb
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Defense Curl
+Dig
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Iron Tail
+Poison Sting
+Rest
+Return
+Rock Tomb
+Sand Tomb
+Sand-Attack
+Scratch
+Secret Power
+Slash
+Swift
+Thief
+
+Sandslash
+    Moves
+1 Sand-Attack
+1 Scratch
+1 Defense Curl
+1 Poison Sting
+5 Defense Curl
+9 Swift
+15 Dig
+22 Slash
+28 Fury Swipes
+35 Sand Tomb
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Defense Curl
+Dig
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Hyper Beam
+Iron Tail
+Poison Sting
+Rest
+Return
+Rock Tomb
+Sand Tomb
+Sand-Attack
+Scratch
+Secret Power
+Slash
+Swift
+Thief
+
+Nidoran♀
+    Moves
+1 Growl
+1 Scratch
+4 Tail Whip
+9 Poison Sting
+12 Double Kick
+17 Bite
+27 Fury Swipes
+35 Poison Fang
+    TMs
+Aerial Ace
+Poison Fang
+Attract
+Bite
+Dig
+Double Kick
+Double Team
+Facade
+Flatter
+Frustration
+Fury Swipes
+Growl
+Hidden Power
+Iron Tail
+Poison Sting
+Rest
+Return
+Scratch
+Secret Power
+Sludge Bomb
+Tail Whip
+Thief
+
+Nidorina
+    Moves
+1 Growl
+1 Scratch
+1 Tail Whip
+5 Poison Sting
+9 Double Kick
+15 Bite
+22 Poison Fang
+26 Fury Swipes
+36 Crunch
+    TMs
+Aerial Ace
+Attract
+Poison Fang
+Bite
+Crunch
+Dig
+Double Kick
+Double Team
+Facade
+Flatter
+Frustration
+Fury Swipes
+Growl
+Hidden Power
+Iron Tail
+Poison Sting
+Rest
+Return
+Scratch
+Secret Power
+Sludge Bomb
+Tail Whip
+Thief
+
+Nidoqueen
+    Moves
+1 Poison Fang
+1 Slam
+1 Double Kick
+1 Scratch
+9 Bite
+17 Fury Swipes
+22 Body Slam
+31 Earthquake
+36 Sludge Bomb
+43 Superpower
+    TMs
+Aerial Ace
+Ice Beam
+Attract
+Poison Fang
+Body Slam
+Slam
+Brick Break
+Dig
+Rock Slide
+Double Kick
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Poison Sting
+Rest
+Return
+Roar
+Rock Tomb
+Scratch
+Secret Power
+Sludge Bomb
+Superpower
+Tail Whip
+Taunt
+Thief
+Torment
+Bite
+Fury Swipes
+
+Nidoran♂
+    Moves
+1 Peck
+1 Leer
+5 Focus Energy
+9 Poison Sting
+12 Double Kick
+19 Horn Attack
+26 Fury Attack
+33 Flatter
+    TMs
+Attract
+Dig
+Double Kick
+Double Team
+Facade
+Flatter
+Focus Energy
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Horn Drill
+Iron Tail
+Leer
+Peck
+Poison Sting
+Rest
+Return
+Secret Power
+Sludge Bomb
+Thief
+
+Nidorino
+    Moves
+1 Peck
+1 Leer
+1 Poison Sting
+8 Focus Energy
+12 Double Kick
+18 Horn Attack
+22 Slam
+31 Fury Attack
+37 Flatter
+49 Horn Drill
+    TMs
+Attract
+Dig
+Double Kick
+Double Team
+Facade
+Flatter
+Focus Energy
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Horn Drill
+Iron Tail
+Leer
+Peck
+Poison Sting
+Rest
+Return
+Secret Power
+Sludge Bomb
+Thief
+Slam
+
+Nidoking
+    Moves
+1 Body Slam
+1 Peck
+1 Poison Sting
+1 Double Kick
+7 Stomp
+12 Horn Attack
+20 Fury Attack
+29 Earthquake
+36 Sludge Bomb
+43 Megahorn
+    TMs
+Flamethrower
+Body Slam
+Slam
+Superpower
+Attract
+Brick Break
+Dig
+Double Kick
+Double Team
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Megahorn
+Peck
+Poison Sting
+Rock Slide
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Sludge Bomb
+Surf
+Taunt
+Thief
+Thrash
+Torment
+Fury Attack
+Horn Attack
+Stomp
+
+Clefairy
+    Moves
+1 Growl
+1 Pound
+1 Metronome
+5 Encore
+9 Sing
+13 Doubleslap
+19 Defense Curl
+25 Minimize
+33 Cosmic Power
+37 Moonlight
+41 Light Screen
+45 Meteor Mash
+    TMs
+Attract
+Brick Break
+Calm Mind
+Cosmic Power
+Defense Curl
+Dig
+Double Team
+Doubleslap
+Encore
+Facade
+Focus Punch
+Follow Me
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Meteor Mash
+Metronome
+Minimize
+Moonlight
+Pound
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Sing
+Fire Punch
+Thunderpunch
+Recover
+Ice Punch
+Thunderbolt
+Shock Wave
+
+Clefable
+    Moves
+1 Sing
+1 Doubleslap
+1 Minimize
+1 Metronome
+7 Wish
+12 Teeter Dance
+18 Meteor Mash
+26 Moonlight
+    TMs
+Attract
+Brick Break
+Calm Mind
+Dig
+Double Team
+Doubleslap
+Fire Punch
+Thunderpunch
+Recover
+Ice Punch
+Thunderbolt
+Shock Wave
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Metronome
+Minimize
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Sing
+Meteor Mash
+Moonlight
+Teeter Dance
+Wish
+
+Vulpix
+    Moves
+1 Ember
+1 Tail Whip
+1 Will-O-Wisp
+8 Quick Attack
+13 Confusion
+18 Confuse Ray
+25 Imprison
+29 Flamethrower
+33 Safeguard
+39 Grudge
+    TMs
+Attract
+Confuse Ray
+Shadow Ball
+Confusion
+Psychic
+Dig
+Double Team
+Ember
+Facade
+Will-O-Wisp
+Fire Blast
+Fire Spin
+Flamethrower
+Frustration
+Grudge
+Hidden Power
+Imprison
+Iron Tail
+Overheat
+Quick Attack
+Rest
+Return
+Roar
+Safeguard
+Secret Power
+Tail Whip
+
+Ninetales
+    Moves
+1 Confuse Ray
+1 Safeguard
+1 Flamethrower
+1 Ember
+6 Confusion
+10 Fire Spin
+19 Hyper Voice
+27 Psychic
+37 Fire Blast
+    TMs
+Attract
+Hyper Voice
+Confusion
+Confuse Ray
+Dig
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Frustration
+Hidden Power
+Hyper Beam
+Sunny Day
+Iron Tail
+Overheat
+Quick Attack
+Rest
+Return
+Roar
+Safeguard
+Secret Power
+Psychic
+
+Jigglypuff
+    Moves
+1 Sing
+4 Defense Curl
+7 Pound
+14 Disable
+17 Rollout
+22 Doubleslap
+29 Rest
+34 Body Slam
+39 Mimic
+44 Hyper Voice
+49 Double-Edge
+60 Explosion
+    TMs
+Attract
+Explosion
+Body Slam
+Brick Break
+Defense Curl
+Dig
+Disable
+Double Team
+Double-Edge
+Doubleslap
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Voice
+Light Screen
+Mimic
+Pound
+Reflect
+Rest
+Return
+Rollout
+Safeguard
+Secret Power
+Sing
+
+Wigglytuff
+    Moves
+1 Sing
+1 Doubleslap
+1 Disable
+1 Defense Curl
+5 Metronome
+12 Hyper Voice
+16 Rest
+25 Mimic
+40 Explosion
+    TMs
+Attract
+Brick Break
+Defense Curl
+Dig
+Disable
+Double Team
+Doubleslap
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Light Screen
+Reflect
+Rest
+Metronome
+Return
+Safeguard
+Secret Power
+Sing
+Explosion
+Hyper Voice
+Mimic
+
+Zubat
+    Moves
+1 Leech Life
+1 Bite
+4 Astonish
+10 Supersonic
+15 Wing Attack
+22 Poison Fang
+31 Air Cutter
+36 Mean Look
+45 Agility
+    TMs
+Aerial Ace
+Air Cutter
+Astonish
+Attract
+Bite
+Confuse Ray
+Double Team
+Facade
+Frustration
+Giga Drain
+Haze
+Hidden Power
+Leech Life
+Mean Look
+Poison Fang
+Rest
+Return
+Secret Power
+Sludge Bomb
+Steel Wing
+Supersonic
+Taunt
+Thief
+Torment
+Wing Attack
+Agility
+
+Golbat
+    Moves
+1 Screech
+1 Astonish
+1 Leech Life
+1 Supersonic
+6 Bite
+12 Leech Life
+16 Poison Fang
+21 Wing Attack
+29 Air Cutter
+37 Mean Look
+48 Sludge Bomb
+    TMs
+Aerial Ace
+Air Cutter
+Astonish
+Attract
+Bite
+Confuse Ray
+Double Team
+Facade
+Frustration
+Giga Drain
+Haze
+Hidden Power
+Hyper Beam
+Leech Life
+Mean Look
+Poison Fang
+Rest
+Return
+Screech
+Secret Power
+Sludge Bomb
+Steel Wing
+Supersonic
+Taunt
+Thief
+Torment
+Wing Attack
+
+Oddish
+    Moves
+1 Absorb
+1 Sweet Scent
+7 Poisonpowder
+14 Stun Spore
+18 Sleep Powder
+21 Acid
+27 Mega Drain
+33 Moonlight
+39 Petal Dance
+    TMs
+Absorb
+Acid
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Moonlight
+Petal Dance
+Poisonpowder
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Stun Spore
+Sweet Scent
+Mega Drain
+
+Gloom
+    Moves
+1 Sweet Scent
+1 Absorb
+1 Poisonpowder
+3 Acid
+9 Poisonpowder
+13 Stun Spore
+18 Sleep Powder
+21 Mega Drain
+29 Moonlight
+36 Giga Drain
+42 Sludge Bomb
+49 Petal Dance
+    TMs
+Absorb
+Acid
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Moonlight
+Petal Dance
+Poisonpowder
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Stun Spore
+Sweet Scent
+Mega Drain
+
+Vileplume
+    Moves
+1 Aromatherapy
+1 Stun Spore
+1 Absorb
+1 Acid
+7 Mega Drain
+15 Sleep Powder
+20 Moonlight
+35 Petal Dance
+41 Sludge Bomb
+    TMs
+Absorb
+Aromatherapy
+Poisonpowder
+Attract
+Acid
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Mega Drain
+Petal Dance
+Rest
+Return
+Secret Power
+Sludge Bomb
+SolarBeam
+Stun Spore
+Moonlight
+Sleep Powder
+
+Paras
+    Moves
+1 Scratch
+4 Absorb
+7 Stun Spore
+13 Leech Life
+16 Growth
+19 Bug Bite
+25 Spore
+29 Slash
+38 Giga Drain
+    TMs
+Aerial Ace
+Aromatherapy
+Attract
+Bullet Seed
+Bug Bite
+Dig
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Leech Life
+Poisonpowder
+Sleep Powder
+Rest
+Return
+Scratch
+Secret Power
+Slash
+Sludge Bomb
+SolarBeam
+Spore
+Stun Spore
+Thief
+Absorb
+
+Parasect
+    Moves
+1 Stun Spore
+1 Spore
+1 Poisonpowder
+1 Scratch
+5 Absorb
+12 Leech Life
+15 Growth
+19 Bug Bite
+25 Slash
+34 Giga Drain
+40 Protect
+    TMs
+Aerial Ace
+Aromatherapy
+Attract
+Bullet Seed
+Protect
+Dig
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Hyper Beam
+Leech Life
+Poisonpowder
+Rest
+Return
+Scratch
+Secret Power
+Slash
+Sludge Bomb
+SolarBeam
+Spore
+Stun Spore
+Thief
+Absorb
+Bug Bite
+
+Venonat
+    Moves
+1 Disable
+1 Tackle
+1 Foresight
+5 Poisonpowder
+7 Confusion
+13 Supersonic
+17 Signal Beam
+25 Leech Life
+28 Stun Spore
+33 Psybeam
+36 Sleep Powder
+41 Psychic
+    TMs
+Attract
+Confusion
+Disable
+Double Team
+Facade
+Foresight
+Frustration
+Giga Drain
+Hidden Power
+Leech Life
+Poisonpowder
+Signal Beam
+Bug Bite
+Psybeam
+Rest
+Return
+Secret Power
+Skill Swap
+Sleep Powder
+Sludge Bomb
+Stun Spore
+Supersonic
+Tackle
+Thief
+Psychic
+
+Venomoth
+    Moves
+1 Disable
+1 Silver Wind
+1 Tackle
+3 Confusion
+7 Poisonpowder
+13 Signal Beam
+19 Leech Life
+27 Stun Spore
+31 Gust
+36 Psybeam
+42 Sleep Powder
+52 Psychic
+    TMs
+Aerial Ace
+Attract
+Confusion
+Bug Bite
+Disable
+Double Team
+Facade
+Foresight
+Frustration
+Giga Drain
+Gust
+Hidden Power
+Hyper Beam
+Leech Life
+Poisonpowder
+Psybeam
+Rest
+Return
+Secret Power
+Silver Wind
+Skill Swap
+Sleep Powder
+Sludge Bomb
+Stun Spore
+Supersonic
+Tackle
+Thief
+Psychic
+Signal Beam
+
+Diglett
+    Moves
+1 Sand-Attack
+1 Scratch
+2 Growl
+6 Mud Slap
+9 Magnitude
+16 Dig
+21 Fury Swipes
+25 Aerial Ace
+31 Slash
+42 Earthquake
+57 Fissure
+    TMs
+Aerial Ace
+Attract
+Dig
+Double Team
+Earthquake
+Facade
+Fissure
+Frustration
+Fury Swipes
+Growl
+Hidden Power
+Magnitude
+Mud-Slap
+Rest
+Return
+Rock Tomb
+Sand-Attack
+Scratch
+Secret Power
+Slash
+Sludge Bomb
+Thief
+
+Dugtrio
+    Moves
+1 Sand-Attack
+1 Tri Attack
+1 Dig
+1 Scratch
+3 Growl
+9 Magnitude
+12 Mud Slap
+15 Aerial Ace
+20 Fury Swipes
+26 Sand Tomb
+31 Slash
+40 Earthquake
+52 Fissure
+    TMs
+Aerial Ace
+Attract
+Dig
+Double Team
+Earthquake
+Facade
+Fissure
+Frustration
+Fury Swipes
+Growl
+Hidden Power
+Hyper Beam
+Magnitude
+Mud-Slap
+Rest
+Return
+Rock Tomb
+Sand Tomb
+Sand-Attack
+Scratch
+Secret Power
+Slash
+Sludge Bomb
+Thief
+Tri Attack
+
+Meowth
+    Moves
+1 Growl
+1 Scratch
+7 Bite
+13 Pay Day
+17 Fake Out
+21 Faint Attack
+25 Screech
+30 Fury Swipes
+37 Slash
+45 Swagger
+    TMs
+Aerial Ace
+Attract
+Bite
+Dig
+Double Team
+Facade
+Faint Attack
+Fake Out
+Frustration
+Fury Swipes
+Growl
+Hidden Power
+Iron Tail
+Pay Day
+Rest
+Return
+Scratch
+Screech
+Secret Power
+Slash
+Swagger
+Taunt
+Thief
+Torment
+
+Persian
+    Moves
+1 Bite
+1 Growl
+1 Scratch
+1 Thief
+3 Fake Out
+8 Bite
+14 Pay Day
+18 Faint Attack
+23 Screech
+27 Fury Swipes
+35 Slash
+43 Swagger
+    TMs
+Aerial Ace
+Attract
+Bite
+Dig
+Double Team
+Facade
+Faint Attack
+Fake Out
+Frustration
+Fury Swipes
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Pay Day
+Rest
+Return
+Roar
+Scratch
+Screech
+Secret Power
+Slash
+Swagger
+Taunt
+Thief
+Torment
+
+Psyduck
+    Moves
+1 Scratch
+1 Water Sport
+1 Tail Whip
+8 Confusion
+14 Water Pulse
+17 Disable
+23 Screech
+30 Fury Swipes
+38 Psychic
+42 Calm Mind
+50 Hydro Pump
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Calm Mind
+Confusion
+Dig
+Disable
+Dive
+Double Team
+Facade
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Hydro Pump
+Iron Tail
+Psychic
+Rest
+Return
+Scratch
+Screech
+Secret Power
+Surf
+Tail Whip
+Water Pulse
+Water Sport
+Waterfall
+
+Golduck
+    Moves
+1 Disable
+1 Tail Whip
+1 Scratch
+1 Water Pulse
+7 Confusion
+12 Disable
+20 Screech
+28 Fury Swipes
+36 Weather Ball
+41 Calm Mind
+48 Hydro Pump
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Calm Mind
+Confusion
+Dig
+Disable
+Dive
+Double Team
+Facade
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Hydro Pump
+Hyper Beam
+Iron Tail
+Psych Up
+Rest
+Return
+Scratch
+Screech
+Secret Power
+Surf
+Tail Whip
+Water Pulse
+Water Sport
+Waterfall
+Weather Ball
+
+Mankey
+    Moves
+1 Leer
+1 Scratch
+6 Low Kick
+11 Karate Chop
+16 Fury Swipes
+21 Focus Energy
+26 Seismic Toss
+31 Cross Chop
+36 Swagger
+41 Screech
+46 Thrash
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bulk Up
+Cross Chop
+Dig
+Double Team
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Iron Tail
+Karate Chop
+Leer
+Low Kick
+Overheat
+Rest
+Return
+Rock Tomb
+Scratch
+Screech
+Secret Power
+Seismic Toss
+Swagger
+Taunt
+Thief
+Thrash
+
+Primeape
+    Moves
+1 Rage
+1 Low Kick
+1 Leer
+1 Scratch
+6 Low Kick
+11 Karate Chop
+16 Fury Swipes
+21 Focus Energy
+26 Seismic Toss
+28 Rage
+35 Cross Chop
+44 Swagger
+53 Screech
+62 Thrash
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bulk Up
+Cross Chop
+Dig
+Double Team
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Hyper Beam
+Iron Tail
+Karate Chop
+Leer
+Low Kick
+Overheat
+Rage
+Rest
+Return
+Rock Tomb
+Scratch
+Screech
+Secret Power
+Seismic Toss
+Swagger
+Taunt
+Thief
+Thrash
+
+Growlithe
+    Moves
+1 Bite
+1 Roar
+7 Ember
+13 Leer
+19 Odor Sleuth
+25 Take Down
+31 Flame Wheel
+43 Agility
+49 Flamethrower
+    TMs
+Aerial Ace
+Agility
+Attract
+Bite
+Dig
+Double Team
+Ember
+Facade
+Fire Blast
+Flame Wheel
+Flamethrower
+Frustration
+Hidden Power
+Iron Tail
+Leer
+Odor Sleuth
+Overheat
+Rest
+Return
+Roar
+Secret Power
+Take Down
+Thief
+
+Arcanine
+    Moves
+1 Odor Sleuth
+1 Bite
+1 Ember
+1 Roar
+49 Extremespeed
+    TMs
+Aerial Ace
+Attract
+Bite
+Dig
+Double Team
+Ember
+Extremespeed
+Facade
+Fire Blast
+Flamethrower
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Odor Sleuth
+Overheat
+Rest
+Return
+Roar
+Secret Power
+Thief
+
+Poliwag
+    Moves
+1 Bubble
+7 Hypnosis
+13 Water Gun
+19 Doubleslap
+31 Body Slam
+37 Belly Drum
+43 Hydro Pump
+    TMs
+Attract
+Belly Drum
+Body Slam
+Bubble
+Dig
+Dive
+Double Team
+Doubleslap
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hypnosis
+Rest
+Return
+Secret Power
+Surf
+Thief
+Water Gun
+Water Pulse
+Waterfall
+
+Poliwhirl
+    Moves
+1 Bubble
+1 Hypnosis
+1 Water Gun
+7 Hypnosis
+13 Water Gun
+19 Doubleslap
+35 Body Slam
+43 Belly Drum
+51 Hydro Pump
+    TMs
+Attract
+Belly Drum
+Body Slam
+Brick Break
+Bubble
+Dig
+Dive
+Double Team
+Doubleslap
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Pump
+Hypnosis
+Rest
+Return
+Secret Power
+Surf
+Thief
+Water Gun
+Water Pulse
+Waterfall
+
+Poliwrath
+    Moves
+1 Doubleslap
+1 Hypnosis
+1 Submission
+1 Water Gun
+35 Submission
+51 Mind Reader
+    TMs
+Attract
+Brick Break
+Bulk Up
+Dig
+Dive
+Double Team
+Doubleslap
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Hypnosis
+Mind Reader
+Rest
+Return
+Rock Tomb
+Secret Power
+Submission
+Surf
+Thief
+Water Gun
+Water Pulse
+Waterfall
+
+Abra
+    Moves
+1 Teleport
+    TMs
+Attract
+Calm Mind
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Iron Tail
+Light Screen
+Psychic
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Taunt
+Teleport
+Thief
+Torment
+
+Kadabra
+    Moves
+1 Kinesis
+1 Teleport
+1 Confusion
+16 Confusion
+18 Disable
+21 Psybeam
+23 Reflect
+25 Recover
+30 Future Sight
+33 Role Play
+36 Psychic
+43 Trick
+    TMs
+Attract
+Calm Mind
+Confusion
+Disable
+Double Team
+Facade
+Focus Punch
+Frustration
+Future Sight
+Hidden Power
+Iron Tail
+Kinesis
+Light Screen
+Psybeam
+Psychic
+Recover
+Reflect
+Rest
+Return
+Role Play
+Safeguard
+Secret Power
+Skill Swap
+Taunt
+Teleport
+Thief
+Torment
+Trick
+
+Alakazam
+    Moves
+1 Kinesis
+1 Teleport
+1 Confusion
+16 Confusion
+18 Disable
+21 Psybeam
+23 Reflect
+25 Recover
+30 Future Sight
+33 Calm Mind
+36 Psychic
+43 Trick
+    TMs
+Attract
+Calm Mind
+Confusion
+Disable
+Double Team
+Facade
+Focus Punch
+Frustration
+Future Sight
+Hidden Power
+Hyper Beam
+Iron Tail
+Kinesis
+Light Screen
+Psybeam
+Psychic
+Recover
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Taunt
+Teleport
+Thief
+Torment
+Trick
+
+Machop
+    Moves
+1 Low Kick
+1 Leer
+7 Focus Energy
+13 Karate Chop
+19 Seismic Toss
+22 Foresight
+25 Revenge
+31 Vital Throw
+37 Submission
+40 Cross Chop
+43 Scary Face
+49 Dynamicpunch
+    TMs
+Attract
+Brick Break
+Bulk Up
+Cross Chop
+Dig
+Double Team
+Dynamicpunch
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Foresight
+Frustration
+Hidden Power
+Karate Chop
+Leer
+Low Kick
+Rest
+Return
+Revenge
+Rock Tomb
+Scary Face
+Secret Power
+Seismic Toss
+Submission
+Thief
+Vital Throw
+
+Machoke
+    Moves
+1 Focus Energy
+1 Low Kick
+1 Leer
+7 Focus Energy
+13 Karate Chop
+19 Seismic Toss
+22 Foresight
+25 Revenge
+33 Vital Throw
+41 Submission
+46 Cross Chop
+51 Scary Face
+59 Dynamicpunch
+    TMs
+Attract
+Brick Break
+Bulk Up
+Cross Chop
+Dig
+Double Team
+Dynamicpunch
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Foresight
+Frustration
+Hidden Power
+Karate Chop
+Leer
+Low Kick
+Rest
+Return
+Revenge
+Rock Tomb
+Scary Face
+Secret Power
+Seismic Toss
+Submission
+Thief
+Vital Throw
+
+Machamp
+    Moves
+1 Focus Energy
+1 Low Kick
+1 Leer
+7 Focus Energy
+13 Karate Chop
+19 Seismic Toss
+22 Foresight
+25 Revenge
+33 Vital Throw
+41 Submission
+46 Cross Chop
+51 Scary Face
+59 Dynamicpunch
+    TMs
+Attract
+Brick Break
+Bulk Up
+Cross Chop
+Dig
+Double Team
+Dynamicpunch
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Foresight
+Frustration
+Hidden Power
+Hyper Beam
+Karate Chop
+Leer
+Low Kick
+Rest
+Return
+Revenge
+Rock Tomb
+Scary Face
+Secret Power
+Seismic Toss
+Submission
+Thief
+Vital Throw
+
+Bellsprout
+    Moves
+1 Vine Whip
+6 Growth
+11 Wrap
+15 Sleep Powder
+17 Poisonpowder
+19 Stun Spore
+23 Acid
+30 Sweet Scent
+37 Razor Leaf
+    TMs
+Acid
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Poisonpowder
+Razor Leaf
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Stun Spore
+Sweet Scent
+Thief
+Vine Whip
+Wrap
+
+Weepinbell
+    Moves
+1 Growth
+1 Vine Whip
+1 Wrap
+6 Growth
+11 Wrap
+15 Sleep Powder
+17 Poisonpowder
+19 Stun Spore
+24 Acid
+33 Sweet Scent
+42 Razor Leaf
+    TMs
+Acid
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Poisonpowder
+Razor Leaf
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Stun Spore
+Sweet Scent
+Thief
+Vine Whip
+Wrap
+
+Victreebel
+    Moves
+1 Sweet Scent
+1 Stockpile
+1 Vine Whip
+1 Sleep Powder
+2 Swallow
+2 Spit Up
+2 Razor Leaf
+    TMs
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Razor Leaf
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Spit Up
+Stockpile
+Swallow
+Sweet Scent
+Thief
+Vine Whip
+
+Tentacool
+    Moves
+1 Poison Sting
+6 Supersonic
+12 Constrict
+19 Acid
+25 Bubblebeam
+30 Wrap
+36 Barrier
+43 Screech
+49 Hydro Pump
+    TMs
+Acid
+Attract
+Barrier
+Bubblebeam
+Constrict
+Dive
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hydro Pump
+Poison Sting
+Rest
+Return
+Screech
+Secret Power
+Sludge Bomb
+Supersonic
+Surf
+Thief
+Water Pulse
+Waterfall
+Wrap
+
+Tentacruel
+    Moves
+1 Constrict
+1 Supersonic
+1 Poison Sting
+6 Supersonic
+12 Constrict
+19 Acid
+25 Bubblebeam
+30 Wrap
+38 Barrier
+47 Screech
+55 Hydro Pump
+    TMs
+Acid
+Attract
+Barrier
+Bubblebeam
+Constrict
+Dive
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hydro Pump
+Hyper Beam
+Poison Sting
+Rest
+Return
+Screech
+Secret Power
+Sludge Bomb
+Supersonic
+Surf
+Thief
+Water Pulse
+Waterfall
+Wrap
+
+Geodude
+    Moves
+1 Tackle
+1 Defense Curl
+6 Mud Sport
+11 Rock Throw
+16 Magnitude
+21 Selfdestruct
+26 Rollout
+31 Rock Blast
+36 Earthquake
+41 Explosion
+46 Double-Edge
+    TMs
+Attract
+Brick Break
+Defense Curl
+Dig
+Double Team
+Double-Edge
+Earthquake
+Explosion
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Magnitude
+Mud Sport
+Rest
+Return
+Rock Blast
+Rock Throw
+Rock Tomb
+Rollout
+Secret Power
+Selfdestruct
+Tackle
+
+Graveler
+    Moves
+1 Rock Throw
+1 Tackle
+1 Mud Sport
+1 Defense Curl
+6 Mud Sport
+11 Rock Throw
+16 Magnitude
+21 Selfdestruct
+29 Rollout
+37 Rock Blast
+45 Earthquake
+53 Explosion
+62 Double-Edge
+    TMs
+Attract
+Brick Break
+Defense Curl
+Dig
+Double Team
+Double-Edge
+Earthquake
+Explosion
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Magnitude
+Mud Sport
+Rest
+Return
+Rock Blast
+Rock Throw
+Rock Tomb
+Rollout
+Secret Power
+Selfdestruct
+Tackle
+
+Golem
+    Moves
+1 Rock Throw
+1 Tackle
+1 Mud Sport
+1 Defense Curl
+6 Mud Sport
+11 Rock Throw
+16 Magnitude
+21 Selfdestruct
+29 Rollout
+37 Rock Blast
+45 Earthquake
+53 Explosion
+62 Double-Edge
+    TMs
+Attract
+Brick Break
+Defense Curl
+Dig
+Double Team
+Double-Edge
+Earthquake
+Explosion
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Magnitude
+Mud Sport
+Rest
+Return
+Roar
+Rock Blast
+Rock Throw
+Rock Tomb
+Rollout
+Secret Power
+Selfdestruct
+Tackle
+
+Ponyta
+    Moves
+1 Tackle
+1 Quick Attack
+5 Growl
+9 Tail Whip
+14 Ember
+19 Stomp
+25 Fire Spin
+31 Take Down
+38 Agility
+45 Bounce
+53 Fire Blast
+    TMs
+Agility
+Attract
+Bounce
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Overheat
+Quick Attack
+Rest
+Return
+Secret Power
+Stomp
+Tackle
+Tail Whip
+Take Down
+
+Rapidash
+    Moves
+1 Tail Whip
+1 Tackle
+1 Quick Attack
+1 Growl
+2 Ember
+5 Growl
+9 Tail Whip
+14 Ember
+19 Stomp
+25 Fire Spin
+31 Take Down
+38 Agility
+40 Fury Attack
+50 Bounce
+63 Fire Blast
+    TMs
+Agility
+Attract
+Bounce
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Frustration
+Fury Attack
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Overheat
+Quick Attack
+Rest
+Return
+Secret Power
+Stomp
+Tackle
+Tail Whip
+Take Down
+
+Slowpoke
+    Moves
+1 Yawn
+1 Tackle
+1 Curse
+6 Growl
+13 Water Gun
+17 Confusion
+24 Disable
+29 Headbutt
+36 Amnesia
+40 Psychic
+47 Psych Up
+    TMs
+Amnesia
+Attract
+Calm Mind
+Confusion
+Curse
+Dig
+Disable
+Dive
+Double Team
+Earthquake
+Facade
+Frustration
+Growl
+Headbutt
+Hidden Power
+Iron Tail
+Psych Up
+Psychic
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Surf
+Tackle
+Water Gun
+Water Pulse
+Yawn
+
+Slowbro
+    Moves
+1 Yawn
+1 Tackle
+1 Growl
+1 Curse
+6 Growl
+13 Water Gun
+17 Confusion
+24 Disable
+29 Headbutt
+36 Amnesia
+37 Withdraw
+44 Psychic
+55 Psych Up
+    TMs
+Amnesia
+Attract
+Brick Break
+Calm Mind
+Confusion
+Curse
+Dig
+Disable
+Dive
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Growl
+Headbutt
+Hidden Power
+Hyper Beam
+Iron Tail
+Psych Up
+Psychic
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Surf
+Tackle
+Water Gun
+Water Pulse
+Withdraw
+Yawn
+
+Magnemite
+    Moves
+1 Metal Sound
+1 Tackle
+6 Thundershock
+11 Supersonic
+16 Sonicboom
+21 Thunder Wave
+26 Spark
+32 Lock-On
+38 Swift
+44 Screech
+50 Zap Cannon
+    TMs
+Double Team
+Facade
+Frustration
+Hidden Power
+Lock-On
+Metal Sound
+Reflect
+Rest
+Return
+Screech
+Secret Power
+Shock Wave
+Sonicboom
+Spark
+Supersonic
+Swift
+Tackle
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+Zap Cannon
+
+Magneton
+    Moves
+1 Metal Sound
+1 Tackle
+1 Supersonic
+1 Thundershock
+6 Thundershock
+11 Supersonic
+16 Sonicboom
+21 Thunder Wave
+26 Spark
+35 Lock-On
+44 Tri Attack
+53 Screech
+62 Zap Cannon
+    TMs
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Lock-On
+Metal Sound
+Reflect
+Rest
+Return
+Screech
+Secret Power
+Shock Wave
+Sonicboom
+Spark
+Supersonic
+Tackle
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+Tri Attack
+Zap Cannon
+
+Farfetch'd
+    Moves
+1 Peck
+6 Sand-Attack
+11 Leer
+16 Fury Attack
+21 Knock Off
+26 Fury Cutter
+31 Swords Dance
+36 Agility
+41 Slash
+46 False Swipe
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Facade
+False Swipe
+Fly
+Frustration
+Fury Attack
+Fury Cutter
+Hidden Power
+Iron Tail
+Knock Off
+Leer
+Peck
+Rest
+Return
+Sand-Attack
+Secret Power
+Slash
+Steel Wing
+Swords Dance
+Thief
+
+Doduo
+    Moves
+1 Peck
+1 Growl
+9 Pursuit
+13 Fury Attack
+21 Tri Attack
+25 Rage
+33 Uproar
+37 Drill Peck
+45 Agility
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Drill Peck
+Facade
+Fly
+Frustration
+Fury Attack
+Growl
+Hidden Power
+Peck
+Pursuit
+Rage
+Rest
+Return
+Secret Power
+Steel Wing
+Thief
+Tri Attack
+Uproar
+
+Dodrio
+    Moves
+1 Pursuit
+1 Peck
+1 Growl
+1 Fury Attack
+9 Pursuit
+13 Fury Attack
+21 Tri Attack
+25 Rage
+38 Uproar
+47 Drill Peck
+60 Agility
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Drill Peck
+Facade
+Fly
+Frustration
+Fury Attack
+Growl
+Hidden Power
+Hyper Beam
+Peck
+Pursuit
+Rage
+Rest
+Return
+Secret Power
+Steel Wing
+Taunt
+Thief
+Torment
+Tri Attack
+Uproar
+
+Seel
+    Moves
+1 Headbutt
+9 Growl
+17 Icy Wind
+21 Aurora Beam
+29 Rest
+37 Take Down
+41 Ice Beam
+49 Safeguard
+    TMs
+Attract
+Aurora Beam
+Dive
+Double Team
+Facade
+Frustration
+Growl
+Headbutt
+Hidden Power
+Icy Wind
+Rest
+Return
+Safeguard
+Secret Power
+Surf
+Take Down
+Thief
+Water Pulse
+Waterfall
+Ice Beam
+
+Dewgong
+    Moves
+1 Aurora Beam
+1 Icy Wind
+1 Signal Beam
+1 Headbutt
+2 Growl
+9 Growl
+17 Icy Wind
+21 Aurora Beam
+29 Rest
+34 Sheer Cold
+42 Take Down
+51 Ice Beam
+64 Safeguard
+    TMs
+Attract
+Aurora Beam
+Blizzard
+Dive
+Double Team
+Facade
+Frustration
+Growl
+Headbutt
+Hidden Power
+Hyper Beam
+Ice Beam
+Icy Wind
+Rest
+Return
+Safeguard
+Secret Power
+Sheer Cold
+Signal Beam
+Surf
+Take Down
+Thief
+Water Pulse
+Waterfall
+
+Grimer
+    Moves
+1 Poison Gas
+1 Pound
+4 Harden
+8 Disable
+13 Sludge
+19 Minimize
+26 Screech
+34 Acid Armor
+43 Sludge Bomb
+53 Memento
+    TMs
+Acid Armor
+Attract
+Dig
+Disable
+Double Team
+Facade
+Frustration
+Giga Drain
+Harden
+Hidden Power
+Memento
+Minimize
+Poison Gas
+Pound
+Rest
+Return
+Rock Tomb
+Screech
+Secret Power
+Sludge
+Sludge Bomb
+Taunt
+Thief
+Torment
+
+Muk
+    Moves
+1 Harden
+1 Poison Gas
+1 Pound
+4 Harden
+8 Disable
+13 Sludge
+19 Minimize
+26 Screech
+34 Acid Armor
+47 Sludge Bomb
+61 Memento
+    TMs
+Acid Armor
+Attract
+Brick Break
+Dig
+Disable
+Double Team
+Facade
+Focus Punch
+Frustration
+Giga Drain
+Harden
+Hidden Power
+Hyper Beam
+Memento
+Minimize
+Poison Gas
+Pound
+Rest
+Return
+Rock Tomb
+Screech
+Secret Power
+Sludge
+Sludge Bomb
+Taunt
+Thief
+Torment
+
+Shellder
+    Moves
+1 Withdraw
+1 Tackle
+8 Icicle Spear
+15 Supersonic
+22 Aurora Beam
+36 Leer
+43 Clamp
+50 Ice Beam
+    TMs
+Attract
+Aurora Beam
+Clamp
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Icicle Spear
+Leer
+Rest
+Return
+Secret Power
+Supersonic
+Surf
+Tackle
+Water Pulse
+Withdraw
+Ice Beam
+
+Cloyster
+    Moves
+1 Aurora Beam
+1 Withdraw
+1 Supersonic
+36 Spikes
+43 Spike Cannon
+    TMs
+Attract
+Aurora Beam
+Blizzard
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Ice Beam
+Rest
+Return
+Secret Power
+Spike Cannon
+Spikes
+Supersonic
+Surf
+Torment
+Water Pulse
+Withdraw
+
+Gastly
+    Moves
+1 Hypnosis
+1 Lick
+8 Spite
+13 Curse
+16 Night Shade
+21 Confuse Ray
+28 Dream Eater
+33 Destiny Bond
+36 Shadow Ball
+41 Nightmare
+48 Mean Look
+    TMs
+Attract
+Confuse Ray
+Curse
+Destiny Bond
+Double Team
+Dream Eater
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hypnosis
+Lick
+Mean Look
+Night Shade
+Nightmare
+Rest
+Return
+Secret Power
+Shadow Ball
+Skill Swap
+Sludge Bomb
+Spite
+Taunt
+Thief
+Torment
+
+Haunter
+    Moves
+1 Spite
+1 Hypnosis
+1 Lick
+8 Spite
+13 Curse
+16 Night Shade
+21 Confuse Ray
+25 Shadow Punch
+31 Dream Eater
+39 Destiny Bond
+45 Shadow Ball
+53 Nightmare
+64 Mean Look
+    TMs
+Attract
+Confuse Ray
+Curse
+Destiny Bond
+Double Team
+Dream Eater
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hypnosis
+Lick
+Mean Look
+Night Shade
+Nightmare
+Rest
+Return
+Secret Power
+Shadow Ball
+Shadow Punch
+Skill Swap
+Sludge Bomb
+Spite
+Taunt
+Thief
+Torment
+
+Gengar
+    Moves
+1 Spite
+1 Hypnosis
+1 Lick
+8 Spite
+13 Curse
+16 Night Shade
+21 Confuse Ray
+25 Shadow Punch
+31 Dream Eater
+39 Destiny Bond
+45 Shadow Ball
+53 Nightmare
+64 Mean Look
+    TMs
+Attract
+Brick Break
+Confuse Ray
+Curse
+Destiny Bond
+Double Team
+Dream Eater
+Facade
+Focus Punch
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Hypnosis
+Lick
+Mean Look
+Night Shade
+Nightmare
+Rest
+Return
+Secret Power
+Shadow Ball
+Shadow Punch
+Skill Swap
+Sludge Bomb
+Spite
+Taunt
+Thief
+Torment
+
+Onix
+    Moves
+1 Screech
+1 Tackle
+8 Bind
+12 Rock Throw
+19 Harden
+23 Rage
+30 Dragonbreath
+45 Iron Tail
+52 Sand Tomb
+56 Double-Edge
+    TMs
+Attract
+Bind
+Dig
+Double Team
+Double-Edge
+Dragonbreath
+Earthquake
+Facade
+Frustration
+Harden
+Hidden Power
+Iron Tail
+Rage
+Rest
+Return
+Roar
+Rock Throw
+Rock Tomb
+Sand Tomb
+Screech
+Secret Power
+Tackle
+Taunt
+Torment
+
+Drowzee
+    Moves
+1 Hypnosis
+1 Pound
+7 Disable
+11 Confusion
+17 Headbutt
+21 Poison Gas
+27 Meditate
+31 Psychic
+37 Psych Up
+41 Swagger
+47 Future Sight
+    TMs
+Attract
+Brick Break
+Calm Mind
+Confusion
+Disable
+Double Team
+Facade
+Focus Punch
+Frustration
+Future Sight
+Headbutt
+Hidden Power
+Hypnosis
+Light Screen
+Meditate
+Poison Gas
+Pound
+Psych Up
+Psychic
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Swagger
+Taunt
+Thief
+Torment
+
+Hypno
+    Moves
+1 Nightmare
+1 Disable
+1 Hypnosis
+1 Confusion
+2 Pound
+7 Disable
+11 Confusion
+17 Headbutt
+21 Poison Gas
+29 Meditate
+35 Psychic
+43 Psych Up
+49 Swagger
+57 Future Sight
+    TMs
+Attract
+Brick Break
+Calm Mind
+Confusion
+Disable
+Double Team
+Facade
+Focus Punch
+Frustration
+Future Sight
+Headbutt
+Hidden Power
+Hyper Beam
+Hypnosis
+Light Screen
+Meditate
+Nightmare
+Poison Gas
+Pound
+Psych Up
+Psychic
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Swagger
+Taunt
+Thief
+Torment
+
+Krabby
+    Moves
+1 Bubble
+5 Leer
+12 Vicegrip
+16 Harden
+23 Mud Shot
+27 Stomp
+34 Guillotine
+45 Crabhammer
+49 Flail
+    TMs
+Attract
+Bubble
+Crabhammer
+Dig
+Dive
+Double Team
+Facade
+Flail
+Frustration
+Guillotine
+Harden
+Hidden Power
+Leer
+Mud Shot
+Rest
+Return
+Rock Tomb
+Secret Power
+Stomp
+Surf
+Thief
+Vicegrip
+Water Pulse
+
+Kingler
+    Moves
+1 Bubble
+1 Harden
+1 Leer
+1 Vicegrip
+2 Metal Claw
+5 Leer
+12 Vicegrip
+16 Harden
+23 Mud Shot
+27 Stomp
+38 Guillotine
+57 Crabhammer
+65 Flail
+    TMs
+Attract
+Bubble
+Crabhammer
+Dig
+Dive
+Double Team
+Facade
+Flail
+Frustration
+Guillotine
+Harden
+Hidden Power
+Hyper Beam
+Leer
+Metal Claw
+Mud Shot
+Rest
+Return
+Rock Tomb
+Secret Power
+Stomp
+Surf
+Thief
+Vicegrip
+Water Pulse
+
+Voltorb
+    Moves
+1 Charge
+1 Tackle
+8 Screech
+15 Sonicboom
+21 Spark
+27 Selfdestruct
+32 Rollout
+37 Light Screen
+42 Swift
+46 Explosion
+49 Mirror Coat
+    TMs
+Charge
+Double Team
+Explosion
+Facade
+Frustration
+Hidden Power
+Light Screen
+Mirror Coat
+Rest
+Return
+Rollout
+Screech
+Secret Power
+Selfdestruct
+Shock Wave
+Sonicboom
+Spark
+Swift
+Tackle
+Taunt
+Thief
+Thunder
+Thunderbolt
+Torment
+
+Electrode
+    Moves
+1 Screech
+1 Charge
+1 Sonicboom
+1 Tackle
+8 Screech
+15 Sonicboom
+21 Spark
+27 Selfdestruct
+34 Rollout
+41 Light Screen
+48 Swift
+54 Explosion
+59 Mirror Coat
+    TMs
+Charge
+Double Team
+Explosion
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Light Screen
+Mirror Coat
+Rest
+Return
+Rollout
+Screech
+Secret Power
+Selfdestruct
+Shock Wave
+Sonicboom
+Spark
+Swift
+Tackle
+Taunt
+Thief
+Thunder
+Thunderbolt
+Torment
+
+Exeggcute
+    Moves
+1 Hypnosis
+2 Uproar
+3 Barrage
+7 Reflect
+13 Leech Seed
+19 Confusion
+25 Stun Spore
+31 Poisonpowder
+37 Sleep Powder
+43 Solarbeam
+    TMs
+Attract
+Barrage
+Bullet Seed
+Confusion
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hypnosis
+Leech Seed
+Light Screen
+Poisonpowder
+Psychic
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Stun Spore
+Thief
+Uproar
+
+Exeggutor
+    Moves
+1 Hypnosis
+1 Barrage
+1 Confusion
+19 Stomp
+31 Egg Bomb
+    TMs
+Attract
+Barrage
+Bullet Seed
+Confusion
+Double Team
+Egg Bomb
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Hypnosis
+Light Screen
+Psychic
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Sludge Bomb
+SolarBeam
+Stomp
+Thief
+
+Cubone
+    Moves
+1 Growl
+5 Tail Whip
+9 Bone Club
+13 Headbutt
+17 Leer
+21 Focus Energy
+25 Bonemerang
+29 Rage
+33 False Swipe
+37 Thrash
+41 Bone Rush
+45 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Bone Club
+Bone Rush
+Bonemerang
+Brick Break
+Dig
+Double Team
+Double-Edge
+Earthquake
+Facade
+False Swipe
+Focus Energy
+Focus Punch
+Frustration
+Growl
+Headbutt
+Hidden Power
+Iron Tail
+Leer
+Rage
+Rest
+Return
+Rock Tomb
+Secret Power
+Tail Whip
+Thief
+Thrash
+
+Marowak
+    Moves
+1 Tail Whip
+1 Headbutt
+1 Growl
+1 Bone Club
+5 Tail Whip
+9 Bone Club
+13 Headbutt
+17 Leer
+21 Focus Energy
+25 Bonemerang
+32 Rage
+39 False Swipe
+46 Thrash
+53 Bone Rush
+61 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Bone Club
+Bone Rush
+Bonemerang
+Brick Break
+Dig
+Double Team
+Double-Edge
+Earthquake
+Facade
+False Swipe
+Focus Energy
+Focus Punch
+Frustration
+Growl
+Headbutt
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Rage
+Rest
+Return
+Rock Tomb
+Secret Power
+Tail Whip
+Thief
+Thrash
+
+Hitmonlee
+    Moves
+1 Double Kick
+1 Revenge
+6 Meditate
+11 Rolling Kick
+16 Jump Kick
+20 Brick Break
+21 Focus Energy
+26 Hi Jump Kick
+31 Mind Reader
+36 Foresight
+41 Endure
+46 Mega Kick
+51 Reversal
+    TMs
+Attract
+Brick Break
+Bulk Up
+Double Kick
+Double Team
+Earthquake
+Endure
+Facade
+Focus Energy
+Focus Punch
+Foresight
+Frustration
+Hi Jump Kick
+Hidden Power
+Jump Kick
+Meditate
+Mega Kick
+Mind Reader
+Rest
+Return
+Revenge
+Reversal
+Rock Tomb
+Rolling Kick
+Secret Power
+Thief
+
+Hitmonchan
+    Moves
+1 Revenge
+1 Comet Punch
+7 Agility
+13 Pursuit
+20 Mach Punch
+26 Thunderpunch
+26 Fire Punch
+26 Ice Punch
+32 Sky Uppercut
+38 Mega Punch
+44 Detect
+50 Counter
+    TMs
+Agility
+Attract
+Brick Break
+Bulk Up
+Comet Punch
+Counter
+Detect
+Double Team
+Earthquake
+Facade
+Fire Punch
+Focus Punch
+Frustration
+Hidden Power
+Ice Punch
+Mach Punch
+Mega Punch
+Pursuit
+Rest
+Return
+Revenge
+Rock Tomb
+Secret Power
+Sky Uppercut
+Thief
+Thunderpunch
+
+Lickitung
+    Moves
+1 Lick
+7 Supersonic
+12 Defense Curl
+18 Knock Off
+23 Stomp
+29 Wrap
+34 Disable
+45 Screech
+51 Refresh
+    TMs
+Attract
+Brick Break
+Defense Curl
+Dig
+Disable
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Knock Off
+Lick
+Refresh
+Rest
+Return
+Rock Tomb
+Screech
+Secret Power
+Stomp
+Supersonic
+Surf
+Thief
+Wrap
+
+Koffing
+    Moves
+1 Tackle
+1 Poison Gas
+9 Smog
+17 Selfdestruct
+21 Sludge
+25 Smokescreen
+33 Haze
+41 Explosion
+45 Destiny Bond
+49 Memento
+    TMs
+Attract
+Destiny Bond
+Double Team
+Explosion
+Facade
+Frustration
+Haze
+Hidden Power
+Memento
+Poison Gas
+Rest
+Return
+Secret Power
+Selfdestruct
+Sludge
+Sludge Bomb
+Smog
+Smokescreen
+Tackle
+Taunt
+Thief
+Torment
+
+Weezing
+    Moves
+1 Selfdestruct
+1 Smog
+1 Tackle
+1 Poison Gas
+9 Smog
+17 Selfdestruct
+21 Sludge
+25 Smokescreen
+33 Haze
+44 Explosion
+51 Destiny Bond
+58 Memento
+    TMs
+Attract
+Destiny Bond
+Double Team
+Explosion
+Facade
+Frustration
+Haze
+Hidden Power
+Hyper Beam
+Memento
+Poison Gas
+Rest
+Return
+Secret Power
+Selfdestruct
+Sludge
+Sludge Bomb
+Smog
+Smokescreen
+Tackle
+Taunt
+Thief
+Torment
+
+Rhyhorn
+    Moves
+1 Tail Whip
+1 Horn Attack
+10 Stomp
+15 Fury Attack
+24 Scary Face
+29 Rock Blast
+38 Horn Drill
+43 Take Down
+52 Earthquake
+57 Megahorn
+    TMs
+Attract
+Dig
+Double Team
+Earthquake
+Facade
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Horn Drill
+Iron Tail
+Megahorn
+Rest
+Return
+Roar
+Rock Blast
+Rock Tomb
+Scary Face
+Secret Power
+Stomp
+Tail Whip
+Take Down
+Thief
+
+Rhydon
+    Moves
+1 Tail Whip
+1 Horn Attack
+1 Stomp
+1 Fury Attack
+10 Stomp
+15 Fury Attack
+24 Scary Face
+29 Rock Blast
+38 Horn Drill
+46 Take Down
+58 Earthquake
+66 Megahorn
+    TMs
+Attract
+Brick Break
+Dig
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Horn Drill
+Hyper Beam
+Iron Tail
+Megahorn
+Rest
+Return
+Roar
+Rock Blast
+Rock Tomb
+Scary Face
+Secret Power
+Stomp
+Surf
+Tail Whip
+Take Down
+Thief
+
+Chansey
+    Moves
+1 Growl
+1 Pound
+5 Tail Whip
+9 Refresh
+13 Softboiled
+17 Doubleslap
+23 Minimize
+29 Sing
+35 Egg Bomb
+41 Defense Curl
+49 Light Screen
+57 Double-Edge
+    TMs
+Attract
+Brick Break
+Calm Mind
+Defense Curl
+Double Team
+Double-Edge
+Doubleslap
+Earthquake
+Egg Bomb
+Facade
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Minimize
+Pound
+Refresh
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Sing
+Skill Swap
+Softboiled
+Tail Whip
+
+Tangela
+    Moves
+1 Constrict
+1 Ingrain
+4 Sleep Powder
+10 Absorb
+13 Growth
+19 Poisonpowder
+22 Vine Whip
+28 Bind
+31 Mega Drain
+37 Stun Spore
+46 Tickle
+    TMs
+Absorb
+Attract
+Bind
+Bullet Seed
+Constrict
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Hyper Beam
+Ingrain
+Mega Drain
+Poisonpowder
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Stun Spore
+Thief
+Tickle
+Vine Whip
+
+Kangaskhan
+    Moves
+1 Leer
+1 Comet Punch
+7 Bite
+13 Tail Whip
+19 Fake Out
+25 Mega Punch
+31 Rage
+37 Endure
+43 Dizzy Punch
+49 Reversal
+    TMs
+Aerial Ace
+Attract
+Bite
+Brick Break
+Comet Punch
+Dig
+Dizzy Punch
+Double Team
+Earthquake
+Endure
+Facade
+Fake Out
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Mega Punch
+Rage
+Rest
+Return
+Reversal
+Roar
+Rock Tomb
+Secret Power
+Surf
+Tail Whip
+Thief
+
+Horsea
+    Moves
+1 Bubble
+8 Smokescreen
+15 Leer
+22 Water Gun
+29 Twister
+36 Agility
+43 Hydro Pump
+50 Dragon Dance
+    TMs
+Agility
+Attract
+Bubble
+Dive
+Double Team
+Dragon Dance
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Leer
+Rest
+Return
+Secret Power
+Smokescreen
+Surf
+Twister
+Water Gun
+Water Pulse
+Waterfall
+
+Seadra
+    Moves
+1 Bubble
+1 Smokescreen
+1 Leer
+1 Water Gun
+8 Smokescreen
+15 Leer
+22 Water Gun
+29 Twister
+40 Agility
+51 Hydro Pump
+62 Dragon Dance
+    TMs
+Agility
+Attract
+Bubble
+Dive
+Double Team
+Dragon Dance
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Leer
+Rest
+Return
+Secret Power
+Smokescreen
+Surf
+Twister
+Water Gun
+Water Pulse
+Waterfall
+
+Goldeen
+    Moves
+1 Tail Whip
+1 Peck
+1 Water Sport
+10 Supersonic
+15 Horn Attack
+24 Flail
+29 Fury Attack
+38 Waterfall
+43 Horn Drill
+52 Agility
+57 Megahorn
+    TMs
+Agility
+Attract
+Dive
+Double Team
+Facade
+Flail
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Horn Drill
+Megahorn
+Peck
+Rest
+Return
+Secret Power
+Supersonic
+Surf
+Tail Whip
+Water Pulse
+Water Sport
+Waterfall
+
+Seaking
+    Moves
+1 Tail Whip
+1 Supersonic
+1 Peck
+1 Water Sport
+10 Supersonic
+15 Horn Attack
+24 Flail
+29 Fury Attack
+41 Waterfall
+49 Horn Drill
+61 Agility
+69 Megahorn
+    TMs
+Agility
+Attract
+Dive
+Double Team
+Facade
+Flail
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Horn Drill
+Hyper Beam
+Megahorn
+Peck
+Rest
+Return
+Secret Power
+Supersonic
+Surf
+Tail Whip
+Water Pulse
+Water Sport
+Waterfall
+
+Staryu
+    Moves
+1 Harden
+1 Tackle
+6 Water Gun
+10 Rapid Spin
+15 Recover
+19 Camouflage
+24 Swift
+28 Bubblebeam
+33 Minimize
+37 Light Screen
+42 Cosmic Power
+46 Hydro Pump
+    TMs
+Bubblebeam
+Camouflage
+Cosmic Power
+Dive
+Double Team
+Facade
+Frustration
+Harden
+Hidden Power
+Hydro Pump
+Light Screen
+Minimize
+Rapid Spin
+Recover
+Reflect
+Rest
+Return
+Secret Power
+Surf
+Swift
+Tackle
+Water Gun
+Water Pulse
+Waterfall
+
+Starmie
+    Moves
+1 Rapid Spin
+1 Recover
+1 Swift
+1 Water Gun
+33 Confuse Ray
+    TMs
+Confuse Ray
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Light Screen
+Psychic
+Rapid Spin
+Recover
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Surf
+Swift
+Water Gun
+Water Pulse
+Waterfall
+
+Mr. Mime
+    Moves
+1 Barrier
+5 Confusion
+8 Substitute
+12 Meditate
+15 Doubleslap
+19 Light Screen
+19 Reflect
+22 Magical Leaf
+26 Encore
+29 Psybeam
+33 Recycle
+36 Trick
+40 Role Play
+43 Psychic
+47 Baton Pass
+50 Safeguard
+    TMs
+Attract
+Barrier
+Baton Pass
+Brick Break
+Calm Mind
+Confusion
+Double Team
+Doubleslap
+Encore
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Light Screen
+Magical Leaf
+Meditate
+Psybeam
+Psychic
+Recycle
+Reflect
+Rest
+Return
+Role Play
+Safeguard
+Secret Power
+Skill Swap
+Substitute
+Taunt
+Thief
+Torment
+Trick
+
+Scyther
+    Moves
+1 Quick Attack
+1 Leer
+6 Focus Energy
+11 Pursuit
+16 False Swipe
+21 Agility
+26 Wing Attack
+31 Slash
+36 Swords Dance
+41 Double Team
+46 Fury Cutter
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Facade
+False Swipe
+Focus Energy
+Frustration
+Fury Cutter
+Hidden Power
+Hyper Beam
+Leer
+Pursuit
+Quick Attack
+Rest
+Return
+Secret Power
+Slash
+Steel Wing
+Swords Dance
+Thief
+Wing Attack
+
+Jynx
+    Moves
+1 Lovely Kiss
+1 Powder Snow
+1 Lick
+1 Pound
+9 Lovely Kiss
+13 Powder Snow
+21 Doubleslap
+25 Ice Punch
+35 Mean Look
+41 Fake Tears
+51 Body Slam
+57 Perish Song
+67 Blizzard
+    TMs
+Attract
+Blizzard
+Body Slam
+Brick Break
+Calm Mind
+Double Team
+Doubleslap
+Facade
+Fake Tears
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Ice Beam
+Ice Punch
+Lick
+Light Screen
+Lovely Kiss
+Mean Look
+Perish Song
+Pound
+Powder Snow
+Psychic
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Taunt
+Thief
+Torment
+
+Electabuzz
+    Moves
+1 Thunderpunch
+1 Quick Attack
+1 Leer
+9 Thunderpunch
+17 Light Screen
+25 Swift
+36 Screech
+47 Thunderbolt
+58 Thunder
+    TMs
+Attract
+Brick Break
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Light Screen
+Quick Attack
+Rest
+Return
+Screech
+Secret Power
+Shock Wave
+Swift
+Thief
+Thunder
+Thunderbolt
+Thunderpunch
+
+Magmar
+    Moves
+1 Smog
+1 Leer
+1 Ember
+1 Fire Punch
+7 Leer
+13 Smog
+19 Fire Punch
+25 Smokescreen
+41 Flamethrower
+49 Confuse Ray
+57 Fire Blast
+    TMs
+Attract
+Brick Break
+Confuse Ray
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Punch
+Flamethrower
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Rest
+Return
+Secret Power
+Smog
+Smokescreen
+Thief
+
+Pinsir
+    Moves
+1 Focus Energy
+1 Vicegrip
+7 Bind
+13 Seismic Toss
+19 Harden
+25 Revenge
+31 Brick Break
+37 Guillotine
+43 Submission
+49 Swords Dance
+    TMs
+Attract
+Bind
+Brick Break
+Bulk Up
+Dig
+Double Team
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Frustration
+Guillotine
+Harden
+Hidden Power
+Hyper Beam
+Rest
+Return
+Revenge
+Rock Tomb
+Secret Power
+Seismic Toss
+Submission
+Swords Dance
+Thief
+Vicegrip
+
+Tauros
+    Moves
+1 Tail Whip
+1 Tackle
+4 Rage
+8 Horn Attack
+13 Scary Face
+19 Pursuit
+26 Swagger
+34 Rest
+43 Thrash
+53 Take Down
+    TMs
+Attract
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Horn Attack
+Hyper Beam
+Iron Tail
+Pursuit
+Rage
+Rest
+Return
+Rock Tomb
+Scary Face
+Secret Power
+Surf
+Swagger
+Tackle
+Tail Whip
+Take Down
+Thrash
+
+Magikarp
+    Moves
+1 Splash
+15 Tackle
+30 Flail
+    TMs
+Flail
+Splash
+Tackle
+
+Gyarados
+    Moves
+1 Thrash
+20 Bite
+25 Dragon Rage
+30 Leer
+35 Twister
+40 Hydro Pump
+50 Dragon Dance
+55 Hyper Beam
+    TMs
+Attract
+Bite
+Dive
+Double Team
+Dragon Dance
+Dragon Rage
+Earthquake
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Leer
+Rest
+Return
+Roar
+Secret Power
+Surf
+Taunt
+Thrash
+Torment
+Twister
+Water Pulse
+Waterfall
+
+Lapras
+    Moves
+1 Sing
+1 Growl
+1 Water Gun
+7 Mist
+13 Body Slam
+19 Confuse Ray
+25 Perish Song
+31 Ice Beam
+43 Safeguard
+49 Hydro Pump
+55 Sheer Cold
+    TMs
+Attract
+Blizzard
+Body Slam
+Confuse Ray
+Dive
+Double Team
+Facade
+Frustration
+Growl
+Hidden Power
+Hydro Pump
+Hyper Beam
+Ice Beam
+Iron Tail
+Mist
+Perish Song
+Rest
+Return
+Roar
+Safeguard
+Secret Power
+Sheer Cold
+Sing
+Surf
+Water Gun
+Water Pulse
+Waterfall
+
+Ditto
+    Moves
+1 Transform
+    TMs
+Transform
+
+Eevee
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Growl
+23 Quick Attack
+30 Bite
+36 Baton Pass
+42 Take Down
+    TMs
+Attract
+Baton Pass
+Bite
+Dig
+Double Team
+Facade
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Quick Attack
+Rest
+Return
+Sand-Attack
+Secret Power
+Tackle
+Tail Whip
+Take Down
+
+Vaporeon
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Water Gun
+23 Quick Attack
+30 Bite
+36 Aurora Beam
+42 Haze
+47 Acid Armor
+52 Hydro Pump
+    TMs
+Acid Armor
+Attract
+Aurora Beam
+Bite
+Dig
+Dive
+Double Team
+Facade
+Frustration
+Haze
+Hidden Power
+Hydro Pump
+Hyper Beam
+Iron Tail
+Quick Attack
+Rest
+Return
+Roar
+Sand-Attack
+Secret Power
+Surf
+Tackle
+Tail Whip
+Water Gun
+Water Pulse
+Waterfall
+
+Jolteon
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Thundershock
+23 Quick Attack
+30 Double Kick
+36 Pin Missile
+42 Thunder Wave
+47 Agility
+52 Thunder
+    TMs
+Agility
+Attract
+Dig
+Double Kick
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Pin Missile
+Quick Attack
+Rest
+Return
+Roar
+Sand-Attack
+Secret Power
+Shock Wave
+Tackle
+Tail Whip
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+
+Flareon
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Ember
+23 Quick Attack
+30 Bite
+36 Fire Spin
+42 Smog
+47 Leer
+52 Flamethrower
+    TMs
+Attract
+Bite
+Dig
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Overheat
+Quick Attack
+Rest
+Return
+Roar
+Sand-Attack
+Secret Power
+Smog
+Tackle
+Tail Whip
+
+Porygon
+    Moves
+1 Tackle
+1 Conversion
+1 Conversion 2
+9 Agility
+12 Psybeam
+20 Recover
+24 Sharpen
+32 Lock-On
+36 Tri Attack
+44 Recycle
+48 Zap Cannon
+    TMs
+Aerial Ace
+Agility
+Conversion
+Conversion 2
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Lock-On
+Psybeam
+Recover
+Recycle
+Rest
+Return
+Secret Power
+Sharpen
+Tackle
+Thief
+Tri Attack
+Zap Cannon
+
+Omanyte
+    Moves
+1 Withdraw
+1 Constrict
+13 Bite
+19 Water Gun
+25 Mud Shot
+31 Leer
+43 Tickle
+49 Ancientpower
+55 Hydro Pump
+    TMs
+Ancientpower
+Attract
+Bite
+Constrict
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Leer
+Mud Shot
+Rest
+Return
+Rock Tomb
+Secret Power
+Surf
+Thief
+Tickle
+Water Gun
+Water Pulse
+Waterfall
+Withdraw
+
+Omastar
+    Moves
+1 Bite
+1 Withdraw
+1 Constrict
+1 Water Gun
+13 Bite
+19 Water Gun
+25 Mud Shot
+31 Leer
+40 Spike Cannon
+46 Tickle
+55 Ancientpower
+65 Hydro Pump
+    TMs
+Ancientpower
+Attract
+Bite
+Constrict
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Leer
+Mud Shot
+Rest
+Return
+Rock Tomb
+Secret Power
+Spike Cannon
+Surf
+Thief
+Tickle
+Water Gun
+Water Pulse
+Waterfall
+Withdraw
+
+Kabuto
+    Moves
+1 Harden
+1 Scratch
+13 Absorb
+19 Leer
+25 Mud Shot
+31 Sand-Attack
+37 Endure
+43 Metal Sound
+49 Mega Drain
+55 Ancientpower
+    TMs
+Absorb
+Aerial Ace
+Ancientpower
+Attract
+Dig
+Double Team
+Endure
+Facade
+Frustration
+Giga Drain
+Harden
+Hidden Power
+Leer
+Mega Drain
+Metal Sound
+Mud Shot
+Rest
+Return
+Rock Tomb
+Sand-Attack
+Scratch
+Secret Power
+Surf
+Thief
+Water Pulse
+Waterfall
+
+Kabutops
+    Moves
+1 Harden
+1 Absorb
+1 Leer
+1 Scratch
+2 Fury Cutter
+13 Absorb
+19 Leer
+25 Mud Shot
+31 Sand-Attack
+37 Endure
+40 Slash
+46 Metal Sound
+55 Mega Drain
+65 Ancientpower
+    TMs
+Absorb
+Aerial Ace
+Ancientpower
+Attract
+Brick Break
+Dig
+Dive
+Double Team
+Endure
+Facade
+Frustration
+Fury Cutter
+Giga Drain
+Harden
+Hidden Power
+Hyper Beam
+Leer
+Mega Drain
+Metal Sound
+Mud Shot
+Rest
+Return
+Rock Tomb
+Sand-Attack
+Scratch
+Secret Power
+Slash
+Surf
+Thief
+Water Pulse
+Waterfall
+
+Aerodactyl
+    Moves
+1 Wing Attack
+8 Agility
+15 Bite
+22 Supersonic
+29 Ancientpower
+36 Scary Face
+43 Take Down
+50 Hyper Beam
+    TMs
+Aerial Ace
+Agility
+Ancientpower
+Attract
+Bite
+Double Team
+Dragon Claw
+Earthquake
+Facade
+Fly
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Rest
+Return
+Roar
+Rock Tomb
+Scary Face
+Secret Power
+Steel Wing
+Supersonic
+Take Down
+Taunt
+Thief
+Torment
+Wing Attack
+
+Snorlax
+    Moves
+1 Tackle
+5 Amnesia
+9 Defense Curl
+13 Belly Drum
+17 Headbutt
+21 Yawn
+25 Rest
+29 Snore
+33 Body Slam
+37 Sleep Talk
+41 Block
+45 Covet
+49 Rollout
+53 Hyper Beam
+    TMs
+Amnesia
+Attract
+Belly Drum
+Block
+Body Slam
+Brick Break
+Covet
+Defense Curl
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Headbutt
+Hidden Power
+Hyper Beam
+Rest
+Return
+Rock Tomb
+Rollout
+Secret Power
+Sleep Talk
+Snore
+Surf
+Tackle
+Yawn
+
+Articuno
+    Moves
+1 Gust
+1 Powder Snow
+13 Mist
+25 Agility
+37 Mind Reader
+49 Ice Beam
+61 Reflect
+73 Blizzard
+85 Sheer Cold
+    TMs
+Aerial Ace
+Agility
+Blizzard
+Double Team
+Facade
+Fly
+Frustration
+Gust
+Hidden Power
+Hyper Beam
+Ice Beam
+Mind Reader
+Mist
+Powder Snow
+Reflect
+Rest
+Return
+Roar
+Secret Power
+Sheer Cold
+Steel Wing
+
+Zapdos
+    Moves
+1 Peck
+1 Thundershock
+13 Thunder Wave
+25 Agility
+37 Detect
+49 Drill Peck
+61 Charge
+73 Light Screen
+85 Thunder
+    TMs
+Aerial Ace
+Agility
+Charge
+Detect
+Double Team
+Drill Peck
+Facade
+Fly
+Frustration
+Hidden Power
+Hyper Beam
+Light Screen
+Peck
+Rest
+Return
+Roar
+Secret Power
+Shock Wave
+Steel Wing
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+
+Moltres
+    Moves
+1 Wing Attack
+1 Ember
+13 Fire Spin
+25 Agility
+37 Endure
+49 Flamethrower
+61 Safeguard
+73 Heat Wave
+85 Sky Attack
+    TMs
+Aerial Ace
+Agility
+Double Team
+Ember
+Endure
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Fly
+Frustration
+Heat Wave
+Hidden Power
+Hyper Beam
+Overheat
+Rest
+Return
+Roar
+Safeguard
+Secret Power
+Sky Attack
+Steel Wing
+Wing Attack
+
+Dratini
+    Moves
+1 Leer
+1 Wrap
+8 Thunder Wave
+15 Twister
+22 Dragon Rage
+36 Agility
+43 Safeguard
+50 Outrage
+57 Hyper Beam
+    TMs
+Agility
+Attract
+Double Team
+Dragon Rage
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Outrage
+Rest
+Return
+Safeguard
+Secret Power
+Surf
+Thunder Wave
+Twister
+Waterfall
+Wrap
+
+Dragonair
+    Moves
+1 Twister
+1 Thunder Wave
+1 Leer
+1 Wrap
+8 Thunder Wave
+15 Twister
+22 Dragon Rage
+38 Agility
+47 Safeguard
+56 Outrage
+65 Hyper Beam
+    TMs
+Agility
+Attract
+Double Team
+Dragon Rage
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Outrage
+Rest
+Return
+Safeguard
+Secret Power
+Surf
+Thunder Wave
+Twister
+Waterfall
+Wrap
+
+Dragonite
+    Moves
+1 Twister
+1 Thunder Wave
+1 Leer
+1 Wrap
+8 Thunder Wave
+15 Twister
+22 Dragon Rage
+38 Agility
+47 Safeguard
+55 Wing Attack
+61 Outrage
+75 Hyper Beam
+    TMs
+Aerial Ace
+Agility
+Attract
+Brick Break
+Dive
+Double Team
+Dragon Claw
+Dragon Rage
+Earthquake
+Facade
+Fly
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Outrage
+Rest
+Return
+Roar
+Rock Tomb
+Safeguard
+Secret Power
+Steel Wing
+Surf
+Thunder Wave
+Twister
+Waterfall
+Wing Attack
+Wrap
+
+Mewtwo
+    Moves
+1 Disable
+1 Confusion
+11 Barrier
+22 Mist
+33 Swift
+44 Recover
+55 Safeguard
+66 Psychic
+77 Psych Up
+88 Future Sight
+99 Amnesia
+    TMs
+Aerial Ace
+Amnesia
+Barrier
+Brick Break
+Bulk Up
+Calm Mind
+Confusion
+Disable
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Future Sight
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Mist
+Psych Up
+Psychic
+Recover
+Reflect
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Swift
+Taunt
+Torment
+
+Mew
+    Moves
+1 Blizzard
+1 Sacred Fire
+1 Pound
+10 Transform
+20 Mega Punch
+30 Metronome
+40 Psychic
+50 Ancientpower
+    TMs
+Absorb
+Acid
+Acid Armor
+Aerial Ace
+Aeroblast
+Agility
+Air Cutter
+Amnesia
+Ancientpower
+Arm Thrust
+Aromatherapy
+Assist
+Astonish
+Attract
+Aurora Beam
+Barrage
+Barrier
+Baton Pass
+Beat Up
+Belly Drum
+Bide
+Bind
+Bite
+Blast Burn
+Blaze Kick
+Blizzard
+Block
+Body Slam
+Bone Club
+Bone Rush
+Bonemerang
+Bounce
+Brick Break
+Bubble
+Bubblebeam
+Bug Bite
+Bulk Up
+Bullet Seed
+Calm Mind
+Camouflage
+Charge
+Charm
+Clamp
+Comet Punch
+Confuse Ray
+Confusion
+Constrict
+Conversion
+Conversion 2
+Cosmic Power
+Cotton Spore
+Counter
+Covet
+Crabhammer
+Cross Chop
+Crunch
+Crush Claw
+Curse
+Defense Curl
+Destiny Bond
+Detect
+Dig
+Disable
+Dive
+Dizzy Punch
+Doom Desire
+Double Kick
+Double Team
+Double-Edge
+Doubleslap
+Dragon Claw
+Dragon Dance
+Dragon Rage
+Dragonbreath
+Dream Eater
+Drill Peck
+Dynamicpunch
+Earthquake
+Egg Bomb
+Ember
+Encore
+Endeavor
+Endure
+Eruption
+Explosion
+Extrasensory
+Extremespeed
+Facade
+Faint Attack
+Fake Out
+Fake Tears
+False Swipe
+Featherdance
+Fire Blast
+Fire Punch
+Fire Spin
+Fissure
+Flail
+Flame Wheel
+Flamethrower
+Flatter
+Fly
+Focus Energy
+Focus Punch
+Follow Me
+Foresight
+Frenzy Plant
+Frustration
+Fury Attack
+Fury Cutter
+Fury Swipes
+Future Sight
+Giga Drain
+Glare
+Grasswhistle
+Growl
+Growth
+Grudge
+Guillotine
+Gust
+Harden
+Haze
+Headbutt
+Heal Bell
+Heat Wave
+Hi Jump Kick
+Hidden Power
+Horn Attack
+Horn Drill
+Howl
+Hydro Cannon
+Hydro Pump
+Hyper Beam
+Hyper Fang
+Hyper Voice
+Hypnosis
+Ice Ball
+Ice Beam
+Ice Punch
+Icicle Spear
+Icy Wind
+Imprison
+Ingrain
+Iron Defense
+Iron Tail
+Jump Kick
+Karate Chop
+Kinesis
+Knock Off
+Leaf Blade
+Leech Life
+Leech Seed
+Leer
+Lick
+Light Screen
+Lock-On
+Lovely Kiss
+Low Kick
+Luster Purge
+Mach Punch
+Magic Coat
+Magical Leaf
+Magnitude
+Mean Look
+Meditate
+Mega Drain
+Mega Kick
+Mega Punch
+Megahorn
+Memento
+Metal Claw
+Metal Sound
+Meteor Mash
+Metronome
+Milk Drink
+Mimic
+Mind Reader
+Minimize
+Mirror Coat
+Mirror Move
+Mist
+Mist Ball
+Moonlight
+Morning Sun
+Mud Shot
+Mud Slap
+Mud Sport
+Muddy Water
+Nature Power
+Needle Arm
+Night Shade
+Nightmare
+Octazooka
+Odor Sleuth
+Outrage
+Overheat
+Pain Split
+Pay Day
+Peck
+Perish Song
+Petal Dance
+Pin Missile
+Poison Fang
+Poison Gas
+Poison Sting
+Poison Tail
+Poisonpowder
+Pound
+Powder Snow
+Present
+Psybeam
+Psych Up
+Psychic
+Psycho Boost
+Psywave
+Pursuit
+Quick Attack
+Rage
+Rapid Spin
+Razor Leaf
+Razor Wind
+Recover
+Recycle
+Reflect
+Refresh
+Rest
+Return
+Revenge
+Reversal
+Roar
+Rock Blast
+Rock Slide
+Rock Throw
+Rock Tomb
+Role Play
+Rolling Kick
+Rollout
+Sacred Fire
+Safeguard
+Sand Tomb
+Sand-Attack
+Scary Face
+Scratch
+Screech
+Secret Power
+Seismic Toss
+Selfdestruct
+Shadow Ball
+Shadow Punch
+Sharpen
+Sheer Cold
+Shock Wave
+Signal Beam
+Silver Wind
+Sing
+Sketch
+Skill Swap
+Skull Bash
+Sky Attack
+Sky Uppercut
+Slack Off
+Slash
+Sleep Powder
+Sleep Talk
+Sludge
+Sludge Bomb
+Smellingsalt
+Smog
+Smokescreen
+Snore
+Softboiled
+SolarBeam
+Sonicboom
+Spark
+Spider Web
+Spike Cannon
+Spikes
+Spit Up
+Spite
+Splash
+Spore
+Steel Wing
+Stockpile
+Stomp
+String Shot
+Stun Spore
+Submission
+Substitute
+Sunny Day
+Super Fang
+Superpower
+Supersonic
+Surf
+Swagger
+Swallow
+Sweet Kiss
+Sweet Scent
+Swift
+Swords Dance
+Synthesis
+Tackle
+Tail Glow
+Tail Whip
+Take Down
+Taunt
+Teeter Dance
+Teleport
+Thief
+Thrash
+Thunder
+Thunder Wave
+Thunderbolt
+Thunderpunch
+Thundershock
+Tickle
+Torment
+Transform
+Tri Attack
+Trick
+Triple Kick
+Twineedle
+Twister
+Uproar
+Vicegrip
+Vine Whip
+Vital Throw
+Volt Tackle
+Water Gun
+Water Pulse
+Water Sport
+Water Spout
+Waterfall
+Weather Ball
+Whirlpool
+Whirlwind
+Will-O-Wisp
+Wing Attack
+Wish
+Withdraw
+Wrap
+Yawn
+Zap Cannon
+
+Chikorita
+    Moves
+1 Tackle
+1 Growl
+8 Razor Leaf
+12 Reflect
+15 Poisonpowder
+22 Synthesis
+29 Body Slam
+36 Light Screen
+43 Safeguard
+50 Solarbeam
+    TMs
+Attract
+Body Slam
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Poisonpowder
+Razor Leaf
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+SolarBeam
+Synthesis
+Tackle
+
+Bayleef
+    Moves
+1 Tackle
+1 Growl
+1 Razor Leaf
+1 Reflect
+8 Razor Leaf
+12 Reflect
+15 Poisonpowder
+23 Synthesis
+31 Body Slam
+39 Light Screen
+47 Safeguard
+55 Solarbeam
+    TMs
+Attract
+Body Slam
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Poisonpowder
+Razor Leaf
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+SolarBeam
+Synthesis
+Tackle
+
+Meganium
+    Moves
+1 Tackle
+1 Growl
+1 Razor Leaf
+1 Reflect
+8 Razor Leaf
+12 Reflect
+15 Poisonpowder
+23 Synthesis
+31 Body Slam
+41 Light Screen
+51 Safeguard
+61 Solarbeam
+    TMs
+Attract
+Body Slam
+Bullet Seed
+Double Team
+Earthquake
+Facade
+Frustration
+Giga Drain
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Poisonpowder
+Razor Leaf
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+SolarBeam
+Synthesis
+Tackle
+
+Cyndaquil
+    Moves
+1 Tackle
+1 Leer
+6 Smokescreen
+12 Ember
+19 Quick Attack
+27 Flame Wheel
+36 Swift
+46 Flamethrower
+    TMs
+Aerial Ace
+Attract
+Dig
+Double Team
+Ember
+Facade
+Fire Blast
+Flame Wheel
+Flamethrower
+Frustration
+Hidden Power
+Leer
+Overheat
+Quick Attack
+Rest
+Return
+Secret Power
+Smokescreen
+Swift
+Tackle
+
+Quilava
+    Moves
+1 Smokescreen
+1 Tackle
+1 Leer
+6 Smokescreen
+12 Ember
+21 Quick Attack
+31 Flame Wheel
+42 Swift
+54 Flamethrower
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Dig
+Double Team
+Ember
+Facade
+Fire Blast
+Flame Wheel
+Flamethrower
+Focus Punch
+Frustration
+Hidden Power
+Leer
+Overheat
+Quick Attack
+Rest
+Return
+Roar
+Secret Power
+Smokescreen
+Swift
+Tackle
+
+Typhlosion
+    Moves
+1 Smokescreen
+1 Tackle
+1 Leer
+1 Ember
+6 Smokescreen
+12 Ember
+21 Quick Attack
+31 Flame Wheel
+45 Swift
+60 Flamethrower
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Dig
+Earthquake
+Ember
+Facade
+Fire Blast
+Flame Wheel
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Leer
+Overheat
+Quick Attack
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Smokescreen
+Swift
+Tackle
+Flamethrower
+
+Totodile
+    Moves
+1 Leer
+1 Scratch
+7 Rage
+13 Water Gun
+20 Bite
+27 Scary Face
+35 Slash
+43 Screech
+52 Hydro Pump
+    TMs
+Aerial Ace
+Attract
+Bite
+Brick Break
+Dig
+Dive
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Pump
+Iron Tail
+Leer
+Rage
+Rest
+Return
+Scary Face
+Scratch
+Screech
+Secret Power
+Slash
+Surf
+Water Gun
+Water Pulse
+Waterfall
+
+Croconaw
+    Moves
+1 Rage
+1 Leer
+1 Scratch
+7 Rage
+13 Water Gun
+21 Bite
+28 Scary Face
+37 Slash
+45 Screech
+55 Hydro Pump
+    TMs
+Aerial Ace
+Attract
+Bite
+Brick Break
+Dig
+Dive
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Pump
+Iron Tail
+Leer
+Rage
+Rest
+Return
+Roar
+Scary Face
+Scratch
+Screech
+Secret Power
+Slash
+Surf
+Water Gun
+Water Pulse
+Waterfall
+
+Feraligatr
+    Moves
+1 Rage
+1 Leer
+1 Scratch
+1 Water Gun
+7 Rage
+13 Water Gun
+21 Bite
+28 Scary Face
+38 Slash
+47 Screech
+58 Hydro Pump
+    TMs
+Aerial Ace
+Attract
+Bite
+Brick Break
+Dig
+Dive
+Double Team
+Dragon Claw
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Iron Tail
+Leer
+Rage
+Rest
+Return
+Roar
+Scary Face
+Scratch
+Screech
+Secret Power
+Slash
+Surf
+Water Gun
+Water Pulse
+Waterfall
+
+Sentret
+    Moves
+1 Scratch
+4 Defense Curl
+7 Quick Attack
+12 Fury Swipes
+31 Follow Me
+40 Rest
+49 Amnesia
+    TMs
+Amnesia
+Attract
+Brick Break
+Defense Curl
+Dig
+Double Team
+Facade
+Focus Punch
+Follow Me
+Frustration
+Fury Swipes
+Hidden Power
+Iron Tail
+Quick Attack
+Rest
+Return
+Scratch
+Secret Power
+Surf
+Thief
+
+Furret
+    Moves
+1 Quick Attack
+1 Scratch
+1 Defense Curl
+4 Defense Curl
+7 Quick Attack
+12 Fury Swipes
+37 Follow Me
+48 Rest
+59 Amnesia
+    TMs
+Amnesia
+Attract
+Brick Break
+Defense Curl
+Dig
+Double Team
+Facade
+Focus Punch
+Follow Me
+Frustration
+Fury Swipes
+Hidden Power
+Hyper Beam
+Iron Tail
+Quick Attack
+Rest
+Return
+Scratch
+Secret Power
+Surf
+Thief
+
+Hoothoot
+    Moves
+1 Tackle
+1 Growl
+6 Foresight
+11 Peck
+16 Hypnosis
+22 Reflect
+28 Take Down
+34 Confusion
+48 Dream Eater
+    TMs
+Aerial Ace
+Attract
+Confusion
+Double Team
+Dream Eater
+Facade
+Fly
+Foresight
+Frustration
+Growl
+Hidden Power
+Hypnosis
+Peck
+Reflect
+Rest
+Return
+Secret Power
+Steel Wing
+Tackle
+Take Down
+Thief
+
+Noctowl
+    Moves
+1 Tackle
+1 Peck
+1 Growl
+1 Foresight
+6 Foresight
+11 Peck
+16 Hypnosis
+25 Reflect
+33 Take Down
+41 Confusion
+57 Dream Eater
+    TMs
+Aerial Ace
+Attract
+Confusion
+Double Team
+Dream Eater
+Facade
+Fly
+Foresight
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Hypnosis
+Peck
+Reflect
+Rest
+Return
+Secret Power
+Steel Wing
+Tackle
+Take Down
+Thief
+
+Ledyba
+    Moves
+1 Tackle
+8 Supersonic
+15 Comet Punch
+22 Safeguard
+22 Light Screen
+22 Reflect
+29 Baton Pass
+36 Swift
+43 Agility
+50 Double-Edge
+    TMs
+Aerial Ace
+Agility
+Attract
+Baton Pass
+Brick Break
+Comet Punch
+Dig
+Double Team
+Double-Edge
+Facade
+Focus Punch
+Frustration
+Giga Drain
+Hidden Power
+Light Screen
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Supersonic
+Swift
+Tackle
+Thief
+
+Ledian
+    Moves
+1 Tackle
+1 Supersonic
+8 Supersonic
+15 Comet Punch
+24 Safeguard
+24 Light Screen
+24 Reflect
+33 Baton Pass
+42 Swift
+51 Agility
+60 Double-Edge
+    TMs
+Aerial Ace
+Agility
+Attract
+Baton Pass
+Brick Break
+Comet Punch
+Dig
+Double Team
+Double-Edge
+Facade
+Focus Punch
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Light Screen
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Supersonic
+Swift
+Tackle
+Thief
+
+Spinarak
+    Moves
+1 Poison Sting
+2 String Shot
+6 Scary Face
+11 Constrict
+17 Night Shade
+23 Leech Life
+30 Fury Swipes
+30 Fury Swipes
+37 Spider Web
+45 Agility
+53 Psychic
+    TMs
+Agility
+Attract
+Constrict
+Dig
+Facade
+Frustration
+Fury Swipes
+Giga Drain
+Hidden Power
+Leech Life
+Night Shade
+Poison Sting
+Rest
+Return
+Scary Face
+Secret Power
+Sludge Bomb
+Spider Web
+String Shot
+Thief
+Psychic
+
+Ariados
+    Moves
+1 Constrict
+1 Scary Face
+1 Poison Sting
+2 String Shot
+6 Scary Face
+11 Constrict
+17 Night Shade
+25 Leech Life
+34 Fury Swipes
+43 Spider Web
+53 Agility
+63 Psychic
+    TMs
+Agility
+Attract
+Constrict
+Dig
+Double Team
+Facade
+Frustration
+Fury Swipes
+Giga Drain
+Hidden Power
+Hyper Beam
+Leech Life
+Night Shade
+Poison Sting
+Rest
+Return
+Scary Face
+Secret Power
+Sludge Bomb
+Spider Web
+String Shot
+Thief
+Psychic
+
+Crobat
+    Moves
+1 Screech
+1 Poison Fang
+1 Leech Life
+1 Supersonic
+6 Astonish
+11 Supersonic
+16 Bite
+21 Wing Attack
+28 Confuse Ray
+35 Air Cutter
+42 Mean Look
+49 Poison Fang
+56 Haze
+    TMs
+Aerial Ace
+Air Cutter
+Astonish
+Attract
+Bite
+Confuse Ray
+Double Team
+Facade
+Fly
+Frustration
+Giga Drain
+Haze
+Hidden Power
+Hyper Beam
+Leech Life
+Mean Look
+Poison Fang
+Rest
+Return
+Screech
+Secret Power
+Sludge Bomb
+Steel Wing
+Supersonic
+Taunt
+Thief
+Torment
+Wing Attack
+
+Chinchou
+    Moves
+1 Bubble
+1 Thunder Wave
+1 Charge
+5 Supersonic
+9 Thundershock
+13 Signal Beam
+17 Bubblebeam
+24 Spark
+29 Confuse Ray
+37 Take Down
+41 Hydro Pump
+    TMs
+Attract
+Bubble
+Signal Beam
+Charge
+Bubblebeam
+Thundershock
+Confuse Ray
+Dive
+Double Team
+Facade
+Flail
+Frustration
+Hidden Power
+Hydro Pump
+Rest
+Return
+Secret Power
+Shock Wave
+Spark
+Supersonic
+Surf
+Take Down
+Thunder
+Thunder Wave
+Thunderbolt
+Water Gun
+Water Pulse
+Waterfall
+
+Lanturn
+    Moves
+1 Bubble
+1 Charge
+1 Spark
+1 Thunder Wave
+4 Thundershock
+8 Supersonic
+15 Signal Beam
+19 Bubblebeam
+25 Confuse Ray
+32 Take Down
+39 Thunderbolt
+49 Hydro Pump
+    TMs
+Attract
+Thundershock
+Bubblebeam
+Bubble
+Charge
+Confuse Ray
+Dive
+Double Team
+Facade
+Flail
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Rest
+Return
+Signal Beam
+Secret Power
+Shock Wave
+Spark
+Supersonic
+Surf
+Take Down
+Thunder
+Thunder Wave
+Thunderbolt
+Water Gun
+Water Pulse
+Waterfall
+
+Pichu
+    Moves
+1 Charm
+1 Fake Tears
+1 Thundershock
+1 Tail Whip
+7 Thunder Wave
+11 Sweet Kiss
+15 Double Team
+21 Spark
+27 Covet
+40 Volt Tackle
+    TMs
+Attract
+Charm
+Double Team
+Facade
+Frustration
+Hidden Power
+Iron Tail
+Light Screen
+Rest
+Return
+Secret Power
+Shock Wave
+Sweet Kiss
+Tail Whip
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+Volt Tackle
+Covet
+Fake Tears
+Spark
+
+Cleffa
+    Moves
+1 Pound
+1 Charm
+4 Encore
+8 Sing
+13 Sweet Kiss
+17 Magical Leaf
+25 Moonlight
+    TMs
+Attract
+Charm
+Dig
+Double Team
+Moonlight
+Encore
+Facade
+Frustration
+Hidden Power
+Iron Tail
+Light Screen
+Magical Leaf
+Pound
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Sing
+Sweet Kiss
+
+Igglybuff
+    Moves
+1 Charm
+1 Pound
+2 Sing
+4 Defense Curl
+9 Pound
+14 Sweet Kiss
+19 Attract
+    TMs
+Attract
+Charm
+Defense Curl
+Dig
+Double Team
+Facade
+Frustration
+Hidden Power
+Light Screen
+Pound
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Sing
+Sweet Kiss
+
+Togepi
+    Moves
+1 Charm
+1 Growl
+4 Metronome
+9 Sweet Kiss
+13 Yawn
+17 Encore
+21 Ancientpower
+25 Follow Me
+29 Wish
+33 Safeguard
+37 Double-Edge
+41 Baton Pass
+    TMs
+Ancientpower
+Attract
+Baton Pass
+Charm
+Double Team
+Double-Edge
+Encore
+Facade
+Follow Me
+Frustration
+Growl
+Hidden Power
+Light Screen
+Metronome
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Sweet Kiss
+Wish
+Yawn
+
+Togetic
+    Moves
+1 Charm
+1 Sweet Kiss
+1 Growl
+1 Magical Leaf
+2 Metronome
+4 Metronome
+9 Sweet Kiss
+13 Yawn
+17 Encore
+21 Ancientpower
+25 Follow Me
+29 Wish
+33 Safeguard
+37 Double-Edge
+41 Baton Pass
+    TMs
+Aerial Ace
+Ancientpower
+Attract
+Baton Pass
+Brick Break
+Charm
+Double Team
+Double-Edge
+Encore
+Facade
+Fly
+Focus Punch
+Follow Me
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Light Screen
+Magical Leaf
+Metronome
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Steel Wing
+Sweet Kiss
+Wish
+Yawn
+
+Natu
+    Moves
+1 Peck
+1 Leer
+10 Night Shade
+20 Teleport
+30 Wish
+30 Future Sight
+40 Confuse Ray
+50 Psychic
+    TMs
+Aerial Ace
+Attract
+Calm Mind
+Confuse Ray
+Double Team
+Facade
+Frustration
+Future Sight
+Giga Drain
+Hidden Power
+Leer
+Light Screen
+Night Shade
+Peck
+Psychic
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Steel Wing
+Teleport
+Thief
+Wish
+
+Xatu
+    Moves
+1 Peck
+1 Leer
+10 Night Shade
+20 Teleport
+35 Wish
+35 Future Sight
+50 Confuse Ray
+65 Psychic
+    TMs
+Aerial Ace
+Attract
+Calm Mind
+Confuse Ray
+Double Team
+Facade
+Fly
+Frustration
+Future Sight
+Giga Drain
+Hidden Power
+Hyper Beam
+Leer
+Light Screen
+Night Shade
+Peck
+Psychic
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Steel Wing
+Teleport
+Thief
+Wish
+
+Mareep
+    Moves
+1 Tackle
+1 Growl
+9 Thundershock
+16 Thunder Wave
+23 Cotton Spore
+30 Light Screen
+37 Thunder
+    TMs
+Attract
+Cotton Spore
+Double Team
+Facade
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Rest
+Return
+Secret Power
+Shock Wave
+Tackle
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+
+Flaaffy
+    Moves
+1 Tackle
+1 Thundershock
+1 Growl
+9 Thundershock
+18 Thunder Wave
+27 Cotton Spore
+36 Light Screen
+45 Thunder
+    TMs
+Attract
+Brick Break
+Cotton Spore
+Double Team
+Facade
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Rest
+Return
+Secret Power
+Shock Wave
+Tackle
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+
+Ampharos
+    Moves
+1 Tackle
+1 Thundershock
+1 Thunder Wave
+1 Growl
+9 Thundershock
+18 Thunder Wave
+27 Cotton Spore
+30 Thunderpunch
+42 Light Screen
+57 Thunder
+    TMs
+Attract
+Brick Break
+Cotton Spore
+Double Team
+Facade
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Rest
+Return
+Secret Power
+Shock Wave
+Tackle
+Thunder
+Thunder Wave
+Thunderbolt
+Thunderpunch
+Thundershock
+
+Bellossom
+    Moves
+1 Sweet Scent
+1 Stun Spore
+1 Absorb
+1 Magical Leaf
+44 Petal Dance
+55 Solarbeam
+    TMs
+Absorb
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Magical Leaf
+Petal Dance
+Rest
+Return
+Safeguard
+Secret Power
+Sludge Bomb
+SolarBeam
+Stun Spore
+Sweet Scent
+
+Marill
+    Moves
+1 Tackle
+3 Defense Curl
+6 Tail Whip
+10 Water Gun
+15 Rollout
+21 Bubblebeam
+28 Double-Edge
+45 Hydro Pump
+    TMs
+Attract
+Brick Break
+Bubblebeam
+Defense Curl
+Dig
+Dive
+Double Team
+Double-Edge
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Pump
+Iron Tail
+Rest
+Return
+Rollout
+Secret Power
+Surf
+Tackle
+Tail Whip
+Water Gun
+Water Pulse
+Waterfall
+
+Azumarill
+    Moves
+1 Tail Whip
+1 Tackle
+1 Defense Curl
+1 Water Gun
+3 Defense Curl
+6 Tail Whip
+10 Water Gun
+15 Rollout
+24 Bubblebeam
+34 Double-Edge
+57 Hydro Pump
+    TMs
+Attract
+Brick Break
+Bubblebeam
+Defense Curl
+Dig
+Dive
+Double Team
+Double-Edge
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Iron Tail
+Rest
+Return
+Rollout
+Secret Power
+Surf
+Tackle
+Tail Whip
+Water Gun
+Water Pulse
+Waterfall
+
+Sudowoodo
+    Moves
+1 Rock Throw
+9 Flail
+10 Mimic
+17 Low Kick
+25 Rock Slide
+33 Block
+41 Faint Attack
+57 Double-Edge
+    TMs
+Attract
+Block
+Brick Break
+Calm Mind
+Dig
+Double Team
+Double-Edge
+Earthquake
+Facade
+Faint Attack
+Flail
+Focus Punch
+Frustration
+Hidden Power
+Low Kick
+Mimic
+Rest
+Return
+Rock Slide
+Rock Throw
+Rock Tomb
+Secret Power
+Taunt
+Thief
+
+Politoed
+    Moves
+1 Doubleslap
+1 Hypnosis
+1 Perish Song
+1 Water Gun
+35 Perish Song
+51 Swagger
+    TMs
+Attract
+Brick Break
+Dig
+Dive
+Double Team
+Doubleslap
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Hypnosis
+Perish Song
+Rest
+Return
+Secret Power
+Surf
+Swagger
+Thief
+Water Gun
+Water Pulse
+Waterfall
+
+Hoppip
+    Moves
+1 Splash
+5 Synthesis
+5 Tail Whip
+10 Tackle
+13 Poisonpowder
+15 Stun Spore
+17 Sleep Powder
+20 Leech Seed
+25 Cotton Spore
+30 Mega Drain
+    TMs
+Aerial Ace
+Attract
+Bullet Seed
+Cotton Spore
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Leech Seed
+Mega Drain
+Poisonpowder
+Rest
+Return
+Secret Power
+Sleep Powder
+SolarBeam
+Splash
+Stun Spore
+Synthesis
+Tackle
+Tail Whip
+
+Skiploom
+    Moves
+1 Synthesis
+1 Tail Whip
+1 Tackle
+1 Splash
+5 Synthesis
+5 Tail Whip
+10 Tackle
+13 Poisonpowder
+15 Stun Spore
+17 Sleep Powder
+22 Leech Seed
+29 Cotton Spore
+36 Mega Drain
+    TMs
+Aerial Ace
+Attract
+Bullet Seed
+Cotton Spore
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Leech Seed
+Mega Drain
+Poisonpowder
+Rest
+Return
+Secret Power
+Sleep Powder
+SolarBeam
+Splash
+Stun Spore
+Synthesis
+Tackle
+Tail Whip
+
+Jumpluff
+    Moves
+1 Tackle
+1 Splash
+1 Synthesis
+1 Bullet Seed
+9 Leech Seed
+12 Stun Spore
+17 Sleep Powder
+24 Cotton Spore
+29 Mega Drain
+38 Silver Wind
+44 Giga Drain
+51 Spore
+    TMs
+Aerial Ace
+Attract
+Absorb
+Bullet Seed
+Spore
+Silver Wind
+Cotton Spore
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Leech Seed
+Mega Drain
+Poisonpowder
+Rest
+Return
+Secret Power
+Sleep Powder
+SolarBeam
+Splash
+Stun Spore
+Synthesis
+Tackle
+Tail Whip
+
+Aipom
+    Moves
+1 Tail Whip
+1 Scratch
+5 Sand-Attack
+8 Astonish
+14 Tickle
+18 Baton Pass
+23 Doubleslap
+27 Swift
+35 Screech
+41 Agility
+52 Iron Tail
+    TMs
+Aerial Ace
+Agility
+Doubleslap
+Astonish
+Attract
+Baton Pass
+Brick Break
+Dig
+Double Team
+Facade
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Iron Tail
+Rest
+Return
+Mud Slap
+Mud Shot
+Sand-Attack
+Scratch
+Screech
+Secret Power
+Swift
+Tail Whip
+Taunt
+Thief
+Tickle
+
+Sunkern
+    Moves
+1 Absorb
+6 Growth
+13 Mega Drain
+18 Ingrain
+25 Endeavor
+37 Synthesis
+42 Giga Drain
+    TMs
+Absorb
+Attract
+Bullet Seed
+Double Team
+Endeavor
+Facade
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Ingrain
+Light Screen
+Mega Drain
+Rest
+Return
+Safeguard
+Secret Power
+Sludge Bomb
+SolarBeam
+Synthesis
+
+Sunflora
+    Moves
+1 Absorb
+1 Pound
+6 Growth
+13 Razor Leaf
+18 Ingrain
+25 Bullet Seed
+37 Petal Dance
+42 Solarbeam
+    TMs
+Absorb
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Hyper Beam
+Ingrain
+Light Screen
+Petal Dance
+Pound
+Razor Leaf
+Rest
+Return
+Safeguard
+Secret Power
+Sludge Bomb
+SolarBeam
+
+Yanma
+    Moves
+1 Tackle
+1 Foresight
+6 Quick Attack
+12 Double Team
+17 Sonicboom
+23 Hypnosis
+28 Detect
+34 Uproar
+39 Wing Attack
+45 Supersonic
+50 Screech
+    TMs
+Aerial Ace
+Attract
+Detect
+Double Team
+Facade
+Foresight
+Frustration
+Giga Drain
+Hidden Power
+Hypnosis
+Quick Attack
+Rest
+Return
+Screech
+Secret Power
+Sonicboom
+Steel Wing
+Supersonic
+Tackle
+Thief
+Uproar
+Wing Attack
+
+Wooper
+    Moves
+1 Tail Whip
+1 Water Gun
+16 Mud Shot
+21 Amnesia
+31 Yawn
+36 Earthquake
+51 Haze
+51 Mist
+    TMs
+Amnesia
+Attract
+Dig
+Dive
+Double Team
+Earthquake
+Facade
+Frustration
+Haze
+Hidden Power
+Iron Tail
+Mist
+Mud Shot
+Rest
+Return
+Secret Power
+Sludge Bomb
+Surf
+Tail Whip
+Water Gun
+Water Pulse
+Waterfall
+Yawn
+
+Quagsire
+    Moves
+1 Tail Whip
+1 Water Gun
+16 Mud Shot
+23 Amnesia
+35 Yawn
+42 Earthquake
+61 Haze
+61 Mist
+    TMs
+Amnesia
+Attract
+Brick Break
+Dig
+Dive
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Haze
+Hidden Power
+Hyper Beam
+Iron Tail
+Mist
+Mud Shot
+Rest
+Return
+Rock Tomb
+Secret Power
+Sludge Bomb
+Surf
+Tail Whip
+Water Gun
+Water Pulse
+Waterfall
+Yawn
+
+Espeon
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Confusion
+23 Quick Attack
+30 Swift
+36 Psybeam
+42 Psych Up
+47 Psychic
+52 Morning Sun
+    TMs
+Attract
+Calm Mind
+Confusion
+Dig
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Morning Sun
+Psybeam
+Psych Up
+Psychic
+Quick Attack
+Reflect
+Rest
+Return
+Sand-Attack
+Secret Power
+Skill Swap
+Swift
+Tackle
+Tail Whip
+
+Umbreon
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Pursuit
+23 Quick Attack
+30 Confuse Ray
+36 Faint Attack
+42 Mean Look
+47 Screech
+52 Moonlight
+    TMs
+Attract
+Confuse Ray
+Dig
+Double Team
+Facade
+Faint Attack
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Mean Look
+Moonlight
+Pursuit
+Quick Attack
+Rest
+Return
+Sand-Attack
+Screech
+Secret Power
+Tackle
+Tail Whip
+Taunt
+Torment
+
+Murkrow
+    Moves
+1 Peck
+9 Astonish
+14 Pursuit
+22 Haze
+27 Night Shade
+35 Faint Attack
+40 Taunt
+48 Mean Look
+    TMs
+Aerial Ace
+Astonish
+Attract
+Calm Mind
+Double Team
+Facade
+Faint Attack
+Fly
+Frustration
+Haze
+Hidden Power
+Mean Look
+Night Shade
+Peck
+Pursuit
+Rest
+Return
+Secret Power
+Steel Wing
+Thief
+Torment
+Taunt
+
+Slowking
+    Moves
+1 Yawn
+1 Tackle
+1 Curse
+6 Growl
+13 Water Gun
+17 Confusion
+24 Disable
+29 Headbutt
+36 Swagger
+40 Psychic
+47 Psych Up
+    TMs
+Attract
+Brick Break
+Calm Mind
+Confusion
+Curse
+Dig
+Disable
+Dive
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Growl
+Headbutt
+Hidden Power
+Hyper Beam
+Iron Tail
+Psych Up
+Psychic
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Surf
+Swagger
+Tackle
+Water Gun
+Water Pulse
+Yawn
+
+Misdreavus
+    Moves
+1 Psywave
+1 Growl
+6 Spite
+11 Astonish
+17 Confuse Ray
+23 Mean Look
+30 Psybeam
+37 Pain Split
+45 Perish Song
+53 Grudge
+    TMs
+Aerial Ace
+Astonish
+Attract
+Calm Mind
+Confuse Ray
+Double Team
+Facade
+Frustration
+Growl
+Grudge
+Hidden Power
+Mean Look
+Pain Split
+Perish Song
+Psybeam
+Psywave
+Rest
+Return
+Secret Power
+Shadow Ball
+Skill Swap
+Spite
+Taunt
+Thief
+Torment
+
+Unown [201]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [202]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [203]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [204]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [205]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [206]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [207]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [208]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [209]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [210]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [211]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [212]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [213]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [214]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [215]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [216]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [217]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [218]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [219]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [220]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [221]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [222]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [223]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [224]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [225]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [226]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Wobbuffet
+    Moves
+1 Counter
+1 Safeguard
+1 Destiny Bond
+1 Mirror Coat
+    TMs
+Counter
+Destiny Bond
+Mirror Coat
+Safeguard
+
+Girafarig
+    Moves
+1 Tackle
+1 Growl
+7 Astonish
+13 Confusion
+19 Stomp
+25 Odor Sleuth
+31 Agility
+37 Baton Pass
+43 Psybeam
+49 Crunch
+    TMs
+Agility
+Astonish
+Attract
+Baton Pass
+Calm Mind
+Confusion
+Crunch
+Double Team
+Earthquake
+Facade
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Odor Sleuth
+Psybeam
+Psychic
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Stomp
+Tackle
+Thief
+
+Pineco
+    Moves
+1 Tackle
+8 Selfdestruct
+15 Take Down
+22 Rapid Spin
+29 Bide
+36 Explosion
+43 Spikes
+50 Double-Edge
+    TMs
+Attract
+Bide
+Dig
+Double Team
+Double-Edge
+Earthquake
+Explosion
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Light Screen
+Rapid Spin
+Reflect
+Rest
+Return
+Secret Power
+Selfdestruct
+Spikes
+Tackle
+Take Down
+
+Forretress
+    Moves
+1 Selfdestruct
+1 Tackle
+8 Selfdestruct
+15 Take Down
+22 Rapid Spin
+29 Bide
+31 Zap Cannon
+39 Explosion
+49 Spikes
+59 Double-Edge
+    TMs
+Attract
+Bide
+Dig
+Double Team
+Double-Edge
+Earthquake
+Explosion
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Light Screen
+Rapid Spin
+Reflect
+Rest
+Return
+Secret Power
+Selfdestruct
+Spikes
+Tackle
+Take Down
+Zap Cannon
+
+Dunsparce
+    Moves
+1 Rage
+4 Defense Curl
+11 Yawn
+14 Glare
+21 Rollout
+24 Spite
+31 Pursuit
+34 Screech
+41 Take Down
+44 Flail
+51 Endeavor
+    TMs
+Attract
+Calm Mind
+Defense Curl
+Dig
+Double Team
+Earthquake
+Endeavor
+Facade
+Flail
+Frustration
+Glare
+Hidden Power
+Iron Tail
+Pursuit
+Rage
+Rest
+Return
+Rock Tomb
+Rollout
+Screech
+Secret Power
+Spite
+Take Down
+Thief
+Yawn
+
+Gligar
+    Moves
+1 Poison Sting
+6 Sand-Attack
+13 Harden
+20 Quick Attack
+28 Faint Attack
+36 Slash
+44 Screech
+52 Guillotine
+    TMs
+Aerial Ace
+Attract
+Dig
+Double Team
+Earthquake
+Facade
+Faint Attack
+Frustration
+Guillotine
+Harden
+Hidden Power
+Iron Tail
+Poison Sting
+Quick Attack
+Rest
+Return
+Rock Tomb
+Sand-Attack
+Screech
+Secret Power
+Slash
+Sludge Bomb
+Steel Wing
+Thief
+
+Steelix
+    Moves
+1 Screech
+1 Tackle
+8 Bind
+12 Rock Throw
+19 Harden
+23 Rage
+30 Dragonbreath
+45 Iron Tail
+52 Crunch
+56 Double-Edge
+    TMs
+Attract
+Bind
+Crunch
+Dig
+Double Team
+Double-Edge
+Dragonbreath
+Earthquake
+Facade
+Frustration
+Harden
+Hidden Power
+Hyper Beam
+Iron Tail
+Rage
+Rest
+Return
+Roar
+Rock Throw
+Rock Tomb
+Screech
+Secret Power
+Tackle
+Taunt
+Torment
+
+Snubbull
+    Moves
+1 Scary Face
+1 Tackle
+4 Tail Whip
+8 Charm
+13 Bite
+19 Lick
+26 Roar
+34 Rage
+43 Take Down
+53 Crunch
+    TMs
+Attract
+Bite
+Brick Break
+Bulk Up
+Charm
+Crunch
+Dig
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Lick
+Overheat
+Rage
+Rest
+Return
+Roar
+Scary Face
+Secret Power
+Sludge Bomb
+Tackle
+Tail Whip
+Take Down
+Taunt
+Thief
+Torment
+
+Granbull
+    Moves
+1 Scary Face
+1 Tackle
+4 Tail Whip
+8 Charm
+13 Bite
+19 Lick
+28 Roar
+38 Rage
+49 Take Down
+61 Crunch
+    TMs
+Attract
+Bite
+Brick Break
+Bulk Up
+Charm
+Crunch
+Dig
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Lick
+Overheat
+Rage
+Rest
+Return
+Roar
+Rock Tomb
+Scary Face
+Secret Power
+Sludge Bomb
+Tackle
+Tail Whip
+Take Down
+Taunt
+Thief
+Torment
+
+Qwilfish
+    Moves
+1 Tackle
+1 Poison Sting
+1 Spikes
+9 Harden
+9 Minimize
+13 Water Gun
+21 Pin Missile
+25 Revenge
+33 Take Down
+37 Hydro Pump
+45 Destiny Bond
+    TMs
+Attract
+Destiny Bond
+Dive
+Double Team
+Facade
+Frustration
+Harden
+Hidden Power
+Hydro Pump
+Minimize
+Pin Missile
+Poison Sting
+Rest
+Return
+Revenge
+Secret Power
+Sludge Bomb
+Spikes
+Surf
+Tackle
+Take Down
+Water Gun
+Water Pulse
+Waterfall
+
+Scizor
+    Moves
+1 Quick Attack
+1 Leer
+6 Focus Energy
+11 Pursuit
+16 False Swipe
+21 Agility
+26 Metal Claw
+31 Slash
+36 Swords Dance
+41 Double Team
+41 Iron Defense
+46 Fury Cutter
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Facade
+False Swipe
+Focus Energy
+Frustration
+Fury Cutter
+Hidden Power
+Hyper Beam
+Iron Defense
+Leer
+Metal Claw
+Pursuit
+Quick Attack
+Rest
+Return
+Secret Power
+Slash
+Steel Wing
+Swords Dance
+Thief
+
+Shuckle
+    Moves
+1 Withdraw
+1 Constrict
+9 Wrap
+14 Encore
+23 Safeguard
+28 Bide
+37 Rest
+    TMs
+Attract
+Bide
+Constrict
+Dig
+Double Team
+Earthquake
+Encore
+Facade
+Frustration
+Hidden Power
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Sludge Bomb
+Withdraw
+Wrap
+
+Heracross
+    Moves
+1 Tackle
+1 Leer
+6 Horn Attack
+11 Endure
+17 Fury Attack
+23 Brick Break
+30 Counter
+37 Take Down
+45 Reversal
+53 Megahorn
+    TMs
+Attract
+Brick Break
+Bulk Up
+Counter
+Dig
+Double Team
+Earthquake
+Endure
+Facade
+Focus Punch
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Hyper Beam
+Leer
+Megahorn
+Rest
+Return
+Reversal
+Rock Tomb
+Secret Power
+Tackle
+Take Down
+Thief
+
+Sneasel
+    Moves
+1 Taunt
+1 Leer
+1 Scratch
+8 Quick Attack
+15 Screech
+22 Faint Attack
+29 Fury Swipes
+36 Agility
+43 Icy Wind
+50 Slash
+57 Beat Up
+64 Metal Claw
+    TMs
+Aerial Ace
+Agility
+Attract
+Beat Up
+Blizzard
+Brick Break
+Calm Mind
+Dig
+Double Team
+Facade
+Faint Attack
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Ice Beam
+Icy Wind
+Iron Tail
+Leer
+Metal Claw
+Quick Attack
+Rest
+Return
+Scratch
+Screech
+Secret Power
+Slash
+Surf
+Taunt
+Thief
+Torment
+
+Teddiursa
+    Moves
+1 Leer
+1 Scratch
+7 Lick
+13 Fury Swipes
+19 Fake Tears
+25 Faint Attack
+31 Rest
+37 Slash
+43 Snore
+49 Thrash
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bulk Up
+Dig
+Double Team
+Earthquake
+Facade
+Faint Attack
+Fake Tears
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Leer
+Lick
+Rest
+Return
+Roar
+Scratch
+Secret Power
+Slash
+Snore
+Taunt
+Thief
+Thrash
+Torment
+
+Ursaring
+    Moves
+1 Lick
+1 Leer
+1 Scratch
+1 Fury Swipes
+7 Lick
+13 Fury Swipes
+19 Fake Tears
+25 Faint Attack
+31 Rest
+37 Slash
+43 Snore
+49 Thrash
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bulk Up
+Dig
+Double Team
+Earthquake
+Facade
+Faint Attack
+Fake Tears
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Hyper Beam
+Leer
+Lick
+Rest
+Return
+Roar
+Rock Tomb
+Scratch
+Secret Power
+Slash
+Snore
+Taunt
+Thief
+Thrash
+Torment
+
+Slugma
+    Moves
+1 Yawn
+1 Smog
+8 Ember
+15 Rock Throw
+22 Harden
+29 Amnesia
+36 Flamethrower
+43 Rock Slide
+50 Body Slam
+    TMs
+Amnesia
+Attract
+Body Slam
+Double Team
+Ember
+Facade
+Fire Blast
+Flamethrower
+Frustration
+Harden
+Hidden Power
+Light Screen
+Overheat
+Reflect
+Rest
+Return
+Rock Slide
+Rock Throw
+Secret Power
+Smog
+Yawn
+
+Magcargo
+    Moves
+1 Yawn
+1 Rock Throw
+1 Smog
+1 Ember
+8 Ember
+15 Rock Throw
+22 Harden
+29 Amnesia
+36 Flamethrower
+48 Rock Slide
+60 Body Slam
+    TMs
+Amnesia
+Attract
+Body Slam
+Double Team
+Earthquake
+Ember
+Facade
+Fire Blast
+Flamethrower
+Frustration
+Harden
+Hidden Power
+Hyper Beam
+Light Screen
+Overheat
+Reflect
+Rest
+Return
+Rock Slide
+Rock Throw
+Rock Tomb
+Secret Power
+Smog
+Yawn
+
+Swinub
+    Moves
+1 Odor Sleuth
+1 Tackle
+10 Powder Snow
+19 Endure
+28 Take Down
+37 Mist
+46 Blizzard
+55 Amnesia
+    TMs
+Amnesia
+Attract
+Blizzard
+Dig
+Double Team
+Earthquake
+Endure
+Facade
+Frustration
+Hidden Power
+Ice Beam
+Light Screen
+Mist
+Odor Sleuth
+Powder Snow
+Reflect
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Tackle
+Take Down
+
+Piloswine
+    Moves
+1 Odor Sleuth
+1 Powder Snow
+1 Endure
+1 Horn Attack
+10 Powder Snow
+19 Endure
+28 Take Down
+33 Fury Attack
+42 Mist
+56 Blizzard
+70 Amnesia
+    TMs
+Amnesia
+Attract
+Blizzard
+Dig
+Double Team
+Earthquake
+Endure
+Facade
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Hyper Beam
+Ice Beam
+Light Screen
+Mist
+Odor Sleuth
+Powder Snow
+Reflect
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Take Down
+
+Corsola
+    Moves
+1 Tackle
+6 Harden
+12 Bubble
+17 Recover
+17 Refresh
+23 Bubblebeam
+28 Spike Cannon
+34 Rock Blast
+39 Mirror Coat
+45 Ancientpower
+    TMs
+Ancientpower
+Attract
+Bubble
+Bubblebeam
+Calm Mind
+Dig
+Double Team
+Earthquake
+Facade
+Frustration
+Harden
+Hidden Power
+Light Screen
+Mirror Coat
+Recover
+Reflect
+Refresh
+Rest
+Return
+Rock Blast
+Rock Tomb
+Safeguard
+Secret Power
+Spike Cannon
+Surf
+Tackle
+Water Pulse
+
+Remoraid
+    Moves
+1 Water Gun
+11 Lock-On
+22 Aurora Beam
+22 Psybeam
+22 Bubblebeam
+33 Focus Energy
+44 Ice Beam
+55 Hyper Beam
+    TMs
+Attract
+Aurora Beam
+Bubblebeam
+Dive
+Double Team
+Facade
+Focus Energy
+Frustration
+Hidden Power
+Hyper Beam
+Lock-On
+Psybeam
+Rest
+Return
+Secret Power
+Surf
+Thief
+Water Gun
+Water Pulse
+Waterfall
+Ice Beam
+
+Octillery
+    Moves
+1 Water Gun
+11 Constrict
+22 Aurora Beam
+22 Psybeam
+22 Bubblebeam
+25 Octazooka
+38 Focus Energy
+54 Ice Beam
+70 Hyper Beam
+    TMs
+Attract
+Aurora Beam
+Bubblebeam
+Bullet Seed
+Constrict
+Dive
+Double Team
+Facade
+Focus Energy
+Frustration
+Hidden Power
+Hyper Beam
+Octazooka
+Psybeam
+Rest
+Return
+Secret Power
+Sludge Bomb
+Surf
+Thief
+Water Gun
+Water Pulse
+Waterfall
+Ice Beam
+
+Delibird
+    Moves
+1 Present
+    TMs
+Aerial Ace
+Attract
+Blizzard
+Double Team
+Facade
+Fly
+Focus Punch
+Frustration
+Hidden Power
+Ice Beam
+Present
+Rest
+Return
+Secret Power
+Thief
+
+Mantine
+    Moves
+1 Bubble
+1 Tackle
+8 Supersonic
+15 Bubblebeam
+22 Take Down
+29 Agility
+36 Wing Attack
+43 Water Pulse
+50 Confuse Ray
+    TMs
+Aerial Ace
+Agility
+Attract
+Bubble
+Bubblebeam
+Confuse Ray
+Dive
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Rest
+Return
+Secret Power
+Supersonic
+Surf
+Tackle
+Take Down
+Water Pulse
+Waterfall
+Wing Attack
+
+Skarmory
+    Moves
+1 Peck
+1 Leer
+10 Sand-Attack
+13 Swift
+16 Agility
+26 Fury Attack
+29 Air Cutter
+32 Steel Wing
+42 Spikes
+45 Metal Sound
+    TMs
+Aerial Ace
+Agility
+Air Cutter
+Attract
+Double Team
+Facade
+Fly
+Frustration
+Fury Attack
+Hidden Power
+Leer
+Metal Sound
+Peck
+Rest
+Return
+Roar
+Sand-Attack
+Secret Power
+Spikes
+Steel Wing
+Swift
+Taunt
+Thief
+Torment
+
+Houndour
+    Moves
+1 Leer
+1 Ember
+7 Howl
+13 Smog
+19 Roar
+25 Bite
+31 Odor Sleuth
+37 Faint Attack
+43 Flamethrower
+49 Crunch
+    TMs
+Attract
+Bite
+Crunch
+Double Team
+Ember
+Facade
+Faint Attack
+Fire Blast
+Flamethrower
+Frustration
+Hidden Power
+Howl
+Iron Tail
+Leer
+Odor Sleuth
+Overheat
+Rest
+Return
+Roar
+Secret Power
+Sludge Bomb
+Smog
+Taunt
+Thief
+Torment
+
+Houndoom
+    Moves
+1 Howl
+1 Leer
+1 Ember
+7 Howl
+13 Smog
+19 Roar
+27 Bite
+35 Odor Sleuth
+43 Faint Attack
+51 Flamethrower
+59 Crunch
+    TMs
+Attract
+Bite
+Crunch
+Double Team
+Ember
+Facade
+Faint Attack
+Fire Blast
+Flamethrower
+Frustration
+Hidden Power
+Howl
+Hyper Beam
+Iron Tail
+Leer
+Odor Sleuth
+Overheat
+Rest
+Return
+Roar
+Secret Power
+Sludge Bomb
+Smog
+Taunt
+Thief
+Torment
+
+Kingdra
+    Moves
+1 Bubble
+1 Smokescreen
+1 Leer
+1 Water Gun
+8 Smokescreen
+15 Leer
+22 Water Gun
+29 Twister
+40 Agility
+51 Hydro Pump
+62 Dragon Dance
+    TMs
+Agility
+Attract
+Bubble
+Dive
+Double Team
+Dragon Dance
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Leer
+Rest
+Return
+Secret Power
+Smokescreen
+Surf
+Twister
+Water Gun
+Water Pulse
+Waterfall
+
+Phanpy
+    Moves
+1 Odor Sleuth
+1 Tackle
+1 Growl
+9 Defense Curl
+17 Flail
+25 Take Down
+33 Rollout
+41 Endure
+49 Double-Edge
+    TMs
+Attract
+Defense Curl
+Double Team
+Double-Edge
+Earthquake
+Endure
+Facade
+Flail
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Odor Sleuth
+Rest
+Return
+Roar
+Rock Tomb
+Rollout
+Secret Power
+Tackle
+Take Down
+
+Donphan
+    Moves
+1 Odor Sleuth
+1 Horn Attack
+1 Growl
+9 Defense Curl
+17 Flail
+25 Fury Attack
+33 Rollout
+41 Rapid Spin
+49 Earthquake
+    TMs
+Attract
+Defense Curl
+Double Team
+Earthquake
+Facade
+Flail
+Frustration
+Fury Attack
+Growl
+Hidden Power
+Horn Attack
+Hyper Beam
+Iron Tail
+Odor Sleuth
+Rapid Spin
+Rest
+Return
+Roar
+Rock Tomb
+Rollout
+Secret Power
+
+Porygon2
+    Moves
+1 Tackle
+1 Conversion
+1 Conversion 2
+9 Agility
+12 Psybeam
+20 Recover
+24 Defense Curl
+32 Lock-On
+36 Tri Attack
+44 Recycle
+48 Zap Cannon
+    TMs
+Aerial Ace
+Agility
+Conversion
+Conversion 2
+Defense Curl
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Lock-On
+Psybeam
+Recover
+Recycle
+Rest
+Return
+Secret Power
+Tackle
+Thief
+Tri Attack
+Zap Cannon
+
+Stantler
+    Moves
+1 Tackle
+7 Leer
+11 Astonish
+17 Hypnosis
+21 Stomp
+27 Sand-Attack
+31 Role Play
+37 Take Down
+41 Confuse Ray
+47 Calm Mind
+    TMs
+Astonish
+Attract
+Calm Mind
+Confuse Ray
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Hypnosis
+Iron Tail
+Leer
+Light Screen
+Reflect
+Rest
+Return
+Roar
+Role Play
+Sand-Attack
+Secret Power
+Skill Swap
+Stomp
+Tackle
+Take Down
+Thief
+
+Smeargle
+    Moves
+1 Sketch
+11 Sketch
+21 Sketch
+31 Sketch
+41 Sketch
+51 Sketch
+61 Sketch
+71 Sketch
+81 Sketch
+91 Sketch
+    TMs
+Sketch
+
+Tyrogue
+    Moves
+1 Tackle
+    TMs
+Attract
+Brick Break
+Bulk Up
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Rest
+Return
+Secret Power
+Tackle
+Thief
+
+Hitmontop
+    Moves
+1 Rolling Kick
+1 Revenge
+7 Focus Energy
+13 Pursuit
+19 Quick Attack
+20 Triple Kick
+25 Rapid Spin
+31 Counter
+37 Agility
+43 Detect
+49 Endeavor
+    TMs
+Agility
+Attract
+Brick Break
+Bulk Up
+Counter
+Detect
+Dig
+Double Team
+Earthquake
+Endeavor
+Facade
+Focus Energy
+Frustration
+Hidden Power
+Pursuit
+Quick Attack
+Rapid Spin
+Rest
+Return
+Revenge
+Rolling Kick
+Secret Power
+Thief
+Triple Kick
+
+Smoochum
+    Moves
+1 Lick
+1 Pound
+9 Sweet Kiss
+13 Powder Snow
+21 Confusion
+25 Sing
+33 Mean Look
+37 Fake Tears
+45 Psychic
+49 Perish Song
+57 Blizzard
+    TMs
+Attract
+Blizzard
+Calm Mind
+Confusion
+Double Team
+Facade
+Fake Tears
+Frustration
+Hidden Power
+Ice Beam
+Lick
+Light Screen
+Mean Look
+Perish Song
+Pound
+Powder Snow
+Psychic
+Reflect
+Rest
+Return
+Secret Power
+Sing
+Skill Swap
+Sweet Kiss
+Thief
+
+Elekid
+    Moves
+1 Quick Attack
+1 Leer
+9 Thunderpunch
+17 Light Screen
+25 Swift
+33 Screech
+41 Thunderbolt
+49 Thunder
+    TMs
+Attract
+Brick Break
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Leer
+Light Screen
+Quick Attack
+Rest
+Return
+Screech
+Secret Power
+Shock Wave
+Swift
+Thief
+Thunder
+Thunderbolt
+Thunderpunch
+
+Magby
+    Moves
+1 Ember
+7 Leer
+13 Smog
+19 Fire Punch
+25 Smokescreen
+37 Flamethrower
+43 Confuse Ray
+49 Fire Blast
+    TMs
+Attract
+Brick Break
+Confuse Ray
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Punch
+Flamethrower
+Focus Punch
+Frustration
+Hidden Power
+Iron Tail
+Leer
+Rest
+Return
+Secret Power
+Smog
+Smokescreen
+Thief
+
+Miltank
+    Moves
+1 Tackle
+4 Growl
+8 Defense Curl
+13 Stomp
+19 Milk Drink
+26 Bide
+34 Rollout
+43 Body Slam
+53 Heal Bell
+    TMs
+Attract
+Bide
+Body Slam
+Brick Break
+Defense Curl
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Growl
+Heal Bell
+Hidden Power
+Hyper Beam
+Iron Tail
+Milk Drink
+Rest
+Return
+Rock Tomb
+Rollout
+Secret Power
+Stomp
+Surf
+Tackle
+
+Blissey
+    Moves
+1 Growl
+1 Pound
+4 Tail Whip
+7 Refresh
+10 Softboiled
+13 Doubleslap
+18 Minimize
+23 Sing
+28 Egg Bomb
+33 Defense Curl
+40 Light Screen
+47 Double-Edge
+    TMs
+Attract
+Brick Break
+Calm Mind
+Defense Curl
+Double-Edge
+Doubleslap
+Earthquake
+Egg Bomb
+Facade
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Minimize
+Pound
+Refresh
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Sing
+Skill Swap
+Softboiled
+Tail Whip
+
+Raikou
+    Moves
+1 Bite
+1 Leer
+11 Thundershock
+21 Roar
+31 Quick Attack
+41 Spark
+51 Reflect
+61 Crunch
+71 Thunder
+81 Calm Mind
+    TMs
+Bite
+Calm Mind
+Crunch
+Dig
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Quick Attack
+Reflect
+Rest
+Return
+Roar
+Secret Power
+Shock Wave
+Spark
+Thunder
+Thunderbolt
+Thundershock
+
+Entei
+    Moves
+1 Bite
+1 Leer
+11 Ember
+21 Roar
+31 Fire Spin
+41 Stomp
+51 Flamethrower
+61 Swagger
+71 Fire Blast
+81 Calm Mind
+    TMs
+Bite
+Calm Mind
+Dig
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Reflect
+Rest
+Return
+Roar
+Secret Power
+Stomp
+Swagger
+
+Suicune
+    Moves
+1 Bite
+1 Leer
+11 Bubblebeam
+31 Gust
+41 Aurora Beam
+51 Mist
+61 Mirror Coat
+71 Hydro Pump
+81 Calm Mind
+    TMs
+Aurora Beam
+Bite
+Bubblebeam
+Calm Mind
+Dig
+Dive
+Double Team
+Facade
+Frustration
+Gust
+Hidden Power
+Hydro Pump
+Hyper Beam
+Iron Tail
+Leer
+Mirror Coat
+Mist
+Reflect
+Rest
+Return
+Roar
+Secret Power
+Surf
+Water Pulse
+Waterfall
+
+Larvitar
+    Moves
+1 Bite
+1 Leer
+15 Screech
+22 Rock Slide
+29 Thrash
+36 Scary Face
+43 Crunch
+50 Earthquake
+57 Hyper Beam
+    TMs
+Attract
+Bite
+Brick Break
+Crunch
+Dig
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Leer
+Rest
+Return
+Rock Slide
+Scary Face
+Screech
+Secret Power
+Taunt
+Thrash
+Torment
+
+Pupitar
+    Moves
+1 Screech
+1 Bite
+1 Leer
+15 Screech
+22 Rock Slide
+29 Thrash
+38 Scary Face
+47 Crunch
+56 Earthquake
+65 Hyper Beam
+    TMs
+Attract
+Bite
+Brick Break
+Crunch
+Dig
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Leer
+Rest
+Return
+Rock Slide
+Scary Face
+Screech
+Secret Power
+Taunt
+Thrash
+Torment
+
+Tyranitar
+    Moves
+1 Screech
+1 Bite
+1 Leer
+15 Screech
+22 Rock Slide
+29 Thrash
+38 Scary Face
+47 Crunch
+61 Earthquake
+75 Hyper Beam
+    TMs
+Aerial Ace
+Attract
+Bite
+Brick Break
+Crunch
+Dig
+Double Team
+Dragon Claw
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Rest
+Return
+Roar
+Rock Slide
+Rock Tomb
+Scary Face
+Screech
+Secret Power
+Surf
+Taunt
+Thrash
+Torment
+
+Lugia
+    Moves
+1 Whirlwind
+11 Safeguard
+22 Gust
+33 Recover
+44 Hydro Pump
+66 Swift
+77 Aeroblast
+88 Ancientpower
+99 Future Sight
+    TMs
+Aerial Ace
+Aeroblast
+Ancientpower
+Calm Mind
+Dig
+Dive
+Double Team
+Earthquake
+Facade
+Fly
+Frustration
+Future Sight
+Giga Drain
+Gust
+Hidden Power
+Hydro Pump
+Hyper Beam
+Iron Tail
+Light Screen
+Psychic
+Recover
+Reflect
+Rest
+Roar
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Steel Wing
+Surf
+Swift
+Waterfall
+Whirlwind
+
+Ho-Oh
+    Moves
+1 Whirlwind
+11 Safeguard
+22 Gust
+33 Recover
+44 Fire Blast
+66 Swift
+77 Sacred Fire
+88 Ancientpower
+99 Future Sight
+    TMs
+Aerial Ace
+Ancientpower
+Calm Mind
+Double Team
+Earthquake
+Facade
+Fire Blast
+Flamethrower
+Fly
+Frustration
+Future Sight
+Giga Drain
+Gust
+Hidden Power
+Hyper Beam
+Light Screen
+Overheat
+Recover
+Reflect
+Rest
+Return
+Roar
+Sacred Fire
+Safeguard
+Secret Power
+Steel Wing
+Swift
+Whirlwind
+
+Celebi
+    Moves
+1 Heal Bell
+1 Recover
+1 Confusion
+1 Leech Seed
+10 Safeguard
+20 Ancientpower
+30 Future Sight
+40 Baton Pass
+50 Perish Song
+    TMs
+Aerial Ace
+Ancientpower
+Baton Pass
+Calm Mind
+Confusion
+Double Team
+Facade
+Frustration
+Future Sight
+Giga Drain
+Heal Bell
+Hidden Power
+Hyper Beam
+Leech Seed
+Light Screen
+Perish Song
+Psychic
+Recover
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+SolarBeam
+
+Treecko
+    Moves
+1 Leer
+1 Pound
+6 Absorb
+11 Quick Attack
+16 Pursuit
+21 Screech
+26 Mega Drain
+31 Agility
+41 Detect
+46 Giga Drain
+    TMs
+Absorb
+Aerial Ace
+Agility
+Attract
+Brick Break
+Bullet Seed
+Detect
+Dig
+Double Team
+Facade
+Focus Punch
+Frustration
+Giga Drain
+Hidden Power
+Iron Tail
+Leer
+Mega Drain
+Pound
+Pursuit
+Quick Attack
+Rest
+Return
+Rock Tomb
+Safeguard
+Screech
+Secret Power
+SolarBeam
+
+Grovyle
+    Moves
+1 Absorb
+1 Quick Attack
+1 Leer
+1 Pound
+6 Absorb
+11 Quick Attack
+16 Fury Cutter
+17 Pursuit
+23 Screech
+29 Leaf Blade
+35 Agility
+47 Detect
+53 False Swipe
+    TMs
+Absorb
+Aerial Ace
+Agility
+Attract
+Brick Break
+Bullet Seed
+Detect
+Dig
+Double Team
+Facade
+False Swipe
+Focus Punch
+Frustration
+Fury Cutter
+Giga Drain
+Hidden Power
+Iron Tail
+Leaf Blade
+Leer
+Pound
+Pursuit
+Quick Attack
+Rest
+Return
+Rock Tomb
+Safeguard
+Screech
+Secret Power
+SolarBeam
+
+Sceptile
+    Moves
+1 Absorb
+1 Quick Attack
+1 Leer
+1 Pound
+6 Absorb
+11 Quick Attack
+16 Fury Cutter
+17 Pursuit
+23 Screech
+29 Leaf Blade
+35 Agility
+51 Detect
+59 False Swipe
+    TMs
+Absorb
+Aerial Ace
+Agility
+Attract
+Brick Break
+Bullet Seed
+Detect
+Dig
+Double Team
+Dragon Claw
+Earthquake
+Facade
+False Swipe
+Focus Punch
+Frustration
+Fury Cutter
+Giga Drain
+Hidden Power
+Hyper Beam
+Iron Tail
+Leaf Blade
+Leer
+Pound
+Pursuit
+Quick Attack
+Rest
+Return
+Roar
+Rock Tomb
+Safeguard
+Screech
+Secret Power
+SolarBeam
+
+Torchic
+    Moves
+1 Growl
+1 Scratch
+7 Focus Energy
+10 Ember
+16 Peck
+19 Sand-Attack
+25 Fire Spin
+28 Quick Attack
+34 Slash
+37 Mirror Move
+43 Flamethrower
+    TMs
+Aerial Ace
+Attract
+Dig
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flamethrower
+Focus Energy
+Frustration
+Growl
+Hidden Power
+Mirror Move
+Overheat
+Peck
+Quick Attack
+Rest
+Return
+Rock Tomb
+Sand-Attack
+Scratch
+Secret Power
+Slash
+
+Combusken
+    Moves
+1 Focus Energy
+1 Growl
+1 Scratch
+1 Ember
+7 Focus Energy
+13 Ember
+16 Double Kick
+17 Peck
+21 Sand-Attack
+28 Bulk Up
+32 Quick Attack
+39 Slash
+43 Mirror Move
+50 Sky Uppercut
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bulk Up
+Dig
+Double Kick
+Double Team
+Ember
+Facade
+Fire Blast
+Flamethrower
+Focus Energy
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Mirror Move
+Overheat
+Peck
+Quick Attack
+Rest
+Return
+Rock Tomb
+Sand-Attack
+Scratch
+Secret Power
+Sky Uppercut
+Slash
+
+Blaziken
+    Moves
+1 Focus Energy
+1 Growl
+1 Scratch
+1 Ember
+2 Fire Punch
+7 Focus Energy
+13 Ember
+16 Double Kick
+17 Peck
+21 Sand-Attack
+28 Bulk Up
+32 Quick Attack
+36 Blaze Kick
+42 Slash
+49 Mirror Move
+59 Sky Uppercut
+    TMs
+Aerial Ace
+Attract
+Blaze Kick
+Brick Break
+Bulk Up
+Dig
+Double Kick
+Double Team
+Earthquake
+Ember
+Facade
+Fire Blast
+Fire Punch
+Flamethrower
+Focus Energy
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Mirror Move
+Overheat
+Peck
+Quick Attack
+Rest
+Return
+Roar
+Rock Tomb
+Sand-Attack
+Scratch
+Secret Power
+Sky Uppercut
+Slash
+
+Mudkip
+    Moves
+1 Tackle
+1 Growl
+6 Mud-Slap
+10 Water Gun
+15 Bide
+19 Foresight
+24 Mud Sport
+28 Take Down
+33 Whirlpool
+42 Hydro Pump
+46 Endeavor
+    TMs
+Attract
+Bide
+Dig
+Dive
+Double Team
+Endeavor
+Facade
+Foresight
+Frustration
+Growl
+Hidden Power
+Hydro Pump
+Iron Tail
+Mud Sport
+Mud-Slap
+Rest
+Return
+Rock Tomb
+Secret Power
+Surf
+Tackle
+Take Down
+Water Gun
+Water Pulse
+Waterfall
+Whirlpool
+
+Marshtomp
+    Moves
+1 Tackle
+1 Mud-Slap
+1 Growl
+1 Water Gun
+6 Mud-Slap
+10 Water Gun
+15 Bide
+16 Mud Shot
+20 Foresight
+25 Mud Sport
+31 Take Down
+37 Muddy Water
+46 Earthquake
+53 Endeavor
+    TMs
+Attract
+Bide
+Dig
+Dive
+Double Team
+Earthquake
+Endeavor
+Facade
+Foresight
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Mud Shot
+Mud Sport
+Mud-Slap
+Muddy Water
+Rest
+Return
+Rock Tomb
+Secret Power
+Surf
+Tackle
+Take Down
+Water Gun
+Water Pulse
+Waterfall
+
+Swampert
+    Moves
+1 Tackle
+1 Mud-Slap
+1 Growl
+1 Water Gun
+6 Mud-Slap
+10 Water Gun
+15 Bide
+16 Mud Shot
+20 Foresight
+25 Mud Sport
+31 Take Down
+39 Muddy Water
+52 Earthquake
+61 Endeavor
+    TMs
+Attract
+Bide
+Brick Break
+Dig
+Dive
+Double Team
+Earthquake
+Endeavor
+Facade
+Focus Punch
+Foresight
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Mud Shot
+Mud Sport
+Mud-Slap
+Muddy Water
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Surf
+Tackle
+Take Down
+Water Gun
+Water Pulse
+Waterfall
+
+Poochyena
+    Moves
+1 Tackle
+5 Howl
+9 Sand-Attack
+13 Bite
+17 Odor Sleuth
+21 Roar
+25 Swagger
+29 Scary Face
+33 Take Down
+37 Taunt
+41 Crunch
+45 Thief
+    TMs
+Attract
+Bite
+Crunch
+Dig
+Double Team
+Facade
+Frustration
+Hidden Power
+Howl
+Iron Tail
+Odor Sleuth
+Rest
+Return
+Roar
+Sand-Attack
+Scary Face
+Secret Power
+Swagger
+Tackle
+Take Down
+Taunt
+Thief
+Torment
+
+Mightyena
+    Moves
+1 Bite
+1 Sand-Attack
+1 Tackle
+1 Howl
+5 Howl
+9 Sand-Attack
+13 Bite
+17 Odor Sleuth
+22 Roar
+27 Swagger
+32 Scary Face
+37 Take Down
+42 Taunt
+47 Crunch
+52 Thief
+    TMs
+Attract
+Bite
+Crunch
+Dig
+Double Team
+Facade
+Frustration
+Hidden Power
+Howl
+Hyper Beam
+Iron Tail
+Odor Sleuth
+Rest
+Return
+Roar
+Sand-Attack
+Scary Face
+Secret Power
+Swagger
+Tackle
+Take Down
+Taunt
+Thief
+Torment
+
+Zigzagoon
+    Moves
+1 Tackle
+1 Growl
+5 Tail Whip
+9 Headbutt
+13 Sand-Attack
+17 Odor Sleuth
+21 Mud Sport
+25 Pin Missile
+29 Covet
+33 Flail
+37 Rest
+41 Belly Drum
+    TMs
+Attract
+Belly Drum
+Covet
+Dig
+Facade
+Flail
+Frustration
+Growl
+Headbutt
+Hidden Power
+Iron Tail
+Mud Sport
+Odor Sleuth
+Pin Missile
+Return
+Sand-Attack
+Secret Power
+Surf
+Tackle
+Tail Whip
+Thief
+Rest
+
+Linoone
+    Moves
+1 Tail Whip
+1 Headbutt
+1 Tackle
+1 Growl
+5 Tail Whip
+9 Headbutt
+13 Sand-Attack
+17 Odor Sleuth
+23 Mud Sport
+29 Fury Swipes
+35 Covet
+41 Slash
+47 Rest
+53 Belly Drum
+    TMs
+Attract
+Belly Drum
+Covet
+Dig
+Double Team
+Facade
+Frustration
+Fury Swipes
+Growl
+Headbutt
+Hidden Power
+Hyper Beam
+Iron Tail
+Mud Sport
+Odor Sleuth
+Rest
+Return
+Roar
+Sand-Attack
+Secret Power
+Slash
+Surf
+Tackle
+Tail Whip
+Thief
+
+Wurmple
+    Moves
+1 Tackle
+2 String Shot
+5 Poison Sting
+    TMs
+Poison Sting
+String Shot
+Tackle
+
+Silcoon
+    Moves
+1 Harden
+7 Harden
+    TMs
+Harden
+
+Beautifly
+    Moves
+1 Absorb
+10 Absorb
+13 Gust
+17 Stun Spore
+20 Morning Sun
+24 Mega Drain
+27 Whirlwind
+31 Attract
+34 Silver Wind
+38 Giga Drain
+    TMs
+Absorb
+Aerial Ace
+Attract
+Double Team
+Facade
+Frustration
+Giga Drain
+Gust
+Hidden Power
+Hyper Beam
+Mega Drain
+Morning Sun
+Rest
+Return
+Safeguard
+Secret Power
+Silver Wind
+Stun Spore
+Thief
+Whirlwind
+
+Cascoon
+    Moves
+1 Harden
+7 Harden
+    TMs
+Harden
+
+Dustox
+    Moves
+1 Confusion
+10 Confusion
+13 Gust
+20 Moonlight
+24 Psybeam
+27 Whirlwind
+31 Light Screen
+34 Silver Wind
+    TMs
+Aerial Ace
+Attract
+Confusion
+Double Team
+Facade
+Frustration
+Giga Drain
+Gust
+Hidden Power
+Hyper Beam
+Light Screen
+Moonlight
+Psybeam
+Rest
+Return
+Secret Power
+Silver Wind
+Sludge Bomb
+Thief
+Whirlwind
+
+Lotad
+    Moves
+1 Astonish
+3 Growl
+7 Absorb
+13 Nature Power
+21 Mist
+43 Mega Drain
+    TMs
+Absorb
+Astonish
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growl
+Hidden Power
+Mega Drain
+Mist
+Nature Power
+Rest
+Return
+Secret Power
+SolarBeam
+Surf
+Thief
+Water Pulse
+
+Lombre
+    Moves
+1 Astonish
+3 Growl
+7 Absorb
+13 Nature Power
+19 Fake Out
+25 Fury Swipes
+31 Water Sport
+37 Thief
+43 Uproar
+49 Hydro Pump
+    TMs
+Absorb
+Astonish
+Attract
+Brick Break
+Bullet Seed
+Dive
+Double Team
+Facade
+Fake Out
+Frustration
+Fury Swipes
+Giga Drain
+Growl
+Hidden Power
+Hydro Pump
+Nature Power
+Rest
+Return
+Secret Power
+SolarBeam
+Surf
+Thief
+Uproar
+Water Pulse
+Water Sport
+Waterfall
+
+Ludicolo
+    Moves
+1 Astonish
+1 Nature Power
+1 Absorb
+1 Growl
+    TMs
+Absorb
+Astonish
+Attract
+Brick Break
+Bullet Seed
+Dive
+Double Team
+Facade
+Focus Punch
+Frustration
+Giga Drain
+Growl
+Hidden Power
+Hyper Beam
+Nature Power
+Rest
+Return
+Secret Power
+SolarBeam
+Surf
+Thief
+Water Pulse
+Waterfall
+
+Seedot
+    Moves
+1 Bide
+3 Harden
+7 Growth
+13 Nature Power
+21 Synthesis
+43 Explosion
+    TMs
+Attract
+Bide
+Bullet Seed
+Dig
+Double Team
+Explosion
+Facade
+Frustration
+Giga Drain
+Growth
+Harden
+Hidden Power
+Nature Power
+Rest
+Return
+Secret Power
+SolarBeam
+Synthesis
+
+Nuzleaf
+    Moves
+1 Pound
+3 Harden
+7 Growth
+13 Nature Power
+19 Fake Out
+25 Torment
+31 Faint Attack
+37 Razor Wind
+43 Swagger
+49 Extrasensory
+    TMs
+Attract
+Brick Break
+Bullet Seed
+Dig
+Double Team
+Extrasensory
+Facade
+Faint Attack
+Fake Out
+Frustration
+Giga Drain
+Growth
+Harden
+Hidden Power
+Hyper Beam
+Nature Power
+Pound
+Razor Wind
+Rest
+Return
+Rock Tomb
+Secret Power
+SolarBeam
+Swagger
+Thief
+Torment
+
+Shiftry
+    Moves
+1 Harden
+1 Nature Power
+1 Growth
+1 Pound
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bullet Seed
+Dig
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Harden
+Hidden Power
+Hyper Beam
+Nature Power
+Pound
+Rest
+Return
+Rock Tomb
+Secret Power
+SolarBeam
+Thief
+Torment
+
+Taillow
+    Moves
+1 Peck
+1 Growl
+4 Focus Energy
+8 Quick Attack
+13 Wing Attack
+19 Double Team
+26 Endeavor
+34 Aerial Ace
+43 Agility
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Endeavor
+Facade
+Fly
+Focus Energy
+Frustration
+Growl
+Hidden Power
+Peck
+Quick Attack
+Rest
+Return
+Secret Power
+Steel Wing
+Thief
+Wing Attack
+
+Swellow
+    Moves
+1 Focus Energy
+1 Peck
+1 Quick Attack
+1 Growl
+4 Focus Energy
+8 Quick Attack
+13 Wing Attack
+19 Double Team
+28 Endeavor
+38 Aerial Ace
+49 Agility
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Endeavor
+Facade
+Fly
+Focus Energy
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Peck
+Quick Attack
+Rest
+Return
+Secret Power
+Steel Wing
+Thief
+Wing Attack
+
+Wingull
+    Moves
+1 Growl
+1 Water Gun
+7 Supersonic
+13 Wing Attack
+21 Mist
+31 Quick Attack
+43 Pursuit
+55 Agility
+    TMs
+Aerial Ace
+Agility
+Attract
+Double Team
+Facade
+Fly
+Frustration
+Growl
+Hidden Power
+Mist
+Pursuit
+Quick Attack
+Rest
+Return
+Secret Power
+Steel Wing
+Supersonic
+Thief
+Water Gun
+Water Pulse
+Wing Attack
+
+Pelipper
+    Moves
+1 Wing Attack
+1 Growl
+1 Water Sport
+1 Water Gun
+3 Water Gun
+7 Supersonic
+13 Wing Attack
+21 Mist
+33 Stockpile
+33 Swallow
+47 Spit Up
+61 Hydro Pump
+    TMs
+Aerial Ace
+Attract
+Double Team
+Facade
+Fly
+Frustration
+Growl
+Hidden Power
+Hydro Pump
+Hyper Beam
+Mist
+Rest
+Return
+Secret Power
+Spit Up
+Steel Wing
+Stockpile
+Supersonic
+Surf
+Swallow
+Thief
+Water Gun
+Water Pulse
+Water Sport
+Wing Attack
+
+Ralts
+    Moves
+1 Growl
+6 Confusion
+11 Double Team
+16 Teleport
+21 Calm Mind
+26 Psychic
+31 Imprison
+36 Future Sight
+41 Hypnosis
+46 Dream Eater
+    TMs
+Attract
+Calm Mind
+Confusion
+Double Team
+Dream Eater
+Facade
+Frustration
+Future Sight
+Growl
+Hidden Power
+Hypnosis
+Imprison
+Light Screen
+Psychic
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Taunt
+Teleport
+Thief
+Torment
+
+Kirlia
+    Moves
+1 Double Team
+1 Teleport
+1 Growl
+1 Confusion
+2 Magical Leaf
+6 Confusion
+11 Double Team
+16 Teleport
+21 Calm Mind
+26 Psychic
+33 Imprison
+40 Future Sight
+47 Hypnosis
+54 Dream Eater
+    TMs
+Attract
+Calm Mind
+Confusion
+Double Team
+Dream Eater
+Facade
+Frustration
+Future Sight
+Growl
+Hidden Power
+Hypnosis
+Imprison
+Light Screen
+Magical Leaf
+Psychic
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Taunt
+Teleport
+Thief
+Torment
+
+Gardevoir
+    Moves
+1 Double Team
+1 Teleport
+1 Growl
+1 Confusion
+6 Confusion
+11 Double Team
+16 Teleport
+21 Calm Mind
+26 Psychic
+33 Imprison
+42 Future Sight
+51 Hypnosis
+60 Dream Eater
+    TMs
+Attract
+Calm Mind
+Confusion
+Double Team
+Dream Eater
+Facade
+Frustration
+Future Sight
+Growl
+Hidden Power
+Hyper Beam
+Hypnosis
+Imprison
+Light Screen
+Psychic
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Taunt
+Teleport
+Thief
+Torment
+
+Surskit
+    Moves
+1 Bubble
+7 Quick Attack
+13 Sweet Scent
+19 Water Sport
+25 Bubblebeam
+31 Agility
+37 Haze
+37 Mist
+    TMs
+Agility
+Attract
+Bubble
+Bubblebeam
+Double Team
+Facade
+Frustration
+Giga Drain
+Haze
+Hidden Power
+Mist
+Quick Attack
+Rest
+Return
+Secret Power
+Sweet Scent
+Thief
+Water Pulse
+Water Sport
+
+Masquerain
+    Moves
+1 Sweet Scent
+1 Bubble
+1 Quick Attack
+1 Water Sport
+7 Quick Attack
+13 Sweet Scent
+19 Water Sport
+26 Gust
+33 Scary Face
+40 Stun Spore
+47 Silver Wind
+53 Whirlwind
+    TMs
+Aerial Ace
+Attract
+Bubble
+Double Team
+Facade
+Frustration
+Giga Drain
+Gust
+Hidden Power
+Hyper Beam
+Quick Attack
+Rest
+Return
+Scary Face
+Secret Power
+Silver Wind
+Stun Spore
+Sweet Scent
+Thief
+Water Sport
+Whirlwind
+
+Shroomish
+    Moves
+1 Absorb
+4 Tackle
+7 Stun Spore
+10 Leech Seed
+16 Mega Drain
+22 Headbutt
+28 Poisonpowder
+36 Growth
+45 Giga Drain
+54 Spore
+    TMs
+Absorb
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Headbutt
+Hidden Power
+Leech Seed
+Mega Drain
+Poisonpowder
+Rest
+Return
+Safeguard
+Secret Power
+Sludge Bomb
+SolarBeam
+Spore
+Stun Spore
+Tackle
+
+Breloom
+    Moves
+1 Stun Spore
+1 Absorb
+1 Tackle
+1 Leech Seed
+4 Tackle
+7 Stun Spore
+10 Leech Seed
+16 Mega Drain
+22 Headbutt
+23 Mach Punch
+28 Counter
+36 Sky Uppercut
+45 Mind Reader
+54 Dynamicpunch
+    TMs
+Absorb
+Attract
+Brick Break
+Bulk Up
+Bullet Seed
+Counter
+Double Team
+Dynamicpunch
+Facade
+Focus Punch
+Frustration
+Giga Drain
+Headbutt
+Hidden Power
+Hyper Beam
+Iron Tail
+Leech Seed
+Mach Punch
+Mega Drain
+Mind Reader
+Rest
+Return
+Safeguard
+Secret Power
+Sky Uppercut
+Sludge Bomb
+SolarBeam
+Stun Spore
+Tackle
+
+Slakoth
+    Moves
+1 Yawn
+1 Scratch
+7 Encore
+13 Slack Off
+19 Faint Attack
+25 Amnesia
+31 Covet
+37 Counter
+43 Flail
+    TMs
+Aerial Ace
+Amnesia
+Attract
+Brick Break
+Bulk Up
+Counter
+Covet
+Double Team
+Encore
+Facade
+Faint Attack
+Flail
+Focus Punch
+Frustration
+Hidden Power
+Rest
+Return
+Scratch
+Secret Power
+Slack Off
+Yawn
+
+Vigoroth
+    Moves
+1 Encore
+1 Focus Energy
+1 Uproar
+1 Scratch
+7 Encore
+13 Uproar
+19 Fury Swipes
+25 Endure
+31 Slash
+37 Counter
+43 Focus Punch
+49 Reversal
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bulk Up
+Counter
+Double Team
+Earthquake
+Encore
+Endure
+Facade
+Focus Energy
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Rest
+Return
+Reversal
+Roar
+Scratch
+Secret Power
+Slash
+Taunt
+Uproar
+
+Slaking
+    Moves
+1 Yawn
+1 Encore
+1 Slack Off
+1 Scratch
+7 Encore
+13 Slack Off
+19 Faint Attack
+25 Amnesia
+31 Covet
+36 Swagger
+37 Counter
+43 Flail
+    TMs
+Aerial Ace
+Amnesia
+Attract
+Brick Break
+Bulk Up
+Counter
+Covet
+Double Team
+Earthquake
+Encore
+Facade
+Faint Attack
+Flail
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Rest
+Return
+Roar
+Scratch
+Secret Power
+Slack Off
+Swagger
+Taunt
+Yawn
+
+Nincada
+    Moves
+1 Harden
+1 Scratch
+5 Leech Life
+9 Sand-Attack
+14 Fury Swipes
+19 Mind Reader
+25 False Swipe
+31 Mud-Slap
+38 Metal Claw
+45 Dig
+    TMs
+Aerial Ace
+Dig
+Double Team
+Facade
+False Swipe
+Frustration
+Fury Swipes
+Giga Drain
+Harden
+Hidden Power
+Leech Life
+Metal Claw
+Mind Reader
+Mud-Slap
+Rest
+Return
+Sand-Attack
+Scratch
+Secret Power
+
+Ninjask
+    Moves
+1 Harden
+1 Leech Life
+1 Sand-Attack
+1 Scratch
+5 Leech Life
+9 Sand-Attack
+14 Fury Swipes
+19 Mind Reader
+20 Screech
+20 Double Team
+20 Fury Cutter
+25 Swords Dance
+31 Slash
+38 Agility
+45 Baton Pass
+    TMs
+Aerial Ace
+Agility
+Attract
+Baton Pass
+Dig
+Double Team
+Facade
+Frustration
+Fury Cutter
+Fury Swipes
+Giga Drain
+Harden
+Hidden Power
+Hyper Beam
+Leech Life
+Mind Reader
+Rest
+Return
+Sand-Attack
+Scratch
+Screech
+Secret Power
+Slash
+Swords Dance
+Thief
+
+Shedinja
+    Moves
+1 Harden
+1 Scratch
+5 Leech Life
+9 Sand-Attack
+14 Fury Swipes
+19 Mind Reader
+25 Spite
+31 Confuse Ray
+38 Shadow Ball
+45 Grudge
+    TMs
+Aerial Ace
+Confuse Ray
+Dig
+Double Team
+Facade
+Frustration
+Fury Swipes
+Giga Drain
+Grudge
+Harden
+Hidden Power
+Hyper Beam
+Leech Life
+Mind Reader
+Rest
+Return
+Sand-Attack
+Scratch
+Secret Power
+Shadow Ball
+Spite
+Thief
+
+Whismur
+    Moves
+1 Pound
+5 Uproar
+11 Astonish
+15 Howl
+21 Supersonic
+25 Stomp
+31 Screech
+35 Roar
+41 Sleep Talk
+41 Rest
+45 Hyper Voice
+    TMs
+Astonish
+Attract
+Double Team
+Facade
+Frustration
+Hidden Power
+Howl
+Hyper Voice
+Pound
+Rest
+Return
+Roar
+Screech
+Secret Power
+Sleep Talk
+Stomp
+Supersonic
+Uproar
+
+Loudred
+    Moves
+1 Astonish
+1 Uproar
+1 Howl
+1 Pound
+5 Uproar
+11 Astonish
+15 Howl
+23 Supersonic
+29 Stomp
+37 Screech
+43 Roar
+51 Sleep Talk
+51 Rest
+57 Hyper Voice
+    TMs
+Astonish
+Attract
+Brick Break
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Howl
+Hyper Voice
+Overheat
+Pound
+Rest
+Return
+Roar
+Screech
+Secret Power
+Sleep Talk
+Stomp
+Supersonic
+Taunt
+Torment
+Uproar
+
+Exploud
+    Moves
+1 Astonish
+1 Uproar
+1 Howl
+1 Pound
+5 Uproar
+11 Astonish
+15 Howl
+23 Supersonic
+29 Stomp
+37 Screech
+40 Hyper Beam
+45 Roar
+55 Sleep Talk
+55 Rest
+63 Hyper Voice
+    TMs
+Astonish
+Attract
+Brick Break
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Howl
+Hyper Beam
+Hyper Voice
+Overheat
+Pound
+Rest
+Return
+Roar
+Screech
+Secret Power
+Sleep Talk
+Stomp
+Supersonic
+Taunt
+Torment
+Uproar
+
+Makuhita
+    Moves
+1 Focus Energy
+1 Tackle
+4 Sand-Attack
+10 Arm Thrust
+13 Vital Throw
+19 Fake Out
+22 Whirlwind
+28 Knock Off
+31 Smellingsalt
+37 Belly Drum
+40 Endure
+46 Seismic Toss
+49 Reversal
+    TMs
+Arm Thrust
+Attract
+Belly Drum
+Brick Break
+Bulk Up
+Dig
+Double Team
+Earthquake
+Endure
+Facade
+Fake Out
+Focus Energy
+Focus Punch
+Frustration
+Hidden Power
+Knock Off
+Rest
+Return
+Reversal
+Rock Tomb
+Sand-Attack
+Secret Power
+Seismic Toss
+Smellingsalt
+Surf
+Tackle
+Vital Throw
+Whirlwind
+
+Hariyama
+    Moves
+1 Focus Energy
+1 Sand-Attack
+1 Tackle
+1 Arm Thrust
+4 Sand-Attack
+10 Arm Thrust
+13 Vital Throw
+19 Fake Out
+22 Whirlwind
+29 Knock Off
+33 Smellingsalt
+40 Belly Drum
+44 Endure
+51 Seismic Toss
+55 Reversal
+    TMs
+Arm Thrust
+Attract
+Belly Drum
+Brick Break
+Bulk Up
+Dig
+Double Team
+Earthquake
+Endure
+Facade
+Fake Out
+Focus Energy
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Knock Off
+Rest
+Return
+Reversal
+Rock Tomb
+Sand-Attack
+Secret Power
+Seismic Toss
+Smellingsalt
+Surf
+Tackle
+Vital Throw
+Whirlwind
+
+Azurill
+    Moves
+1 Splash
+3 Charm
+6 Tail Whip
+10 Bubble
+21 Water Gun
+    TMs
+Attract
+Bubble
+Charm
+Double Team
+Facade
+Frustration
+Hidden Power
+Iron Tail
+Rest
+Return
+Secret Power
+Splash
+Surf
+Tail Whip
+Water Gun
+Waterfall
+
+Nosepass
+    Moves
+1 Tackle
+7 Harden
+13 Rock Throw
+16 Block
+22 Thunder Wave
+28 Rock Slide
+37 Rest
+43 Zap Cannon
+46 Lock-On
+    TMs
+Attract
+Block
+Double Team
+Earthquake
+Facade
+Frustration
+Harden
+Hidden Power
+Lock-On
+Rest
+Return
+Rock Slide
+Rock Throw
+Rock Tomb
+Secret Power
+Tackle
+Taunt
+Thunder Wave
+Torment
+Zap Cannon
+
+Skitty
+    Moves
+1 Tackle
+1 Growl
+3 Tail Whip
+7 Attract
+13 Sing
+15 Doubleslap
+19 Assist
+25 Charm
+27 Faint Attack
+31 Covet
+37 Heal Bell
+39 Double-Edge
+    TMs
+Assist
+Attract
+Calm Mind
+Charm
+Covet
+Dig
+Double Team
+Double-Edge
+Doubleslap
+Facade
+Faint Attack
+Frustration
+Growl
+Heal Bell
+Hidden Power
+Iron Tail
+Rest
+Return
+Safeguard
+Secret Power
+Sing
+Tackle
+Tail Whip
+
+Delcatty
+    Moves
+1 Sing
+1 Doubleslap
+1 Growl
+1 Attract
+    TMs
+Attract
+Calm Mind
+Dig
+Double Team
+Doubleslap
+Facade
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Rest
+Return
+Safeguard
+Secret Power
+Sing
+
+Sableye
+    Moves
+1 Leer
+1 Scratch
+5 Foresight
+9 Night Shade
+13 Astonish
+17 Fury Swipes
+21 Fake Out
+25 Detect
+29 Faint Attack
+33 Knock Off
+37 Confuse Ray
+41 Shadow Ball
+45 Mean Look
+    TMs
+Aerial Ace
+Astonish
+Attract
+Brick Break
+Calm Mind
+Confuse Ray
+Detect
+Dig
+Double Team
+Facade
+Faint Attack
+Fake Out
+Focus Punch
+Foresight
+Frustration
+Fury Swipes
+Hidden Power
+Knock Off
+Leer
+Mean Look
+Night Shade
+Rest
+Return
+Rock Tomb
+Scratch
+Secret Power
+Shadow Ball
+Taunt
+Thief
+Torment
+
+Mawile
+    Moves
+1 Astonish
+6 Fake Tears
+11 Bite
+16 Sweet Scent
+21 Vicegrip
+26 Faint Attack
+31 Baton Pass
+36 Crunch
+41 Iron Defense
+46 Stockpile
+46 Swallow
+46 Spit Up
+    TMs
+Astonish
+Attract
+Baton Pass
+Bite
+Brick Break
+Crunch
+Double Team
+Facade
+Faint Attack
+Fake Tears
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Defense
+Rest
+Return
+Rock Tomb
+Secret Power
+Sludge Bomb
+Spit Up
+Stockpile
+Swallow
+Sweet Scent
+Taunt
+Torment
+Vicegrip
+
+Aron
+    Moves
+1 Tackle
+4 Harden
+7 Mud-Slap
+10 Headbutt
+13 Metal Claw
+17 Iron Defense
+21 Roar
+25 Take Down
+29 Iron Tail
+39 Metal Sound
+44 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Dig
+Double Team
+Double-Edge
+Earthquake
+Facade
+Frustration
+Harden
+Headbutt
+Hidden Power
+Iron Defense
+Iron Tail
+Metal Claw
+Metal Sound
+Mud-Slap
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Tackle
+Take Down
+
+Lairon
+    Moves
+1 Harden
+1 Headbutt
+1 Tackle
+1 Mud-Slap
+4 Harden
+7 Mud-Slap
+10 Headbutt
+13 Metal Claw
+17 Iron Defense
+21 Roar
+25 Take Down
+29 Iron Tail
+45 Metal Sound
+53 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Dig
+Double Team
+Double-Edge
+Earthquake
+Facade
+Frustration
+Harden
+Headbutt
+Hidden Power
+Iron Defense
+Iron Tail
+Metal Claw
+Metal Sound
+Mud-Slap
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Tackle
+Take Down
+
+Aggron
+    Moves
+1 Harden
+1 Headbutt
+1 Tackle
+1 Mud-Slap
+4 Harden
+7 Mud-Slap
+10 Headbutt
+13 Metal Claw
+17 Iron Defense
+21 Roar
+25 Take Down
+29 Iron Tail
+50 Metal Sound
+63 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Dig
+Double Team
+Double-Edge
+Dragon Claw
+Earthquake
+Facade
+Focus Punch
+Frustration
+Harden
+Headbutt
+Hidden Power
+Hyper Beam
+Iron Defense
+Iron Tail
+Metal Claw
+Metal Sound
+Mud-Slap
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Surf
+Tackle
+Take Down
+Taunt
+
+Meditite
+    Moves
+1 Bide
+4 Meditate
+9 Confusion
+12 Detect
+17 Hidden Power
+20 Swagger
+25 Mind Reader
+28 Calm Mind
+33 Hi Jump Kick
+36 Psych Up
+41 Reversal
+44 Recover
+    TMs
+Attract
+Bide
+Brick Break
+Bulk Up
+Calm Mind
+Confusion
+Detect
+Double Team
+Facade
+Focus Punch
+Frustration
+Hi Jump Kick
+Hidden Power
+Light Screen
+Meditate
+Mind Reader
+Psych Up
+Psychic
+Recover
+Reflect
+Rest
+Return
+Reversal
+Rock Tomb
+Secret Power
+Swagger
+
+Medicham
+    Moves
+1 Bide
+1 Thunderpunch
+1 Confusion
+1 Fire Punch
+2 Detect
+2 Meditate
+2 Ice Punch
+4 Meditate
+9 Confusion
+12 Detect
+17 Hidden Power
+20 Swagger
+25 Mind Reader
+28 Calm Mind
+33 Hi Jump Kick
+36 Psych Up
+47 Reversal
+56 Recover
+    TMs
+Attract
+Bide
+Brick Break
+Bulk Up
+Calm Mind
+Confusion
+Detect
+Double Team
+Facade
+Fire Punch
+Focus Punch
+Frustration
+Hi Jump Kick
+Hidden Power
+Hyper Beam
+Ice Punch
+Light Screen
+Meditate
+Mind Reader
+Psych Up
+Psychic
+Recover
+Reflect
+Rest
+Return
+Reversal
+Rock Tomb
+Secret Power
+Swagger
+Thunderpunch
+
+Electrike
+    Moves
+1 Tackle
+4 Thunder Wave
+9 Leer
+12 Howl
+17 Quick Attack
+20 Spark
+25 Odor Sleuth
+28 Roar
+33 Bite
+36 Thunder
+41 Charge
+    TMs
+Attract
+Bite
+Charge
+Double Team
+Facade
+Frustration
+Hidden Power
+Howl
+Iron Tail
+Leer
+Odor Sleuth
+Quick Attack
+Rest
+Return
+Roar
+Secret Power
+Shock Wave
+Spark
+Tackle
+Thief
+Thunder
+Thunder Wave
+Thunderbolt
+
+Manectric
+    Moves
+1 Tackle
+1 Thunder Wave
+1 Howl
+1 Leer
+4 Thunder Wave
+9 Leer
+11 Howl
+17 Quick Attack
+20 Spark
+25 Odor Sleuth
+31 Roar
+39 Bite
+45 Thunder
+53 Charge
+    TMs
+Attract
+Bite
+Charge
+Double Team
+Facade
+Frustration
+Hidden Power
+Howl
+Hyper Beam
+Iron Tail
+Leer
+Odor Sleuth
+Quick Attack
+Rest
+Return
+Roar
+Secret Power
+Shock Wave
+Spark
+Tackle
+Thief
+Thunder
+Thunder Wave
+Thunderbolt
+
+Plusle
+    Moves
+1 Growl
+4 Thunder Wave
+10 Quick Attack
+19 Spark
+22 Encore
+28 Fake Tears
+31 Charge
+37 Thunder
+40 Baton Pass
+47 Agility
+    TMs
+Agility
+Attract
+Baton Pass
+Charge
+Double Team
+Encore
+Facade
+Fake Tears
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Quick Attack
+Rest
+Return
+Secret Power
+Shock Wave
+Spark
+Thunder
+Thunder Wave
+Thunderbolt
+
+Minun
+    Moves
+1 Growl
+4 Thunder Wave
+10 Quick Attack
+19 Spark
+22 Encore
+28 Charm
+31 Charge
+37 Thunder
+40 Baton Pass
+47 Agility
+    TMs
+Agility
+Attract
+Baton Pass
+Charge
+Charm
+Double Team
+Encore
+Facade
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Light Screen
+Quick Attack
+Rest
+Return
+Secret Power
+Shock Wave
+Spark
+Thunder
+Thunder Wave
+Thunderbolt
+
+Volbeat
+    Moves
+1 Tackle
+5 Confuse Ray
+9 Double Team
+13 Moonlight
+17 Quick Attack
+21 Tail Glow
+25 Signal Beam
+37 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Confuse Ray
+Double Team
+Double-Edge
+Facade
+Focus Punch
+Frustration
+Giga Drain
+Hidden Power
+Light Screen
+Moonlight
+Quick Attack
+Rest
+Return
+Secret Power
+Signal Beam
+Tackle
+Tail Glow
+Thief
+
+Illumise
+    Moves
+1 Tackle
+5 Sweet Scent
+9 Charm
+13 Moonlight
+17 Quick Attack
+21 Wish
+25 Encore
+29 Flatter
+37 Covet
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Charm
+Covet
+Double Team
+Encore
+Facade
+Flatter
+Focus Punch
+Frustration
+Giga Drain
+Hidden Power
+Light Screen
+Moonlight
+Quick Attack
+Rest
+Return
+Secret Power
+Sweet Scent
+Tackle
+Thief
+Wish
+
+Roselia
+    Moves
+1 Absorb
+5 Growth
+9 Poison Sting
+13 Stun Spore
+17 Mega Drain
+21 Leech Seed
+25 Magical Leaf
+29 Grasswhistle
+33 Giga Drain
+37 Sweet Scent
+41 Ingrain
+49 Petal Dance
+53 Aromatherapy
+57 Synthesis
+    TMs
+Absorb
+Aromatherapy
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Grasswhistle
+Growth
+Hidden Power
+Ingrain
+Leech Seed
+Magical Leaf
+Mega Drain
+Petal Dance
+Poison Sting
+Rest
+Return
+Secret Power
+Sludge Bomb
+SolarBeam
+Stun Spore
+Sweet Scent
+Synthesis
+
+Gulpin
+    Moves
+1 Pound
+1 Sludge
+4 Yawn
+7 Poison Gas
+12 Mud Slap
+14 Sludge
+19 Amnesia
+23 Encore
+29 Stockpile
+34 Swallow
+35 Spit Up
+41 Mud Shot
+47 Sludge Bomb
+    TMs
+Amnesia
+Mud Slap
+Mud Shot
+Attract
+Bullet Seed
+Double Team
+Encore
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Poison Gas
+Pound
+Rest
+Return
+Secret Power
+Sludge
+Sludge Bomb
+Spit Up
+Stockpile
+Swallow
+Yawn
+
+Swalot
+    Moves
+1 Mud Slap
+1 Poison Gas
+1 Pound
+1 Sludge
+4 Yawn
+7 Poison Gas
+12 Sludge
+17 Amnesia
+21 Encore
+26 Body Slam
+33 Stockpile
+37 Swallow
+38 Spit Up
+43 Mud Shot
+48 Sludge Bomb
+    TMs
+Amnesia
+Attract
+Body Slam
+Bullet Seed
+Mud Slap
+Mud Shot
+Double Team
+Encore
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Poison Gas
+Pound
+Rest
+Return
+Secret Power
+Sludge
+Sludge Bomb
+Spit Up
+Stockpile
+Swallow
+Yawn
+
+Carvanha
+    Moves
+1 Tackle
+1 Bite
+1 Leer
+3 Scary Face
+7 Rage
+15 Bubblebeam
+22 Crunch
+26 Screech
+31 Take Down
+39 Agility
+49 Double-Edge
+    TMs
+Agility
+Attract
+Double-Edge
+Bubblebeam
+Bite
+Crunch
+Dive
+Double Team
+Facade
+Focus Energy
+Frustration
+Hidden Power
+Leer
+Rage
+Rest
+Return
+Scary Face
+Tackle
+Screech
+Secret Power
+Surf
+Swagger
+Take Down
+Taunt
+Thief
+Torment
+Water Pulse
+Waterfall
+
+Sharpedo
+    Moves
+1 Tackle
+1 Bite
+1 Bubblebeam
+1 Leer
+3 Taunt
+5 Rage
+10 Scary Face
+16 Crunch
+19 Bubblebeam
+26 Screech
+31 Agility
+34 Slash
+38 Swagger
+45 Skull Bash
+52 Double-Edge
+    TMs
+Agility
+Attract
+Bite
+Bubblebeam
+Crunch
+Dive
+Tackle
+Double Team
+Facade
+Focus Energy
+Frustration
+Hidden Power
+Hyper Beam
+Leer
+Rage
+Rest
+Return
+Roar
+Scary Face
+Screech
+Secret Power
+Skull Bash
+Slash
+Surf
+Swagger
+Taunt
+Thief
+Torment
+Water Pulse
+Waterfall
+
+Wailmer
+    Moves
+1 Splash
+1 Bubble
+1 Bounce
+4 Growl
+9 Whirlpool
+14 Water Gun
+18 Rollout
+24 Water Pulse
+30 Mist
+37 Rest
+43 Water Spout
+46 Amnesia
+55 Hydro Pump
+    TMs
+Amnesia
+Bounce
+Bubble
+Astonish
+Attract
+Dive
+Double Team
+Earthquake
+Facade
+Frustration
+Growl
+Hidden Power
+Hydro Pump
+Mist
+Rest
+Return
+Roar
+Rollout
+Secret Power
+Splash
+Surf
+Water Gun
+Water Pulse
+Water Spout
+Waterfall
+Whirlpool
+
+Wailord
+    Moves
+1 Rollout
+1 Body Slam
+1 Bounce
+1 Bubble
+3 Roar
+8 Whirlpool
+14 Water Pulse
+18 Rollout
+25 Mist
+30 Surf
+37 Rest
+43 Water Spout
+49 Amnesia
+57 Hydro Pump
+    TMs
+Amnesia
+Astonish
+Attract
+Dive
+Body Slam
+Double Team
+Bounce
+Earthquake
+Facade
+Frustration
+Growl
+Hidden Power
+Hydro Pump
+Hyper Beam
+Mist
+Rest
+Slam
+Return
+Roar
+Rock Tomb
+Rollout
+Secret Power
+Splash
+Surf
+Water Gun
+Water Pulse
+Water Spout
+Waterfall
+Whirlpool
+
+Numel
+    Moves
+1 Tackle
+1 Growl
+5 Focus Energy
+9 Ember
+14 Headbutt
+19 Magnitude
+24 Take Down
+31 Amnesia
+38 Flamethrower
+46 Double-Edge
+54 Earthquake
+    TMs
+Amnesia
+Attract
+Dig
+Double Team
+Double-Edge
+Earthquake
+Ember
+Facade
+Fire Blast
+Flamethrower
+Focus Energy
+Frustration
+Growl
+Hidden Power
+Magnitude
+Overheat
+Rest
+Return
+Rock Tomb
+Secret Power
+Tackle
+Take Down
+
+Camerupt
+    Moves
+1 Tackle
+1 Growl
+1 Headbutt
+1 Ember
+5 Magnitude
+11 Focus Energy
+14 Ember
+19 Magnitude
+25 Take Down
+31 Amnesia
+35 Rock Slide
+41 Earthquake
+49 Eruption
+60 Fissure
+    TMs
+Amnesia
+Attract
+Dig
+Double Team
+Earthquake
+Ember
+Eruption
+Facade
+Fire Blast
+Fissure
+Flamethrower
+Focus Energy
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Magnitude
+Overheat
+Rest
+Return
+Roar
+Double-Edge
+Rock Slide
+Rock Tomb
+Secret Power
+Tackle
+Take Down
+
+Torkoal
+    Moves
+1 Ember
+3 Smog
+7 Curse
+10 Iron Defense
+13 Smokescreen
+16 Fire Spin
+21 Body Slam
+28 Protect
+33 Flamethrower
+38 Amnesia
+45 Heat Wave
+    TMs
+Amnesia
+Attract
+Body Slam
+Protect
+Curse
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Spin
+Flail
+Flamethrower
+Frustration
+Heat Wave
+Hidden Power
+Iron Defense
+Iron Tail
+Overheat
+Rest
+Return
+Secret Power
+Sludge Bomb
+Smog
+Smokescreen
+
+Spoink
+    Moves
+1 Splash
+7 Psywave
+10 Odor Sleuth
+16 Psybeam
+19 Psych Up
+25 Confuse Ray
+28 Magic Coat
+34 Psychic
+37 Snore
+37 Rest
+43 Bounce
+    TMs
+Attract
+Bounce
+Calm Mind
+Confuse Ray
+Double Team
+Facade
+Frustration
+Hidden Power
+Iron Tail
+Light Screen
+Magic Coat
+Odor Sleuth
+Psybeam
+Psych Up
+Psychic
+Psywave
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Snore
+Splash
+Taunt
+Thief
+Torment
+
+Grumpig
+    Moves
+1 Odor Sleuth
+1 Psybeam
+1 Psywave
+1 Splash
+7 Psywave
+10 Odor Sleuth
+16 Psybeam
+19 Psych Up
+25 Confuse Ray
+28 Magic Coat
+37 Psychic
+43 Snore
+43 Rest
+55 Bounce
+    TMs
+Attract
+Bounce
+Calm Mind
+Confuse Ray
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Magic Coat
+Odor Sleuth
+Psybeam
+Psych Up
+Psychic
+Psywave
+Reflect
+Rest
+Return
+Secret Power
+Skill Swap
+Snore
+Splash
+Taunt
+Thief
+Torment
+
+Spinda
+    Moves
+1 Tackle
+5 Uproar
+12 Faint Attack
+16 Psybeam
+23 Hypnosis
+27 Dizzy Punch
+34 Teeter Dance
+38 Psych Up
+45 Double-Edge
+49 Flail
+56 Thrash
+    TMs
+Attract
+Brick Break
+Calm Mind
+Dig
+Dizzy Punch
+Double Team
+Double-Edge
+Facade
+Faint Attack
+Flail
+Focus Punch
+Frustration
+Hidden Power
+Hypnosis
+Psybeam
+Psych Up
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Tackle
+Teeter Dance
+Thief
+Thrash
+Uproar
+
+Trapinch
+    Moves
+1 Bite
+9 Sand-Attack
+17 Faint Attack
+25 Sand Tomb
+33 Crunch
+41 Dig
+57 Hyper Beam
+    TMs
+Attract
+Bite
+Crunch
+Dig
+Double Team
+Earthquake
+Facade
+Faint Attack
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Rest
+Return
+Rock Tomb
+Sand Tomb
+Sand-Attack
+Secret Power
+
+Vibrava
+    Moves
+1 Bite
+1 Sand-Attack
+1 Sand Tomb
+1 Faint Attack
+9 Sand-Attack
+17 Faint Attack
+25 Sand Tomb
+33 Crunch
+35 Dragonbreath
+41 Screech
+57 Hyper Beam
+    TMs
+Attract
+Bite
+Crunch
+Dig
+Double Team
+Dragonbreath
+Earthquake
+Facade
+Faint Attack
+Fly
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Rest
+Return
+Rock Tomb
+Sand Tomb
+Sand-Attack
+Screech
+Secret Power
+Steel Wing
+
+Flygon
+    Moves
+1 Bite
+1 Sand-Attack
+1 Sand Tomb
+1 Faint Attack
+9 Sand-Attack
+17 Faint Attack
+25 Sand Tomb
+33 Crunch
+35 Dragonbreath
+41 Screech
+65 Hyper Beam
+    TMs
+Attract
+Bite
+Crunch
+Dig
+Double Team
+Dragon Claw
+Dragonbreath
+Earthquake
+Facade
+Faint Attack
+Fly
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Iron Tail
+Rest
+Return
+Rock Tomb
+Sand Tomb
+Sand-Attack
+Screech
+Secret Power
+Steel Wing
+
+Cacnea
+    Moves
+1 Poison Sting
+1 Leer
+5 Absorb
+9 Growth
+13 Leech Seed
+17 Sand-Attack
+21 Pin Missile
+25 Ingrain
+29 Faint Attack
+33 Spikes
+37 Needle Arm
+41 Cotton Spore
+49 Destiny Bond
+    TMs
+Absorb
+Attract
+Bullet Seed
+Cotton Spore
+Destiny Bond
+Double Team
+Facade
+Faint Attack
+Focus Punch
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Ingrain
+Leech Seed
+Leer
+Needle Arm
+Pin Missile
+Poison Sting
+Rest
+Return
+Sand-Attack
+Secret Power
+SolarBeam
+Spikes
+
+Cacturne
+    Moves
+1 Absorb
+1 Growth
+1 Poison Sting
+1 Leer
+2 Revenge
+5 Absorb
+9 Growth
+13 Leech Seed
+17 Sand-Attack
+21 Pin Missile
+25 Ingrain
+29 Faint Attack
+35 Spikes
+41 Needle Arm
+47 Cotton Spore
+59 Destiny Bond
+    TMs
+Absorb
+Attract
+Bullet Seed
+Cotton Spore
+Destiny Bond
+Double Team
+Facade
+Faint Attack
+Focus Punch
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Hyper Beam
+Ingrain
+Leech Seed
+Leer
+Needle Arm
+Pin Missile
+Poison Sting
+Rest
+Return
+Revenge
+Sand-Attack
+Secret Power
+SolarBeam
+Spikes
+
+Swablu
+    Moves
+1 Peck
+1 Growl
+8 Astonish
+11 Sing
+18 Fury Attack
+21 Safeguard
+28 Mist
+31 Take Down
+38 Mirror Move
+41 Refresh
+48 Perish Song
+    TMs
+Aerial Ace
+Astonish
+Attract
+Double Team
+Facade
+Fly
+Frustration
+Fury Attack
+Growl
+Hidden Power
+Mirror Move
+Mist
+Peck
+Perish Song
+Refresh
+Rest
+Return
+Safeguard
+Secret Power
+Sing
+Steel Wing
+Take Down
+Thief
+
+Altaria
+    Moves
+1 Sing
+1 Astonish
+1 Peck
+1 Growl
+8 Astonish
+11 Sing
+18 Fury Attack
+21 Safeguard
+28 Mist
+31 Take Down
+35 Dragonbreath
+40 Dragon Dance
+45 Refresh
+54 Perish Song
+59 Sky Attack
+    TMs
+Aerial Ace
+Astonish
+Attract
+Double Team
+Dragon Claw
+Dragon Dance
+Dragonbreath
+Earthquake
+Facade
+Fly
+Frustration
+Fury Attack
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Mist
+Peck
+Perish Song
+Refresh
+Rest
+Return
+Roar
+Safeguard
+Secret Power
+Sing
+Sky Attack
+Steel Wing
+Take Down
+Thief
+
+Zangoose
+    Moves
+1 Scratch
+4 Leer
+7 Quick Attack
+10 Swords Dance
+13 Fury Cutter
+19 Slash
+25 Pursuit
+31 Crush Claw
+37 Taunt
+46 Detect
+55 False Swipe
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Crush Claw
+Detect
+Dig
+Double Team
+Facade
+False Swipe
+Focus Punch
+Frustration
+Fury Cutter
+Giga Drain
+Hidden Power
+Iron Tail
+Leer
+Pursuit
+Quick Attack
+Rest
+Return
+Roar
+Scratch
+Secret Power
+Slash
+Swords Dance
+Taunt
+Thief
+
+Seviper
+    Moves
+1 Wrap
+7 Lick
+10 Bite
+16 Poison Tail
+19 Screech
+25 Glare
+28 Crunch
+34 Poison Fang
+37 Swagger
+43 Haze
+    TMs
+Attract
+Bite
+Crunch
+Dig
+Double Team
+Earthquake
+Facade
+Frustration
+Giga Drain
+Glare
+Haze
+Hidden Power
+Iron Tail
+Lick
+Poison Fang
+Poison Tail
+Rest
+Return
+Screech
+Secret Power
+Sludge Bomb
+Swagger
+Taunt
+Thief
+Wrap
+
+Lunatone
+    Moves
+1 Harden
+1 Tackle
+7 Confusion
+13 Rock Throw
+19 Hypnosis
+25 Psywave
+31 Cosmic Power
+37 Psychic
+43 Future Sight
+49 Explosion
+    TMs
+Calm Mind
+Confusion
+Cosmic Power
+Double Team
+Earthquake
+Explosion
+Facade
+Frustration
+Future Sight
+Harden
+Hidden Power
+Hyper Beam
+Hypnosis
+Light Screen
+Psychic
+Psywave
+Reflect
+Rest
+Return
+Rock Throw
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Tackle
+
+Solrock
+    Moves
+1 Harden
+1 Tackle
+7 Confusion
+13 Rock Throw
+19 Fire Spin
+25 Psywave
+31 Cosmic Power
+37 Rock Slide
+43 Solarbeam
+49 Explosion
+    TMs
+Calm Mind
+Confusion
+Cosmic Power
+Double Team
+Earthquake
+Explosion
+Facade
+Fire Spin
+Frustration
+Harden
+Hidden Power
+Hyper Beam
+Light Screen
+Overheat
+Psychic
+Psywave
+Reflect
+Rest
+Return
+Rock Slide
+Rock Throw
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Tackle
+SolarBeam
+
+Barboach
+    Moves
+1 Mud-Slap
+6 Mud Sport
+6 Water Sport
+11 Water Gun
+16 Magnitude
+21 Amnesia
+26 Snore
+26 Rest
+31 Earthquake
+36 Future Sight
+41 Fissure
+    TMs
+Amnesia
+Attract
+Dive
+Double Team
+Earthquake
+Facade
+Fissure
+Frustration
+Future Sight
+Hidden Power
+Magnitude
+Mud Sport
+Mud-Slap
+Rest
+Return
+Rock Tomb
+Secret Power
+Snore
+Surf
+Water Gun
+Water Pulse
+Water Sport
+Waterfall
+
+Whiscash
+    Moves
+1 Tickle
+1 Mud Sport
+1 Mud-Slap
+1 Water Sport
+6 Mud Sport
+6 Water Sport
+11 Water Gun
+16 Magnitude
+21 Amnesia
+26 Snore
+26 Rest
+36 Earthquake
+46 Future Sight
+56 Fissure
+    TMs
+Amnesia
+Attract
+Dive
+Double Team
+Earthquake
+Facade
+Fissure
+Frustration
+Future Sight
+Hidden Power
+Hyper Beam
+Magnitude
+Mud Sport
+Mud-Slap
+Rest
+Return
+Rock Tomb
+Secret Power
+Snore
+Surf
+Tickle
+Water Gun
+Water Pulse
+Water Sport
+Waterfall
+
+Corphish
+    Moves
+1 Bubble
+7 Harden
+10 Vicegrip
+13 Leer
+19 Bubblebeam
+25 Knock Off
+31 Taunt
+34 Crabhammer
+37 Swords Dance
+43 Crunch
+46 Guillotine
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bubble
+Bubblebeam
+Crabhammer
+Crunch
+Dig
+Double Team
+Facade
+Frustration
+Guillotine
+Harden
+Hidden Power
+Knock Off
+Leer
+Rest
+Return
+Rock Tomb
+Secret Power
+Sludge Bomb
+Surf
+Swords Dance
+Taunt
+Vicegrip
+Water Pulse
+Waterfall
+
+Crawdaunt
+    Moves
+1 Bubble
+1 Harden
+1 Leer
+1 Vicegrip
+7 Harden
+10 Vicegrip
+13 Leer
+19 Bubblebeam
+25 Knock Off
+33 Taunt
+38 Crabhammer
+43 Swords Dance
+51 Crunch
+56 Guillotine
+    TMs
+Aerial Ace
+Attract
+Brick Break
+Bubble
+Bubblebeam
+Crabhammer
+Crunch
+Dig
+Dive
+Double Team
+Facade
+Frustration
+Guillotine
+Harden
+Hidden Power
+Hyper Beam
+Knock Off
+Leer
+Rest
+Return
+Rock Tomb
+Secret Power
+Sludge Bomb
+Surf
+Swords Dance
+Taunt
+Vicegrip
+Water Pulse
+Waterfall
+
+Baltoy
+    Moves
+1 Confusion
+3 Harden
+5 Rapid Spin
+7 Mud-Slap
+11 Psybeam
+15 Rock Tomb
+19 Selfdestruct
+25 Ancientpower
+37 Cosmic Power
+45 Explosion
+    TMs
+Ancientpower
+Confusion
+Cosmic Power
+Dig
+Double Team
+Earthquake
+Explosion
+Facade
+Frustration
+Harden
+Hidden Power
+Light Screen
+Mud-Slap
+Psybeam
+Psychic
+Rapid Spin
+Reflect
+Rest
+Return
+Rock Tomb
+Secret Power
+Selfdestruct
+Skill Swap
+
+Claydol
+    Moves
+1 Harden
+1 Rapid Spin
+1 Teleport
+1 Confusion
+3 Harden
+5 Rapid Spin
+7 Mud-Slap
+11 Psybeam
+15 Rock Tomb
+19 Selfdestruct
+25 Ancientpower
+36 Hyper Beam
+42 Cosmic Power
+55 Explosion
+    TMs
+Ancientpower
+Confusion
+Cosmic Power
+Dig
+Double Team
+Earthquake
+Explosion
+Facade
+Frustration
+Harden
+Hidden Power
+Hyper Beam
+Light Screen
+Mud-Slap
+Psybeam
+Psychic
+Rapid Spin
+Reflect
+Rest
+Return
+Rock Tomb
+Secret Power
+Selfdestruct
+Skill Swap
+Teleport
+
+Lileep
+    Moves
+1 Astonish
+8 Constrict
+15 Acid
+22 Ingrain
+29 Confuse Ray
+36 Amnesia
+43 Ancientpower
+50 Stockpile
+50 Swallow
+50 Spit Up
+    TMs
+Acid
+Amnesia
+Ancientpower
+Astonish
+Attract
+Bullet Seed
+Confuse Ray
+Constrict
+Double Team
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Ingrain
+Rest
+Return
+Secret Power
+Sludge Bomb
+SolarBeam
+Spit Up
+Stockpile
+Swallow
+
+Cradily
+    Moves
+1 Astonish
+1 Constrict
+1 Ingrain
+1 Acid
+8 Constrict
+15 Acid
+22 Ingrain
+29 Confuse Ray
+36 Amnesia
+48 Ancientpower
+60 Stockpile
+60 Swallow
+60 Spit Up
+    TMs
+Acid
+Amnesia
+Ancientpower
+Astonish
+Attract
+Bullet Seed
+Confuse Ray
+Constrict
+Double Team
+Earthquake
+Facade
+Frustration
+Giga Drain
+Hidden Power
+Hyper Beam
+Ingrain
+Rest
+Return
+Rock Tomb
+Secret Power
+Sludge Bomb
+SolarBeam
+Spit Up
+Stockpile
+Swallow
+
+Anorith
+    Moves
+1 Scratch
+7 Harden
+13 Mud Sport
+19 Water Gun
+25 Metal Claw
+37 Ancientpower
+43 Fury Cutter
+49 Slash
+55 Rock Blast
+    TMs
+Aerial Ace
+Ancientpower
+Attract
+Brick Break
+Dig
+Double Team
+Facade
+Frustration
+Fury Cutter
+Harden
+Hidden Power
+Metal Claw
+Mud Sport
+Rest
+Return
+Rock Blast
+Rock Tomb
+Scratch
+Secret Power
+Slash
+Water Gun
+
+Armaldo
+    Moves
+1 Harden
+1 Mud Sport
+1 Scratch
+1 Water Gun
+7 Harden
+13 Mud Sport
+19 Water Gun
+25 Metal Claw
+37 Ancientpower
+46 Fury Cutter
+55 Slash
+64 Rock Blast
+    TMs
+Aerial Ace
+Ancientpower
+Attract
+Brick Break
+Dig
+Double Team
+Earthquake
+Facade
+Frustration
+Fury Cutter
+Harden
+Hidden Power
+Hyper Beam
+Iron Tail
+Metal Claw
+Mud Sport
+Rest
+Return
+Rock Blast
+Rock Tomb
+Scratch
+Secret Power
+Slash
+Water Gun
+
+Feebas
+    Moves
+1 Splash
+15 Tackle
+30 Flail
+    TMs
+Attract
+Dive
+Double Team
+Facade
+Flail
+Frustration
+Hidden Power
+Rest
+Return
+Secret Power
+Splash
+Surf
+Tackle
+Water Pulse
+Waterfall
+
+Milotic
+    Moves
+1 Water Gun
+5 Wrap
+10 Water Sport
+15 Refresh
+20 Water Pulse
+25 Twister
+30 Recover
+40 Hydro Pump
+45 Attract
+50 Safeguard
+    TMs
+Attract
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Iron Tail
+Recover
+Refresh
+Rest
+Return
+Safeguard
+Secret Power
+Surf
+Twister
+Water Gun
+Water Pulse
+Water Sport
+Waterfall
+Wrap
+
+Castform [376]
+    Moves
+1 Tackle
+10 Powder Snow
+10 Ember
+10 Water Gun
+30 Weather Ball
+    TMs
+Attract
+Double Team
+Ember
+Facade
+Frustration
+Hidden Power
+Powder Snow
+Rest
+Return
+Secret Power
+Tackle
+Thief
+Water Gun
+Weather Ball
+
+Castform [377]
+    Moves
+1 Tackle
+10 Powder Snow
+10 Ember
+10 Water Gun
+30 Weather Ball
+    TMs
+Attract
+Blizzard
+Double Team
+Ember
+Facade
+Frustration
+Hidden Power
+Ice Beam
+Powder Snow
+Rest
+Return
+Secret Power
+Tackle
+Thief
+Water Gun
+Weather Ball
+
+Castform [378]
+    Moves
+1 Tackle
+10 Powder Snow
+10 Ember
+10 Water Gun
+30 Weather Ball
+    TMs
+Attract
+Double Team
+Ember
+Facade
+Fire Blast
+Flamethrower
+Frustration
+Hidden Power
+Powder Snow
+Rest
+Return
+Secret Power
+Tackle
+Thief
+Water Gun
+Weather Ball
+
+Castform [379]
+    Moves
+1 Tackle
+10 Powder Snow
+10 Ember
+10 Water Gun
+30 Weather Ball
+    TMs
+Attract
+Double Team
+Ember
+Facade
+Frustration
+Hidden Power
+Powder Snow
+Rest
+Return
+Secret Power
+Tackle
+Thief
+Water Gun
+Water Pulse
+Weather Ball
+
+Kecleon
+    Moves
+1 Astonish
+1 Lick
+1 Tail Whip
+1 Thief
+2 Scratch
+4 Bind
+7 Faint Attack
+12 Fury Swipes
+17 Psybeam
+24 Screech
+31 Slash
+40 Substitute
+49 Ancientpower
+    TMs
+Aerial Ace
+Ancientpower
+Astonish
+Attract
+Bind
+Brick Break
+Dig
+Double Team
+Facade
+Faint Attack
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Iron Tail
+Lick
+Psybeam
+Rest
+Return
+Rock Tomb
+Scratch
+Screech
+Secret Power
+Skill Swap
+Slash
+Substitute
+Tail Whip
+Thief
+
+Shuppet
+    Moves
+1 Knock Off
+8 Screech
+13 Night Shade
+20 Curse
+25 Spite
+32 Will-O-Wisp
+37 Faint Attack
+44 Shadow Ball
+56 Grudge
+    TMs
+Attract
+Calm Mind
+Curse
+Double Team
+Facade
+Faint Attack
+Frustration
+Grudge
+Hidden Power
+Knock Off
+Night Shade
+Rest
+Return
+Screech
+Secret Power
+Shadow Ball
+Skill Swap
+Spite
+Taunt
+Thief
+Torment
+Will-O-Wisp
+
+Banette
+    Moves
+1 Screech
+1 Night Shade
+1 Curse
+1 Knock Off
+8 Screech
+8 Screech
+13 Night Shade
+13 Night Shade
+20 Curse
+25 Spite
+32 Will-O-Wisp
+39 Faint Attack
+48 Shadow Ball
+64 Grudge
+    TMs
+Attract
+Calm Mind
+Curse
+Double Team
+Facade
+Faint Attack
+Frustration
+Grudge
+Hidden Power
+Hyper Beam
+Knock Off
+Night Shade
+Rest
+Return
+Screech
+Secret Power
+Shadow Ball
+Skill Swap
+Spite
+Taunt
+Thief
+Torment
+Will-O-Wisp
+
+Duskull
+    Moves
+1 Night Shade
+1 Leer
+5 Disable
+12 Foresight
+16 Astonish
+23 Confuse Ray
+27 Pursuit
+34 Curse
+38 Will-O-Wisp
+45 Mean Look
+49 Future Sight
+    TMs
+Astonish
+Attract
+Calm Mind
+Confuse Ray
+Curse
+Disable
+Double Team
+Facade
+Foresight
+Frustration
+Future Sight
+Hidden Power
+Leer
+Mean Look
+Night Shade
+Pursuit
+Rest
+Return
+Secret Power
+Shadow Ball
+Skill Swap
+Taunt
+Thief
+Torment
+Will-O-Wisp
+
+Dusclops
+    Moves
+1 Disable
+1 Bind
+1 Night Shade
+1 Leer
+5 Disable
+12 Foresight
+16 Astonish
+23 Confuse Ray
+27 Pursuit
+34 Curse
+37 Shadow Punch
+41 Will-O-Wisp
+51 Mean Look
+58 Future Sight
+    TMs
+Astonish
+Attract
+Bind
+Calm Mind
+Confuse Ray
+Curse
+Disable
+Double Team
+Earthquake
+Facade
+Focus Punch
+Foresight
+Frustration
+Future Sight
+Hidden Power
+Hyper Beam
+Leer
+Mean Look
+Night Shade
+Pursuit
+Rest
+Return
+Rock Tomb
+Secret Power
+Shadow Ball
+Shadow Punch
+Skill Swap
+Taunt
+Thief
+Torment
+Will-O-Wisp
+
+Tropius
+    Moves
+1 Gust
+1 Leer
+7 Growth
+11 Razor Leaf
+17 Stomp
+21 Sweet Scent
+27 Whirlwind
+31 Magical Leaf
+37 Body Slam
+41 Solarbeam
+47 Synthesis
+    TMs
+Aerial Ace
+Attract
+Body Slam
+Bullet Seed
+Double Team
+Earthquake
+Facade
+Fly
+Frustration
+Giga Drain
+Growth
+Gust
+Hidden Power
+Hyper Beam
+Leer
+Magical Leaf
+Razor Leaf
+Rest
+Return
+Roar
+Safeguard
+Secret Power
+SolarBeam
+Steel Wing
+Stomp
+Sweet Scent
+Synthesis
+Whirlwind
+
+Chimecho
+    Moves
+1 Wrap
+6 Growl
+9 Astonish
+14 Confusion
+17 Take Down
+22 Uproar
+25 Yawn
+30 Psywave
+33 Double-Edge
+38 Heal Bell
+41 Safeguard
+46 Psychic
+    TMs
+Astonish
+Attract
+Calm Mind
+Confusion
+Double Team
+Double-Edge
+Facade
+Frustration
+Growl
+Heal Bell
+Hidden Power
+Light Screen
+Psychic
+Psywave
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Take Down
+Taunt
+Torment
+Uproar
+Wrap
+Yawn
+
+Absol
+    Moves
+1 Scratch
+5 Leer
+9 Taunt
+13 Quick Attack
+17 Razor Wind
+21 Bite
+26 Swords Dance
+31 Double Team
+36 Slash
+41 Future Sight
+46 Perish Song
+    TMs
+Aerial Ace
+Attract
+Bite
+Calm Mind
+Double Team
+Facade
+Frustration
+Future Sight
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Perish Song
+Quick Attack
+Razor Wind
+Rest
+Return
+Scratch
+Secret Power
+Slash
+Swords Dance
+Taunt
+Thief
+Torment
+
+Wynaut
+    Moves
+1 Charm
+1 Encore
+1 Splash
+15 Counter
+15 Safeguard
+15 Destiny Bond
+15 Mirror Coat
+    TMs
+Charm
+Counter
+Destiny Bond
+Encore
+Mirror Coat
+Splash
+Safeguard
+
+Snorunt
+    Moves
+1 Powder Snow
+1 Leer
+7 Double Team
+10 Bite
+16 Icy Wind
+19 Headbutt
+28 Crunch
+34 Ice Beam
+43 Blizzard
+    TMs
+Attract
+Bite
+Blizzard
+Crunch
+Double Team
+Facade
+Frustration
+Headbutt
+Hidden Power
+Ice Beam
+Icy Wind
+Leer
+Light Screen
+Powder Snow
+Rest
+Return
+Safeguard
+Secret Power
+
+Glalie
+    Moves
+1 Double Team
+1 Bite
+1 Powder Snow
+1 Leer
+7 Double Team
+10 Bite
+16 Icy Wind
+19 Headbutt
+28 Crunch
+34 Ice Beam
+53 Blizzard
+61 Sheer Cold
+    TMs
+Attract
+Bite
+Blizzard
+Crunch
+Double Team
+Earthquake
+Facade
+Frustration
+Headbutt
+Hidden Power
+Hyper Beam
+Ice Beam
+Icy Wind
+Leer
+Light Screen
+Powder Snow
+Rest
+Return
+Safeguard
+Secret Power
+Sheer Cold
+Taunt
+Torment
+
+Spheal
+    Moves
+1 Powder Snow
+1 Growl
+1 Defense Curl
+1 Water Gun
+7 Encore
+13 Ice Ball
+19 Body Slam
+25 Aurora Beam
+37 Snore
+37 Rest
+43 Blizzard
+49 Sheer Cold
+    TMs
+Attract
+Aurora Beam
+Blizzard
+Body Slam
+Defense Curl
+Dive
+Double Team
+Earthquake
+Encore
+Facade
+Frustration
+Growl
+Hidden Power
+Ice Ball
+Ice Beam
+Iron Tail
+Powder Snow
+Rest
+Return
+Rock Tomb
+Secret Power
+Sheer Cold
+Snore
+Surf
+Water Gun
+Water Pulse
+Waterfall
+
+Sealeo
+    Moves
+1 Encore
+1 Powder Snow
+1 Growl
+1 Defense Curl
+2 Water Gun
+7 Encore
+13 Ice Ball
+19 Body Slam
+25 Aurora Beam
+39 Snore
+39 Rest
+47 Blizzard
+55 Sheer Cold
+    TMs
+Attract
+Aurora Beam
+Blizzard
+Body Slam
+Defense Curl
+Dive
+Double Team
+Earthquake
+Encore
+Facade
+Frustration
+Growl
+Hidden Power
+Ice Ball
+Ice Beam
+Iron Tail
+Powder Snow
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Sheer Cold
+Snore
+Surf
+Water Gun
+Water Pulse
+Waterfall
+
+Walrein
+    Moves
+1 Encore
+1 Powder Snow
+1 Growl
+1 Defense Curl
+2 Water Gun
+7 Encore
+13 Ice Ball
+19 Body Slam
+25 Aurora Beam
+39 Snore
+39 Rest
+50 Blizzard
+61 Sheer Cold
+    TMs
+Attract
+Aurora Beam
+Blizzard
+Body Slam
+Defense Curl
+Dive
+Double Team
+Earthquake
+Encore
+Facade
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Ice Ball
+Ice Beam
+Iron Tail
+Powder Snow
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Sheer Cold
+Snore
+Surf
+Water Gun
+Water Pulse
+Waterfall
+
+Clamperl
+    Moves
+1 Whirlpool
+1 Clamp
+1 Iron Defense
+1 Water Gun
+    TMs
+Attract
+Clamp
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Iron Defense
+Rest
+Return
+Secret Power
+Surf
+Water Gun
+Water Pulse
+Waterfall
+Whirlpool
+
+Huntail
+    Moves
+1 Whirlpool
+8 Bite
+15 Screech
+22 Water Pulse
+29 Scary Face
+36 Crunch
+43 Baton Pass
+50 Hydro Pump
+    TMs
+Attract
+Baton Pass
+Bite
+Crunch
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Rest
+Return
+Rock Tomb
+Scary Face
+Screech
+Secret Power
+Surf
+Water Pulse
+Waterfall
+Whirlpool
+
+Gorebyss
+    Moves
+1 Whirlpool
+8 Confusion
+15 Agility
+22 Water Pulse
+29 Amnesia
+36 Psychic
+43 Baton Pass
+50 Hydro Pump
+    TMs
+Agility
+Amnesia
+Attract
+Baton Pass
+Confusion
+Dive
+Double Team
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Rest
+Return
+Safeguard
+Secret Power
+Surf
+Water Pulse
+Waterfall
+Whirlpool
+Psychic
+
+Relicanth
+    Moves
+1 Harden
+1 Tackle
+8 Water Gun
+15 Rock Tomb
+22 Yawn
+29 Take Down
+36 Mud Sport
+43 Ancientpower
+50 Rest
+57 Double-Edge
+64 Hydro Pump
+    TMs
+Ancientpower
+Attract
+Calm Mind
+Dive
+Double Team
+Double-Edge
+Earthquake
+Facade
+Frustration
+Harden
+Hidden Power
+Hydro Pump
+Hyper Beam
+Mud Sport
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Surf
+Tackle
+Take Down
+Water Gun
+Water Pulse
+Waterfall
+Yawn
+
+Luvdisc
+    Moves
+1 Tackle
+4 Charm
+12 Water Gun
+16 Agility
+24 Take Down
+28 Attract
+36 Sweet Kiss
+40 Flail
+48 Safeguard
+    TMs
+Agility
+Attract
+Charm
+Dive
+Double Team
+Facade
+Flail
+Frustration
+Hidden Power
+Rest
+Return
+Safeguard
+Secret Power
+Surf
+Sweet Kiss
+Tackle
+Take Down
+Water Gun
+Water Pulse
+Waterfall
+
+Bagon
+    Moves
+1 Rage
+5 Bite
+9 Leer
+17 Headbutt
+21 Focus Energy
+25 Ember
+33 Dragonbreath
+37 Scary Face
+41 Crunch
+49 Dragon Claw
+53 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Bite
+Brick Break
+Crunch
+Double Team
+Double-Edge
+Dragon Claw
+Dragonbreath
+Ember
+Facade
+Focus Energy
+Frustration
+Headbutt
+Hidden Power
+Leer
+Rage
+Rest
+Return
+Roar
+Rock Tomb
+Scary Face
+Secret Power
+
+Shelgon
+    Moves
+1 Rage
+1 Bite
+1 Headbutt
+1 Leer
+5 Bite
+9 Leer
+17 Headbutt
+21 Focus Energy
+25 Ember
+38 Dragonbreath
+47 Scary Face
+56 Crunch
+69 Dragon Claw
+78 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Bite
+Brick Break
+Crunch
+Double Team
+Double-Edge
+Dragon Claw
+Dragonbreath
+Ember
+Facade
+Focus Energy
+Frustration
+Headbutt
+Hidden Power
+Leer
+Rage
+Rest
+Return
+Roar
+Rock Tomb
+Scary Face
+Secret Power
+
+Salamence
+    Moves
+1 Rage
+1 Bite
+1 Headbutt
+1 Leer
+5 Bite
+9 Leer
+17 Headbutt
+21 Focus Energy
+25 Ember
+38 Dragonbreath
+47 Scary Face
+50 Fly
+61 Crunch
+79 Dragon Claw
+93 Double-Edge
+    TMs
+Aerial Ace
+Attract
+Bite
+Brick Break
+Crunch
+Double Team
+Double-Edge
+Dragon Claw
+Dragonbreath
+Earthquake
+Ember
+Facade
+Fly
+Focus Energy
+Frustration
+Headbutt
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Rage
+Rest
+Return
+Roar
+Rock Tomb
+Scary Face
+Secret Power
+Steel Wing
+
+Beldum
+    Moves
+1 Take Down
+    TMs
+Take Down
+
+Metang
+    Moves
+1 Take Down
+20 Confusion
+20 Metal Claw
+26 Scary Face
+32 Pursuit
+38 Psychic
+44 Iron Defense
+50 Meteor Mash
+56 Agility
+62 Hyper Beam
+    TMs
+Aerial Ace
+Agility
+Brick Break
+Confusion
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Defense
+Light Screen
+Metal Claw
+Meteor Mash
+Psychic
+Pursuit
+Reflect
+Rest
+Return
+Rock Tomb
+Scary Face
+Secret Power
+Sludge Bomb
+Take Down
+
+Metagross
+    Moves
+1 Scary Face
+1 Take Down
+1 Confusion
+1 Metal Claw
+20 Confusion
+20 Metal Claw
+26 Scary Face
+32 Pursuit
+38 Psychic
+44 Iron Defense
+55 Meteor Mash
+66 Agility
+77 Hyper Beam
+    TMs
+Aerial Ace
+Agility
+Brick Break
+Confusion
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Defense
+Light Screen
+Metal Claw
+Meteor Mash
+Psychic
+Pursuit
+Reflect
+Rest
+Return
+Rock Tomb
+Scary Face
+Secret Power
+Sludge Bomb
+Take Down
+
+Regirock
+    Moves
+1 Explosion
+9 Rock Throw
+17 Curse
+25 Superpower
+33 Ancientpower
+41 Iron Defense
+49 Zap Cannon
+57 Lock-On
+65 Hyper Beam
+    TMs
+Ancientpower
+Brick Break
+Curse
+Dig
+Double Team
+Earthquake
+Explosion
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Defense
+Lock-On
+Rest
+Return
+Rock Throw
+Rock Tomb
+Safeguard
+Secret Power
+Superpower
+Zap Cannon
+
+Regice
+    Moves
+1 Explosion
+9 Icy Wind
+17 Curse
+25 Superpower
+33 Ancientpower
+41 Amnesia
+49 Zap Cannon
+57 Lock-On
+65 Hyper Beam
+    TMs
+Amnesia
+Ancientpower
+Blizzard
+Brick Break
+Curse
+Double Team
+Earthquake
+Explosion
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Ice Beam
+Icy Wind
+Lock-On
+Rest
+Return
+Safeguard
+Secret Power
+Superpower
+Zap Cannon
+
+Registeel
+    Moves
+1 Explosion
+9 Metal Claw
+17 Curse
+25 Superpower
+33 Ancientpower
+41 Iron Defense
+41 Amnesia
+49 Zap Cannon
+57 Lock-On
+65 Hyper Beam
+    TMs
+Aerial Ace
+Amnesia
+Ancientpower
+Brick Break
+Curse
+Double Team
+Earthquake
+Explosion
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Defense
+Lock-On
+Metal Claw
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Superpower
+Zap Cannon
+
+Latias
+    Moves
+1 Psywave
+5 Wish
+15 Safeguard
+20 Dragonbreath
+25 Water Sport
+30 Refresh
+35 Mist Ball
+40 Psychic
+45 Recover
+50 Charm
+    TMs
+Aerial Ace
+Attract
+Calm Mind
+Charm
+Dive
+Double Team
+Dragon Claw
+Dragonbreath
+Earthquake
+Facade
+Fly
+Frustration
+Hidden Power
+Hyper Beam
+Light Screen
+Mist Ball
+Psychic
+Psywave
+Recover
+Reflect
+Refresh
+Rest
+Return
+Roar
+Safeguard
+Secret Power
+Steel Wing
+Surf
+Water Sport
+Waterfall
+Wish
+
+Latios
+    Moves
+1 Psywave
+5 Memento
+15 Safeguard
+20 Dragonbreath
+30 Refresh
+35 Luster Purge
+40 Psychic
+45 Recover
+50 Dragon Dance
+    TMs
+Aerial Ace
+Attract
+Calm Mind
+Dive
+Double Team
+Dragon Claw
+Dragon Dance
+Dragonbreath
+Earthquake
+Facade
+Fly
+Frustration
+Hidden Power
+Hyper Beam
+Light Screen
+Luster Purge
+Memento
+Psychic
+Psywave
+Recover
+Reflect
+Refresh
+Rest
+Return
+Roar
+Safeguard
+Secret Power
+Steel Wing
+Surf
+Waterfall
+
+Kyogre
+    Moves
+1 Water Pulse
+5 Scary Face
+15 Ancientpower
+20 Body Slam
+30 Calm Mind
+35 Ice Beam
+45 Hydro Pump
+50 Rest
+60 Sheer Cold
+65 Double-Edge
+75 Water Spout
+    TMs
+Ancientpower
+Body Slam
+Brick Break
+Calm Mind
+Dive
+Double Team
+Double-Edge
+Earthquake
+Facade
+Frustration
+Hidden Power
+Hydro Pump
+Hyper Beam
+Rest
+Return
+Roar
+Rock Tomb
+Safeguard
+Scary Face
+Secret Power
+Sheer Cold
+Surf
+Water Pulse
+Water Spout
+Waterfall
+Ice Beam
+
+Groudon
+    Moves
+1 Mud Shot
+5 Scary Face
+15 Ancientpower
+20 Slash
+30 Bulk Up
+35 Earthquake
+45 Fire Blast
+50 Rest
+60 Fissure
+65 Solarbeam
+75 Eruption
+    TMs
+Aerial Ace
+Ancientpower
+Brick Break
+Bulk Up
+Dig
+Double Team
+Dragon Claw
+Earthquake
+Eruption
+Facade
+Fissure
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Mud Shot
+Overheat
+Rest
+Return
+Roar
+Rock Tomb
+Safeguard
+Scary Face
+Secret Power
+Slash
+Fire Blast
+SolarBeam
+
+Rayquaza
+    Moves
+1 Twister
+5 Scary Face
+15 Ancientpower
+20 Dragon Claw
+30 Dragon Dance
+35 Crunch
+45 Fly
+50 Rest
+60 Extremespeed
+65 Outrage
+75 Hyper Beam
+    TMs
+Aerial Ace
+Ancientpower
+Brick Break
+Bulk Up
+Crunch
+Dive
+Double Team
+Dragon Claw
+Dragon Dance
+Earthquake
+Extremespeed
+Facade
+Fly
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Outrage
+Overheat
+Rest
+Return
+Roar
+Scary Face
+Secret Power
+Surf
+Twister
+Waterfall
+
+Jirachi
+    Moves
+1 Wish
+1 Confusion
+5 Rest
+10 Swift
+20 Psychic
+25 Refresh
+30 Rest
+35 Double-Edge
+40 Future Sight
+45 Cosmic Power
+50 Doom Desire
+    TMs
+Aerial Ace
+Calm Mind
+Confusion
+Cosmic Power
+Doom Desire
+Double Team
+Double-Edge
+Facade
+Frustration
+Future Sight
+Hidden Power
+Hyper Beam
+Light Screen
+Psychic
+Reflect
+Refresh
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Swift
+Wish
+
+Deoxys [414]
+    Moves
+1 Leer
+1 Wrap
+5 Night Shade
+10 Teleport
+15 Knock Off
+20 Pursuit
+25 Psychic
+35 Cosmic Power
+40 Recover
+45 Psycho Boost
+50 Hyper Beam
+    TMs
+Aerial Ace
+Amnesia
+Brick Break
+Calm Mind
+Cosmic Power
+Counter
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Defense
+Knock Off
+Leer
+Light Screen
+Mirror Coat
+Night Shade
+Psychic
+Psycho Boost
+Pursuit
+Recover
+Reflect
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Spikes
+Superpower
+Taunt
+Teleport
+Torment
+Wrap
+Zap Cannon
+
+Unown [415]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Unown [416]
+    Moves
+1 Hidden Power
+    TMs
+Hidden Power
+
+Deoxys [417]
+    Moves
+1 Leer
+1 Wrap
+5 Night Shade
+10 Teleport
+15 Taunt
+20 Pursuit
+25 Psychic
+30 Superpower
+35 Cosmic Power
+40 Zap Cannon
+45 Psycho Boost
+50 Hyper Beam
+    TMs
+Aerial Ace
+Brick Break
+Calm Mind
+Cosmic Power
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Leer
+Light Screen
+Night Shade
+Psychic
+Psycho Boost
+Pursuit
+Reflect
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Superpower
+Taunt
+Teleport
+Torment
+Wrap
+Zap Cannon
+
+Deoxys [418]
+    Moves
+1 Leer
+1 Wrap
+5 Night Shade
+10 Teleport
+15 Knock Off
+20 Spikes
+25 Psychic
+35 Iron Defense
+35 Amnesia
+40 Recover
+45 Psycho Boost
+50 Counter
+50 Mirror Coat
+    TMs
+Aerial Ace
+Amnesia
+Brick Break
+Calm Mind
+Counter
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Defense
+Knock Off
+Leer
+Light Screen
+Mirror Coat
+Night Shade
+Psychic
+Psycho Boost
+Recover
+Reflect
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Spikes
+Taunt
+Teleport
+Torment
+Wrap
+
+Deoxys [419]
+    Moves
+1 Leer
+1 Wrap
+5 Night Shade
+10 Double Team
+15 Knock Off
+20 Pursuit
+25 Psychic
+30 Swift
+35 Agility
+40 Recover
+45 Psycho Boost
+50 Extremespeed
+    TMs
+Aerial Ace
+Agility
+Brick Break
+Calm Mind
+Double Team
+Extremespeed
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Knock Off
+Leer
+Light Screen
+Night Shade
+Psychic
+Psycho Boost
+Pursuit
+Recover
+Reflect
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Skill Swap
+Swift
+Taunt
+Torment
+Wrap
+
+Budew
+    Moves
+1 Absorb
+5 Growth
+9 Poison Sting
+13 Stun Spore
+17 Mega Drain
+21 Leech Seed
+25 Magical Leaf
+29 Grasswhistle
+33 Giga Drain
+37 Sweet Scent
+41 Ingrain
+49 Petal Dance
+53 Aromatherapy
+57 Synthesis
+    TMs
+Absorb
+Aromatherapy
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Grasswhistle
+Growth
+Hidden Power
+Ingrain
+Leech Seed
+Magical Leaf
+Mega Drain
+Petal Dance
+Poison Sting
+Rest
+Return
+Secret Power
+Sludge Bomb
+SolarBeam
+Stun Spore
+Sweet Scent
+Synthesis
+
+Roserade
+    Moves
+1 Absorb
+5 Growth
+9 Poison Sting
+13 Stun Spore
+17 Mega Drain
+21 Leech Seed
+25 Magical Leaf
+29 Grasswhistle
+33 Giga Drain
+37 Sweet Scent
+41 Ingrain
+49 Petal Dance
+53 Aromatherapy
+57 Synthesis
+    TMs
+Absorb
+Aromatherapy
+Attract
+Bullet Seed
+Double Team
+Facade
+Frustration
+Giga Drain
+Grasswhistle
+Growth
+Hidden Power
+Ingrain
+Leech Seed
+Magical Leaf
+Mega Drain
+Petal Dance
+Poison Sting
+Rest
+Return
+Secret Power
+Sludge Bomb
+SolarBeam
+Stun Spore
+Sweet Scent
+Synthesis
+
+Ambipom
+    Moves
+1 Tail Whip
+1 Scratch
+5 Sand-Attack
+8 Astonish
+14 Tickle
+18 Baton Pass
+23 Doubleslap
+27 Swift
+35 Screech
+41 Agility
+52 Iron Tail
+    TMs
+Aerial Ace
+Agility
+Doubleslap
+Astonish
+Attract
+Baton Pass
+Brick Break
+Dig
+Double Team
+Facade
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Iron Tail
+Rest
+Return
+Mud Slap
+Mud Shot
+Sand-Attack
+Scratch
+Screech
+Secret Power
+Swift
+Tail Whip
+Taunt
+Thief
+Tickle
+
+Mismagius
+    Moves
+1 Psywave
+1 Growl
+6 Spite
+11 Astonish
+17 Confuse Ray
+23 Mean Look
+30 Psybeam
+37 Pain Split
+45 Perish Song
+53 Grudge
+    TMs
+Aerial Ace
+Astonish
+Attract
+Calm Mind
+Confuse Ray
+Double Team
+Facade
+Frustration
+Growl
+Grudge
+Hidden Power
+Mean Look
+Pain Split
+Perish Song
+Psybeam
+Psywave
+Rest
+Return
+Secret Power
+Shadow Ball
+Skill Swap
+Spite
+Taunt
+Thief
+Torment
+
+Honchkrow
+    Moves
+1 Peck
+9 Astonish
+14 Pursuit
+22 Haze
+27 Night Shade
+35 Faint Attack
+40 Taunt
+48 Mean Look
+    TMs
+Aerial Ace
+Astonish
+Attract
+Calm Mind
+Double Team
+Facade
+Faint Attack
+Fly
+Frustration
+Haze
+Hidden Power
+Mean Look
+Night Shade
+Peck
+Pursuit
+Rest
+Return
+Secret Power
+Steel Wing
+Thief
+Torment
+Taunt
+
+Chingling
+    Moves
+1 Wrap
+6 Growl
+9 Astonish
+14 Confusion
+17 Take Down
+22 Uproar
+25 Yawn
+30 Psywave
+33 Double-Edge
+38 Heal Bell
+41 Safeguard
+46 Psychic
+    TMs
+Astonish
+Attract
+Calm Mind
+Confusion
+Double Team
+Double-Edge
+Facade
+Frustration
+Growl
+Heal Bell
+Hidden Power
+Light Screen
+Psychic
+Psywave
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Take Down
+Taunt
+Torment
+Uproar
+Wrap
+Yawn
+
+Bonsly
+    Moves
+1 Rock Throw
+9 Flail
+10 Mimic
+17 Low Kick
+25 Rock Slide
+33 Block
+41 Faint Attack
+57 Double-Edge
+    TMs
+Attract
+Block
+Brick Break
+Calm Mind
+Dig
+Double Team
+Double-Edge
+Earthquake
+Facade
+Faint Attack
+Flail
+Focus Punch
+Frustration
+Hidden Power
+Low Kick
+Mimic
+Rest
+Return
+Rock Slide
+Rock Throw
+Rock Tomb
+Secret Power
+Taunt
+Thief
+
+Mime Jr.
+    Moves
+1 Barrier
+5 Confusion
+8 Substitute
+12 Meditate
+15 Doubleslap
+19 Light Screen
+19 Reflect
+22 Magical Leaf
+26 Encore
+29 Psybeam
+33 Recycle
+36 Trick
+40 Role Play
+43 Psychic
+47 Baton Pass
+50 Safeguard
+    TMs
+Attract
+Barrier
+Baton Pass
+Brick Break
+Calm Mind
+Confusion
+Double Team
+Doubleslap
+Encore
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Light Screen
+Magical Leaf
+Meditate
+Psybeam
+Psychic
+Recycle
+Reflect
+Rest
+Return
+Role Play
+Safeguard
+Secret Power
+Skill Swap
+Substitute
+Taunt
+Thief
+Torment
+Trick
+
+Happiny
+    Moves
+1 Growl
+1 Pound
+5 Tail Whip
+9 Refresh
+13 Softboiled
+17 Doubleslap
+23 Minimize
+29 Sing
+35 Egg Bomb
+41 Defense Curl
+49 Light Screen
+57 Double-Edge
+    TMs
+Attract
+Brick Break
+Calm Mind
+Defense Curl
+Double Team
+Double-Edge
+Doubleslap
+Earthquake
+Egg Bomb
+Facade
+Focus Punch
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Iron Tail
+Light Screen
+Minimize
+Pound
+Refresh
+Rest
+Return
+Rock Tomb
+Safeguard
+Secret Power
+Sing
+Skill Swap
+Softboiled
+Tail Whip
+
+Munchlax
+    Moves
+1 Tackle
+5 Amnesia
+9 Defense Curl
+13 Belly Drum
+17 Headbutt
+21 Yawn
+25 Rest
+29 Snore
+33 Body Slam
+37 Sleep Talk
+41 Block
+45 Covet
+49 Rollout
+53 Hyper Beam
+    TMs
+Amnesia
+Attract
+Belly Drum
+Block
+Body Slam
+Brick Break
+Covet
+Defense Curl
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Headbutt
+Hidden Power
+Hyper Beam
+Rest
+Return
+Rock Tomb
+Rollout
+Secret Power
+Sleep Talk
+Snore
+Surf
+Tackle
+Yawn
+
+Riolu
+    Moves
+1 Low Kick
+1 Leer
+7 Focus Energy
+13 Karate Chop
+19 Seismic Toss
+22 Foresight
+25 Revenge
+31 Vital Throw
+37 Submission
+40 Cross Chop
+43 Scary Face
+49 Dynamicpunch
+    TMs
+Attract
+Brick Break
+Bulk Up
+Cross Chop
+Dig
+Double Team
+Dynamicpunch
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Foresight
+Frustration
+Hidden Power
+Karate Chop
+Leer
+Low Kick
+Rest
+Return
+Revenge
+Rock Tomb
+Scary Face
+Secret Power
+Seismic Toss
+Submission
+Thief
+Vital Throw
+
+Lucario
+    Moves
+1 Focus Energy
+1 Low Kick
+1 Leer
+7 Focus Energy
+13 Karate Chop
+19 Seismic Toss
+22 Foresight
+25 Revenge
+33 Vital Throw
+41 Submission
+46 Cross Chop
+51 Scary Face
+59 Dynamicpunch
+    TMs
+Attract
+Brick Break
+Bulk Up
+Cross Chop
+Dig
+Double Team
+Dynamicpunch
+Earthquake
+Facade
+Focus Energy
+Focus Punch
+Foresight
+Frustration
+Hidden Power
+Karate Chop
+Leer
+Low Kick
+Rest
+Return
+Revenge
+Rock Tomb
+Scary Face
+Secret Power
+Seismic Toss
+Submission
+Thief
+Vital Throw
+
+Mantyke
+    Moves
+1 Bubble
+1 Tackle
+8 Supersonic
+15 Bubblebeam
+22 Take Down
+29 Agility
+36 Wing Attack
+43 Water Pulse
+50 Confuse Ray
+    TMs
+Aerial Ace
+Agility
+Attract
+Bubble
+Bubblebeam
+Confuse Ray
+Dive
+Double Team
+Earthquake
+Facade
+Frustration
+Hidden Power
+Rest
+Return
+Secret Power
+Supersonic
+Surf
+Tackle
+Take Down
+Water Pulse
+Waterfall
+Wing Attack
+
+Weavile
+    Moves
+1 Taunt
+1 Leer
+1 Scratch
+8 Quick Attack
+15 Screech
+22 Faint Attack
+29 Fury Swipes
+36 Agility
+43 Icy Wind
+50 Slash
+57 Beat Up
+64 Metal Claw
+    TMs
+Aerial Ace
+Agility
+Attract
+Beat Up
+Blizzard
+Brick Break
+Calm Mind
+Dig
+Double Team
+Facade
+Faint Attack
+Focus Punch
+Frustration
+Fury Swipes
+Hidden Power
+Ice Beam
+Icy Wind
+Iron Tail
+Leer
+Metal Claw
+Quick Attack
+Rest
+Return
+Scratch
+Screech
+Secret Power
+Slash
+Surf
+Taunt
+Thief
+Torment
+
+Magnezone
+    Moves
+1 Metal Sound
+1 Tackle
+1 Supersonic
+1 Thundershock
+6 Thundershock
+11 Supersonic
+16 Sonicboom
+21 Thunder Wave
+26 Spark
+35 Lock-On
+44 Tri Attack
+53 Screech
+62 Zap Cannon
+    TMs
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Lock-On
+Metal Sound
+Reflect
+Rest
+Return
+Screech
+Secret Power
+Shock Wave
+Sonicboom
+Spark
+Supersonic
+Tackle
+Thunder
+Thunder Wave
+Thunderbolt
+Thundershock
+Tri Attack
+Zap Cannon
+
+Lickilicky
+    Moves
+1 Lick
+7 Supersonic
+12 Defense Curl
+18 Knock Off
+23 Stomp
+29 Wrap
+34 Disable
+45 Screech
+51 Refresh
+    TMs
+Attract
+Brick Break
+Defense Curl
+Dig
+Disable
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Knock Off
+Lick
+Refresh
+Rest
+Return
+Rock Tomb
+Screech
+Secret Power
+Stomp
+Supersonic
+Surf
+Thief
+Wrap
+
+Rhyperior
+    Moves
+1 Tail Whip
+1 Horn Attack
+1 Stomp
+1 Fury Attack
+10 Stomp
+15 Fury Attack
+24 Scary Face
+29 Rock Blast
+38 Horn Drill
+46 Take Down
+58 Earthquake
+66 Megahorn
+    TMs
+Attract
+Brick Break
+Dig
+Double Team
+Earthquake
+Facade
+Focus Punch
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Horn Drill
+Hyper Beam
+Iron Tail
+Megahorn
+Rest
+Return
+Roar
+Rock Blast
+Rock Tomb
+Scary Face
+Secret Power
+Stomp
+Surf
+Tail Whip
+Take Down
+Thief
+
+Tangrowth
+    Moves
+1 Constrict
+1 Ingrain
+4 Sleep Powder
+10 Absorb
+13 Growth
+19 Poisonpowder
+22 Vine Whip
+28 Bind
+31 Mega Drain
+37 Stun Spore
+46 Tickle
+    TMs
+Absorb
+Attract
+Bind
+Bullet Seed
+Constrict
+Double Team
+Facade
+Frustration
+Giga Drain
+Growth
+Hidden Power
+Hyper Beam
+Ingrain
+Mega Drain
+Poisonpowder
+Rest
+Return
+Secret Power
+Sleep Powder
+Sludge Bomb
+SolarBeam
+Stun Spore
+Thief
+Tickle
+Vine Whip
+
+Electivire
+    Moves
+1 Thunderpunch
+1 Quick Attack
+1 Leer
+9 Thunderpunch
+17 Light Screen
+25 Swift
+36 Screech
+47 Thunderbolt
+58 Thunder
+    TMs
+Attract
+Brick Break
+Double Team
+Facade
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Light Screen
+Quick Attack
+Rest
+Return
+Screech
+Secret Power
+Shock Wave
+Swift
+Thief
+Thunder
+Thunderbolt
+Thunderpunch
+
+Magmortar
+    Moves
+1 Smog
+1 Leer
+1 Ember
+1 Fire Punch
+7 Leer
+13 Smog
+19 Fire Punch
+25 Smokescreen
+41 Flamethrower
+49 Confuse Ray
+57 Fire Blast
+    TMs
+Attract
+Brick Break
+Confuse Ray
+Double Team
+Ember
+Facade
+Fire Blast
+Fire Punch
+Flamethrower
+Focus Punch
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Leer
+Rest
+Return
+Secret Power
+Smog
+Smokescreen
+Thief
+
+Togekiss
+    Moves
+1 Charm
+1 Sweet Kiss
+1 Growl
+1 Magical Leaf
+2 Metronome
+4 Metronome
+9 Sweet Kiss
+13 Yawn
+17 Encore
+21 Ancientpower
+25 Follow Me
+29 Wish
+33 Safeguard
+37 Double-Edge
+41 Baton Pass
+    TMs
+Aerial Ace
+Ancientpower
+Attract
+Baton Pass
+Brick Break
+Charm
+Double Team
+Double-Edge
+Encore
+Facade
+Fly
+Focus Punch
+Follow Me
+Frustration
+Growl
+Hidden Power
+Hyper Beam
+Light Screen
+Magical Leaf
+Metronome
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Steel Wing
+Sweet Kiss
+Wish
+Yawn
+
+Yanmega
+    Moves
+1 Tackle
+1 Foresight
+6 Quick Attack
+12 Double Team
+17 Sonicboom
+23 Hypnosis
+28 Detect
+34 Uproar
+39 Wing Attack
+45 Supersonic
+50 Screech
+    TMs
+Aerial Ace
+Attract
+Detect
+Double Team
+Facade
+Foresight
+Frustration
+Giga Drain
+Hidden Power
+Hypnosis
+Quick Attack
+Rest
+Return
+Screech
+Secret Power
+Sonicboom
+Steel Wing
+Supersonic
+Tackle
+Thief
+Uproar
+Wing Attack
+
+Leafeon
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Growl
+23 Quick Attack
+30 Bite
+36 Baton Pass
+42 Take Down
+    TMs
+Attract
+Baton Pass
+Bite
+Dig
+Double Team
+Facade
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Quick Attack
+Rest
+Return
+Sand-Attack
+Secret Power
+Tackle
+Tail Whip
+Take Down
+
+Glaceon
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Growl
+23 Quick Attack
+30 Bite
+36 Baton Pass
+42 Take Down
+    TMs
+Attract
+Baton Pass
+Bite
+Dig
+Double Team
+Facade
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Quick Attack
+Rest
+Return
+Sand-Attack
+Secret Power
+Tackle
+Tail Whip
+Take Down
+
+Gliscor
+    Moves
+1 Poison Sting
+6 Sand-Attack
+13 Harden
+20 Quick Attack
+28 Faint Attack
+36 Slash
+44 Screech
+52 Guillotine
+    TMs
+Aerial Ace
+Attract
+Dig
+Double Team
+Earthquake
+Facade
+Faint Attack
+Frustration
+Guillotine
+Harden
+Hidden Power
+Iron Tail
+Poison Sting
+Quick Attack
+Rest
+Return
+Rock Tomb
+Sand-Attack
+Screech
+Secret Power
+Slash
+Sludge Bomb
+Steel Wing
+Thief
+
+Mamoswine
+    Moves
+1 Odor Sleuth
+1 Powder Snow
+1 Endure
+1 Horn Attack
+10 Powder Snow
+19 Endure
+28 Take Down
+33 Fury Attack
+42 Mist
+56 Blizzard
+70 Amnesia
+    TMs
+Amnesia
+Attract
+Blizzard
+Dig
+Double Team
+Earthquake
+Endure
+Facade
+Frustration
+Fury Attack
+Hidden Power
+Horn Attack
+Hyper Beam
+Ice Beam
+Light Screen
+Mist
+Odor Sleuth
+Powder Snow
+Reflect
+Rest
+Return
+Roar
+Rock Tomb
+Secret Power
+Take Down
+
+Porygon-Z
+    Moves
+1 Tackle
+1 Conversion
+1 Conversion 2
+9 Agility
+12 Psybeam
+20 Recover
+24 Defense Curl
+32 Lock-On
+36 Tri Attack
+44 Recycle
+48 Zap Cannon
+    TMs
+Aerial Ace
+Agility
+Conversion
+Conversion 2
+Defense Curl
+Double Team
+Facade
+Frustration
+Hidden Power
+Hyper Beam
+Iron Tail
+Lock-On
+Psybeam
+Recover
+Recycle
+Rest
+Return
+Secret Power
+Tackle
+Thief
+Tri Attack
+Zap Cannon
+
+Gallade
+    Moves
+1 Double Team
+1 Teleport
+1 Growl
+1 Confusion
+2 Magical Leaf
+6 Confusion
+11 Double Team
+16 Teleport
+21 Calm Mind
+26 Psychic
+33 Imprison
+40 Future Sight
+47 Hypnosis
+54 Dream Eater
+    TMs
+Attract
+Calm Mind
+Confusion
+Double Team
+Dream Eater
+Facade
+Frustration
+Future Sight
+Growl
+Hidden Power
+Hypnosis
+Imprison
+Light Screen
+Magical Leaf
+Psychic
+Reflect
+Rest
+Return
+Safeguard
+Secret Power
+Skill Swap
+Taunt
+Teleport
+Thief
+Torment
+
+Probopass
+    Moves
+1 Tackle
+7 Harden
+13 Rock Throw
+16 Block
+22 Thunder Wave
+28 Rock Slide
+37 Rest
+43 Zap Cannon
+46 Lock-On
+    TMs
+Attract
+Block
+Double Team
+Earthquake
+Facade
+Frustration
+Harden
+Hidden Power
+Lock-On
+Rest
+Return
+Rock Slide
+Rock Throw
+Rock Tomb
+Secret Power
+Tackle
+Taunt
+Thunder Wave
+Torment
+Zap Cannon
+
+Dusknoir
+    Moves
+1 Disable
+1 Bind
+1 Night Shade
+1 Leer
+5 Disable
+12 Foresight
+16 Astonish
+23 Confuse Ray
+27 Pursuit
+34 Curse
+37 Shadow Punch
+41 Will-O-Wisp
+51 Mean Look
+58 Future Sight
+    TMs
+Astonish
+Attract
+Bind
+Calm Mind
+Confuse Ray
+Curse
+Disable
+Double Team
+Earthquake
+Facade
+Focus Punch
+Foresight
+Frustration
+Future Sight
+Hidden Power
+Hyper Beam
+Leer
+Mean Look
+Night Shade
+Pursuit
+Rest
+Return
+Rock Tomb
+Secret Power
+Shadow Ball
+Shadow Punch
+Skill Swap
+Taunt
+Thief
+Torment
+Will-O-Wisp
+
+Froslass
+    Moves
+1 Powder Snow
+1 Leer
+7 Double Team
+10 Bite
+16 Icy Wind
+19 Headbutt
+28 Crunch
+34 Ice Beam
+43 Blizzard
+    TMs
+Attract
+Bite
+Blizzard
+Crunch
+Double Team
+Facade
+Frustration
+Headbutt
+Hidden Power
+Ice Beam
+Icy Wind
+Leer
+Light Screen
+Powder Snow
+Rest
+Return
+Safeguard
+Secret Power
+
+Sylveon
+    Moves
+1 Tail Whip
+1 Tackle
+8 Sand-Attack
+16 Growl
+23 Quick Attack
+30 Bite
+36 Baton Pass
+42 Take Down
+    TMs
+Attract
+Baton Pass
+Bite
+Dig
+Double Team
+Facade
+Frustration
+Growl
+Hidden Power
+Iron Tail
+Quick Attack
+Rest
+Return
+Sand-Attack
+Secret Power
+Tackle
+Tail Whip
+Take Down
