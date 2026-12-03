@@ -357,7 +357,7 @@ function pokemonSprite(name) {
   sprite.decoding = 'async';
   sprite.addEventListener('error', () => { sprite.hidden = true; });
   if (typeof filename === 'string' && /^[a-z0-9_]+\.gif$/i.test(filename)) {
-    sprite.src = 'sprites/' + encodeURIComponent(filename);
+    sprite.src = 'sprites/' + encodeURIComponent(filename) + '?v=318ebd63';
   } else {
     sprite.hidden = true;
   }
@@ -569,10 +569,15 @@ async function initialize() {
     const [catalogResponse, snapshotResponse] = await Promise.all([fetch('moves.json'), fetch('pokemon_moves.txt')]);
     if (!catalogResponse.ok || !snapshotResponse.ok) throw new Error('Could not load the bundled data files.');
     try {
-      const spriteResponse = await fetch('sprites/index.json');
-      if (spriteResponse.ok) spriteFiles = await spriteResponse.json();
-    } catch {
-      // The editor remains functional if the optional local sprite pack is absent.
+      const spriteResponse = await fetch('sprites/index.json?v=318ebd63', { cache: 'no-store' });
+      if (!spriteResponse.ok) throw new Error(`Sprite index returned HTTP ${spriteResponse.status}`);
+      const mapping = await spriteResponse.json();
+      if (!mapping || typeof mapping !== 'object' || Array.isArray(mapping)) throw new Error('Invalid sprite index');
+      spriteFiles = mapping;
+    } catch (error) {
+      console.warn('PMD sprites could not be loaded:', error);
+      const warning = $('sprite-warning');
+      if (warning) warning.hidden = false;
     }
     const moveCatalog = await catalogResponse.json();
     names = catalog(moveCatalog);
