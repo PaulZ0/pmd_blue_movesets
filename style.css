@@ -147,3 +147,16 @@ main {
         grid-template-columns: minmax(0, 440px);
     }
 }
+
+/* Remove Chromium's reserved datalist arrow space so text is truly centered. */
+.entry input.move[list] {
+    text-align: center;
+    padding-inline: 3px;
+}
+
+.entry input.move[list]::-webkit-calendar-picker-indicator {
+    display: none !important;
+    width: 0;
+    margin: 0;
+    padding: 0;
+}
