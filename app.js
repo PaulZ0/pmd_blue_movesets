@@ -21,7 +21,7 @@ const storage = {
   write(k, v) { try { localStorage.setItem(`${scope}:${k}`, JSON.stringify(v)); return true; } catch { return false; } },
   remove(k) { try { localStorage.removeItem(`${scope}:${k}`); } catch {} },
 };
-let names = new Map(), published = [], data = [], publishedText = '', sha = null;
+let names = new Map(), moveTypes = new Map(), published = [], data = [], publishedText = '', sha = null;
 let token = null, owner = null, ready = false, editing = false, dirty = false;
 let conflict = false, busy = false, refreshing = false, timer = null, lastCommit = 0;
 let draftBase = null;
@@ -356,6 +356,17 @@ function workspace(p) {
   card.append(head, lists);
   return card;
 }
+const typeNames = ['Typeless', 'Normal', 'Fire', 'Water', 'Grass', 'Electric', 'Ice', 'Fighting', 'Poison', 'Ground', 'Flying', 'Psychic', 'Bug', 'Rock', 'Ghost', 'Dragon', 'Dark', 'Steel'];
+function applyMoveType(node, move) {
+  const type = moveTypes.get(key(move));
+  if (Number.isInteger(type) && typeNames[type]) {
+    node.dataset.type = String(type);
+    node.title = `${typeNames[type]} type`;
+  } else {
+    delete node.dataset.type;
+    node.removeAttribute('title');
+  }
+}
 function listPanel(p, isLevel) {
   const list = isLevel ? p.moves : p.tms;
   const panel = el('section', 'list-panel');
@@ -391,7 +402,9 @@ function listPanel(p, isLevel) {
     if (!editing) {
       row.classList.add('readonly');
       if (isLevel) row.append(el('span', 'level-text', value.level));
-      row.append(el('span', 'move', move));
+      const label = el('span', 'move', move);
+      applyMoveType(label, move);
+      row.append(label);
       return row;
     }
     const currentIndex = () => Number(row.dataset.index);
@@ -451,11 +464,12 @@ function listPanel(p, isLevel) {
     input.setAttribute('list', 'move-options');
     input.setAttribute('aria-label', `${p.name} ${isLevel ? 'level-up move' : 'TM'}`);
     input.classList.toggle('invalid', !names.has(key(move)));
+    applyMoveType(input, move);
     function setMove(v) { if (isLevel) value.move = v; else list[currentIndex()] = v; }
     let moveEdited = false;
     input.addEventListener('input', () => {
       moveEdited = true;
-      clearTimeout(timer); setMove(input.value); input.classList.toggle('invalid', !names.has(key(input.value))); touched(false);
+      clearTimeout(timer); setMove(input.value); input.classList.toggle('invalid', !names.has(key(input.value))); applyMoveType(input, input.value); touched(false);
     });
     input.addEventListener('blur', () => {
       if (!moveEdited) { if (dirty) queuePublish(); return; }
@@ -463,6 +477,7 @@ function listPanel(p, isLevel) {
       const canonical = names.get(key(input.value));
       if (canonical) { input.value = canonical; setMove(canonical); }
       input.classList.toggle('invalid', !canonical);
+      applyMoveType(input, input.value);
       row.classList.toggle('highlight', !!filterMove && key(input.value) === key(filterMove));
       touched();
     });
@@ -532,7 +547,13 @@ async function initialize() {
   try {
     const [catalogResponse, snapshotResponse] = await Promise.all([fetch('moves.json'), fetch('pokemon_moves.txt')]);
     if (!catalogResponse.ok || !snapshotResponse.ok) throw new Error('Could not load the bundled data files.');
-    names = catalog(await catalogResponse.json());
+    const moveCatalog = await catalogResponse.json();
+    names = catalog(moveCatalog);
+    moveTypes = new Map();
+    for (const m of moveCatalog.moves) {
+      const k = key(m.name);
+      if (k && m.id !== 0 && m.name !== '-') moveTypes.set(k, m.type_id);
+    }
     const text = await snapshotResponse.text();
     acceptRemote({ text, data: parse(text), sha: null });
     data = clone(published);
